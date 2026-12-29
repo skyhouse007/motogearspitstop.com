@@ -412,11 +412,11 @@ const ProductDetail = () => {
           </div>
 
           {/* Specifications */}
-          <div className="bg-[#e63946] rounded-lg p-6 border border-[#d62839] mb-12">
-            <h2 className="text-2xl font-bold text-white mb-6">Specifications</h2>
+          <div className="bg-white rounded-lg p-6 border border-gray-200 mb-12">
+            <h2 className="text-2xl font-bold text-gray-900 mb-6">Specifications</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {Object.entries(product.specifications).map(([key, value]) => (
-                <div key={key} className="flex justify-between gap-4 py-3 border-b border-white/20 text-sm font-bold text-white">
+                <div key={key} className="flex justify-between gap-4 py-3 border-b border-gray-200 text-sm font-bold text-gray-900">
                   <span>{key}</span>
                   <span className="text-right">{value}</span>
                 </div>

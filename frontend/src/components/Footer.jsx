@@ -11,17 +11,20 @@ import {
 } from '@/config/business';
 
 const footerUnderlineLink =
-  'font-montserrat text-sm text-white underline underline-offset-2 transition-colors hover:text-[#c5e840]';
+  'font-montserrat text-base text-white underline underline-offset-2 transition-colors hover:text-[#c5e840]';
+
+const footerColumnClass =
+  'w-full min-w-[16rem] max-w-[22rem] flex-1 basis-[calc(50%-1.5rem)] sm:basis-[calc(50%-1.75rem)] lg:basis-0 lg:flex-none lg:max-w-[18rem] xl:max-w-[20rem]';
 
 const Footer = () => {
   return (
     <footer className="font-montserrat-bold bg-[#0a0a0a] border-t border-white/10 pt-16 pb-8 text-white">
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-12 flex max-w-[1200px] flex-wrap items-start justify-center gap-x-10 gap-y-12 sm:gap-x-12 lg:gap-x-16">
+        <div className="mx-auto mb-14 flex max-w-[1400px] flex-wrap items-start justify-center gap-x-12 gap-y-14 sm:gap-x-14 lg:gap-x-20 lg:justify-between">
           {/* Quick Links */}
-          <div className="w-full min-w-[14rem] max-w-[16.5rem] flex-1 basis-[calc(50%-1.5rem)] sm:basis-[calc(50%-1.5rem)] lg:basis-0 lg:flex-none">
-            <h4 className="text-lg mb-6 tracking-wider text-white">QUICK LINKS</h4>
-            <ul className="space-y-3">
+          <div className={footerColumnClass}>
+            <h4 className="text-xl mb-7 tracking-wider text-white">QUICK LINKS</h4>
+            <ul className="space-y-3.5">
               {[
                 { label: 'Shop', to: '/products' },
                 { label: 'About Us', to: '/about' },
@@ -29,7 +32,7 @@ const Footer = () => {
                 { label: 'Whitefield Store', to: STORE_LOCATION_PATH },
               ].map(({ label, to }) => (
                 <li key={to}>
-                  <Link to={to} className="text-white hover:text-[#e63946] text-sm transition-colors flex items-center gap-2 group">
+                  <Link to={to} className="text-white hover:text-[#e63946] text-base transition-colors flex items-center gap-2 group">
                     <span className="w-0 group-hover:w-2 h-[1px] bg-[#e63946] transition-all" />
                     {label}
                   </Link>
@@ -39,9 +42,9 @@ const Footer = () => {
           </div>
 
           {/* Location */}
-          <div className="w-full min-w-[14rem] max-w-[16.5rem] flex-1 basis-[calc(50%-1.5rem)] sm:basis-[calc(50%-1.5rem)] lg:basis-0 lg:flex-none">
-            <h4 className="text-lg mb-6 tracking-wider text-white">LOCATION</h4>
-            <p className="font-montserrat mb-6 text-sm leading-relaxed text-white/90">
+          <div className={footerColumnClass}>
+            <h4 className="text-xl mb-7 tracking-wider text-white">LOCATION</h4>
+            <p className="font-montserrat mb-7 text-base leading-relaxed text-white/90">
               {BUSINESS_ADDRESS_LINES.map((line) => (
                 <span key={line} className="block">
                   {line}
@@ -64,7 +67,7 @@ const Footer = () => {
                 className="border border-white/20 bg-white/5 p-2 rounded-sm text-white hover:bg-[#e63946] hover:text-white hover:border-[#e63946] transition-all"
                 aria-label="Instagram"
               >
-                <Instagram size={20} />
+                <Instagram size={22} />
               </a>
               {FACEBOOK_URL ? (
                 <a
@@ -74,14 +77,14 @@ const Footer = () => {
                   className="border border-white/20 bg-white/5 p-2 rounded-sm text-white hover:bg-[#e63946] hover:text-white hover:border-[#e63946] transition-all"
                   aria-label="Facebook"
                 >
-                  <Facebook size={20} />
+                  <Facebook size={22} />
                 </a>
               ) : (
                 <span
                   className="border border-white/20 bg-white/5 p-2 rounded-sm text-white/70"
                   title="Add VITE_FACEBOOK_URL to link this icon"
                 >
-                  <Facebook size={20} aria-hidden />
+                  <Facebook size={22} aria-hidden />
                 </span>
               )}
               {YOUTUBE_URL ? (
@@ -92,23 +95,23 @@ const Footer = () => {
                   className="border border-white/20 bg-white/5 p-2 rounded-sm text-white hover:bg-[#e63946] hover:text-white hover:border-[#e63946] transition-all"
                   aria-label="YouTube"
                 >
-                  <Youtube size={20} />
+                  <Youtube size={22} />
                 </a>
               ) : (
                 <span
                   className="border border-white/20 bg-white/5 p-2 rounded-sm text-white/70"
                   title="Add VITE_YOUTUBE_URL to link this icon"
                 >
-                  <Youtube size={20} aria-hidden />
+                  <Youtube size={22} aria-hidden />
                 </span>
               )}
             </div>
           </div>
 
           {/* Contact Us */}
-          <div className="w-full min-w-[14rem] max-w-[16.5rem] flex-1 basis-[calc(50%-1.5rem)] sm:basis-[calc(50%-1.5rem)] lg:basis-0 lg:flex-none">
-            <h4 className="text-lg mb-6 tracking-wider text-white">CONTACT US</h4>
-            <div className="font-montserrat space-y-4 text-sm text-white">
+          <div className={footerColumnClass}>
+            <h4 className="text-xl mb-7 tracking-wider text-white">CONTACT US</h4>
+            <div className="font-montserrat space-y-4 text-base text-white">
               <a href={`tel:${BUSINESS_PHONE_E164}`} className="block hover:text-[#c5e840] transition-colors">
                 {BUSINESS_PHONE_DISPLAY}
               </a>
@@ -126,9 +129,9 @@ const Footer = () => {
           </div>
 
           {/* Careers */}
-          <div className="w-full min-w-[14rem] max-w-[16.5rem] flex-1 basis-[calc(50%-1.5rem)] sm:basis-[calc(50%-1.5rem)] lg:basis-0 lg:flex-none">
-            <h4 className="text-lg mb-6 tracking-wider text-white">CAREERS</h4>
-            <div className="font-montserrat space-y-3 text-sm">
+          <div className={footerColumnClass}>
+            <h4 className="text-xl mb-7 tracking-wider text-white">CAREERS</h4>
+            <div className="font-montserrat space-y-3.5 text-base">
               <Link to="/contact" className={`${footerUnderlineLink} block w-fit`}>
                 Join
               </Link>
@@ -144,7 +147,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mx-auto max-w-[1200px] border-t border-white/10 pt-8">
+        <div className="mx-auto max-w-[1400px] border-t border-white/10 pt-8">
           <p className="text-center text-xs text-white/60">
             © 2026 MotoGearsPitstop. All rights reserved.
           </p>

@@ -9,7 +9,6 @@ import FeaturedDealsBanner from '@/components/home/FeaturedDealsBanner';
 import ShopByBrands from '@/components/home/ShopByBrands';
 import WhatsAppCommunity from '@/components/home/WhatsAppCommunity';
 import NewArrivals from '@/components/home/NewArrivals';
-import ShopBySpecificBrands from '@/components/home/ShopBySpecificBrands';
 import ShopByBikeShowcase from '@/components/home/ShopByBikeShowcase';
 import FeaturedCollections from '@/components/home/FeaturedCollections';
 import ModernTechSection from '@/components/home/ModernTechSection';
@@ -33,7 +32,6 @@ const HomePage = () => {
         <ShopByBrands />
         <WhatsAppCommunity />
         <NewArrivals />
-        <ShopBySpecificBrands />
         <ShopByBikeShowcase />
         <FeaturedCollections />
         <ModernTechSection />

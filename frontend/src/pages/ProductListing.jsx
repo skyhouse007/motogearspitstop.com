@@ -296,7 +296,7 @@ const ProductListing = () => {
         jsonLd={listingJsonLd}
       />
 
-      <div className="min-h-screen bg-gradient-to-b from-white via-gray-50/50 to-white py-6 pb-12 sm:pb-16">
+      <div className="min-h-screen bg-white py-6 pb-12 sm:pb-16">
         <div className="max-w-[1600px] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           {/* ═══════ HEADER ═══════ */}
           <SearchResultsHeader
