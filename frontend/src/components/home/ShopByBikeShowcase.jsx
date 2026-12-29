@@ -12,42 +12,42 @@ const CATEGORIES = [
     name: 'Adventure',
     tagline: 'Conquer Any Terrain',
     count: '220+',
-    img: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790420462/adventure_hrdho6.avif'),
+    img: '',
     link: productsUrl({ category: 'Touring' }),
   },
   {
     name: 'Street',
     tagline: 'Urban Domination',
     count: '180+',
-    img: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790420587/street_pppvcx.avif'),
+    img: '',
     link: productsUrl({ category: 'Riding Gear' }),
   },
   {
     name: 'Cruiser',
     tagline: 'Ride In Style',
     count: '150+',
-    img: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790420463/cruiser_gwzswk.avif'),
+    img: '',
     link: productsUrl({ category: 'Bike Accessories' }),
   },
   {
     name: 'Sport',
     tagline: 'Track Ready',
     count: '300+',
-    img: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790420537/sports_p8ejgv.jpg'),
+    img: '',
     link: productsUrl({ category: 'Performance Parts' }),
   },
   {
     name: 'Classic',
     tagline: 'Timeless Legacy',
     count: '120+',
-    img: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790420465/classic_a7txjw.jpg'),
+    img: '',
     link: productsUrl({ category: 'Riding Gear' }),
   },
   {
     name: 'Scooter',
     tagline: 'Everyday Freedom',
     count: '90+',
-    img: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790420533/scooter_dnipvx.avif'),
+    img: '',
     link: productsUrl({ category: 'Bike Accessories' }),
   },
 ];
@@ -134,13 +134,15 @@ const ShopByBikeShowcase = () => {
                   <div className="absolute inset-2 rounded-full border-2 border-black/10 group-hover:border-red-600 group-hover:animate-pulse transition-colors duration-300 transform-gpu" />
 
                   {/* Image circle */}
-                  <div className="absolute inset-4 rounded-full overflow-hidden bg-white shadow-lg group-hover:shadow-2xl group-hover:shadow-red-600/20 transition-all duration-500 transform-gpu">
-                    <img
-                      src={cat.img}
-                      alt={cat.name}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110 transform-gpu"
-                    />
+                  <div className="absolute inset-4 rounded-full overflow-hidden bg-gray-200 shadow-lg group-hover:shadow-2xl group-hover:shadow-red-600/20 transition-all duration-500 transform-gpu">
+                    {cat.img ? (
+                      <img
+                        src={cat.img}
+                        alt={cat.name}
+                        loading="lazy"
+                        className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110 transform-gpu"
+                      />
+                    ) : null}
 
                     {/* Red overlay on hover */}
                     <div className="absolute inset-0 bg-gradient-to-br from-red-600/40 to-transparent opacity-0 group-hover:opacity-20 transition-opacity duration-500 pointer-events-none" />

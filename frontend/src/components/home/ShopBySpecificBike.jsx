@@ -249,12 +249,12 @@ const SpecGauge = ({ icon: Icon, label, value, unit, max = 300, color = '#ef4444
 // BIKES DATA (WITH RPM SPECS)
 // ═══════════════════════════════════════════════════════════
 const BIKES_DATA = [
-  { id: 'rs457', name: 'Aprilia RS 457', shortName: 'RS 457', brand: 'Aprilia', category: 'Sport', year: '2024', bhp: '47', cc: '457', speed: '180', idleRpm: 1300, maxRpm: 11500, redlineRpm: 10000, image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420221/Aprilla_sgqr0p_vvuaoa.jpg' },
-  { id: 'rtx300', name: 'Apache RTX 300', shortName: 'RTX 300', brand: 'TVS', category: 'Naked', year: '2024', bhp: '35', cc: '300', speed: '160', idleRpm: 1400, maxRpm: 10500, redlineRpm: 9000, image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420222/tvs-rtsx-0-1770097813_n7ikeo_ry2orz.avif' },
-  { id: 'him450', name: 'Himalayan 450', shortName: 'Himalayan', brand: 'Royal Enfield', category: 'Adventure', year: '2024', bhp: '40', cc: '452', speed: '155', idleRpm: 1200, maxRpm: 9000, redlineRpm: 8000, image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420221/2_ybj2rd_octnps.avif' },
-  { id: 'z900', name: 'Kawasaki Z900', shortName: 'Z900', brand: 'Kawasaki', category: 'Superbike', year: '2024', bhp: '125', cc: '948', speed: '250', idleRpm: 1100, maxRpm: 13000, redlineRpm: 11000, image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420221/6929e135-b127-4b2b-ba6c-6428e9942784_prqssd_zoibh1.png' },
-  { id: 'xsr155', name: 'Yamaha XSR 155', shortName: 'XSR 155', brand: 'Yamaha', category: 'Retro', year: '2024', bhp: '19', cc: '155', speed: '140', idleRpm: 1400, maxRpm: 11500, redlineRpm: 10000, image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420224/xsr_black_lulcuy_otxykn.webp' },
-  { id: 'yezdiadv', name: 'Yezdi Adventure', shortName: 'Yezdi ADV', brand: 'Yezdi', category: 'Adventure', year: '2025', bhp: '29', cc: '334', speed: '145', idleRpm: 1300, maxRpm: 9500, redlineRpm: 8200, image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420222/ltp0cgb_1838720_trnc2c_rpq7px.avif' },
+  { id: 'rs457', name: 'Aprilia RS 457', shortName: 'RS 457', brand: 'Aprilia', category: 'Sport', year: '2024', bhp: '47', cc: '457', speed: '180', idleRpm: 1300, maxRpm: 11500, redlineRpm: 10000, image: '' },
+  { id: 'rtx300', name: 'Apache RTX 300', shortName: 'RTX 300', brand: 'TVS', category: 'Naked', year: '2024', bhp: '35', cc: '300', speed: '160', idleRpm: 1400, maxRpm: 10500, redlineRpm: 9000, image: '' },
+  { id: 'him450', name: 'Himalayan 450', shortName: 'Himalayan', brand: 'Royal Enfield', category: 'Adventure', year: '2024', bhp: '40', cc: '452', speed: '155', idleRpm: 1200, maxRpm: 9000, redlineRpm: 8000, image: '' },
+  { id: 'z900', name: 'Kawasaki Z900', shortName: 'Z900', brand: 'Kawasaki', category: 'Superbike', year: '2024', bhp: '125', cc: '948', speed: '250', idleRpm: 1100, maxRpm: 13000, redlineRpm: 11000, image: '' },
+  { id: 'xsr155', name: 'Yamaha XSR 155', shortName: 'XSR 155', brand: 'Yamaha', category: 'Retro', year: '2024', bhp: '19', cc: '155', speed: '140', idleRpm: 1400, maxRpm: 11500, redlineRpm: 10000, image: '' },
+  { id: 'yezdiadv', name: 'Yezdi Adventure', shortName: 'Yezdi ADV', brand: 'Yezdi', category: 'Adventure', year: '2025', bhp: '29', cc: '334', speed: '145', idleRpm: 1300, maxRpm: 9500, redlineRpm: 8200, image: '' },
 ];
 
 const CATEGORY_COLORS = {
@@ -291,15 +291,16 @@ const HorizontalAccordionCard = ({ bike, idx, isActive, onActivate, onShop, soun
       } bg-gray-950`}
     >
       {/* Background Image */}
-      <div className="absolute inset-0">
-        <img
-          src={bike.image}
-          alt={bike.name}
-          className={`w-full h-full object-cover object-center transition-transform duration-700 ${
-            isActive ? 'scale-105 grayscale-0' : 'scale-110 grayscale brightness-50'
-          }`}
-          onError={(e) => { e.target.src = 'https://placehold.co/600x800/111827/ef4444?text=MOTORCYCLE'; }}
-        />
+      <div className="absolute inset-0 bg-gray-950">
+        {bike.image ? (
+          <img
+            src={bike.image}
+            alt={bike.name}
+            className={`w-full h-full object-cover object-center transition-transform duration-700 ${
+              isActive ? 'scale-105 grayscale-0' : 'scale-110 grayscale brightness-50'
+            }`}
+          />
+        ) : null}
         <div className="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/60 to-transparent" />
         <div className={`absolute inset-0 transition-opacity duration-500 ${isActive ? 'bg-black/30' : 'bg-black/60'}`} />
       </div>
@@ -459,11 +460,15 @@ const GridCard = ({ bike, idx, onShop, soundEnabled }) => {
       onClick={() => onShop(bike.name)}
       className="group relative aspect-[3/4] rounded-2xl overflow-hidden cursor-pointer bg-gray-950 border border-white/10 hover:border-red-500/50 transition-all duration-300 shadow-xl"
     >
-      <img
-        src={bike.image}
-        alt={bike.name}
-        className="w-full h-full object-cover transition-transform duration-700 grayscale-[30%] group-hover:grayscale-0 group-hover:scale-110"
-      />
+      {bike.image ? (
+        <img
+          src={bike.image}
+          alt={bike.name}
+          className="w-full h-full object-cover transition-transform duration-700 grayscale-[30%] group-hover:grayscale-0 group-hover:scale-110"
+        />
+      ) : (
+        <div className="w-full h-full bg-gray-950" />
+      )}
       <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
 
       {/* Top category badge */}

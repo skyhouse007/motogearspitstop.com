@@ -9,25 +9,25 @@ const SUB_CATEGORIES = [
     name: 'Saddle Bags',
     icon: Package,
     count: '45+',
-    img: 'https://res.cloudinary.com/rteryyle/image/upload/v1790423032/Saddle_Bags_mul05z.webp',
+    img: '',
   },
   {
     name: 'Tank Bags',
     icon: Package,
     count: '32+',
-    img: 'https://res.cloudinary.com/rteryyle/image/upload/v1790423033/Tank_Bags_nnjcib.webp',
+    img: '',
   },
   {
     name: 'Top Boxes',
     icon: Package,
     count: '28+',
-    img: 'https://res.cloudinary.com/rteryyle/image/upload/v1790423035/Top_Boxes_eoudzq.webp',
+    img: '',
   },
   {
     name: 'Mounts',
     icon: Navigation,
     count: '55+',
-    img: 'https://res.cloudinary.com/rteryyle/image/upload/v1790423031/Mounts_p5dtfw.webp',
+    img: '',
   },
 ];
 
@@ -92,15 +92,7 @@ const TouringShowcase = () => {
         {/* ═══════ HERO PANEL ═══════ */}
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden h-[500px] sm:h-[600px] lg:h-[640px] shadow-2xl border-2 border-gray-900 group">
           {/* Background image */}
-          <motion.img
-            initial={{ scale: 1.1 }}
-            whileInView={{ scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.2, ease: 'easeOut' }}
-            src="https://res.cloudinary.com/twjztvms/image/upload/v1784022518/touring_fbhs8o.jpg"
-            alt="Adventure Touring"
-            className="w-full h-full object-cover"
-          />
+          <div className="w-full h-full bg-gradient-to-br from-gray-950 via-black to-gray-900" />
 
           {/* Multi-layer overlay */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/50 to-black/20" />
@@ -296,15 +288,16 @@ const TouringShowcase = () => {
                   to={productsUrl({ category: 'Touring', subcategory: item.name })}
                   className="group relative block h-36 sm:h-44 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-red-600/15 border border-gray-100 hover:border-red-200 transition-all duration-500"
                 >
-                  <img
-                    src={item.img}
-                    alt={item.name}
-                    loading="lazy"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 brightness-95 group-hover:brightness-100"
-                    onError={(e) => {
-                      e.target.src = 'https://placehold.co/400x400/f5f5f5/dc2626?text=' + encodeURIComponent(item.name);
-                    }}
-                  />
+                  {item.img ? (
+                    <img
+                      src={item.img}
+                      alt={item.name}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 brightness-95 group-hover:brightness-100"
+                    />
+                  ) : (
+                    <div className="w-full h-full bg-gray-900" />
+                  )}
 
                   {/* Gradient */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent group-hover:from-black/70 transition-all duration-500" />

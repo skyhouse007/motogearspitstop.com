@@ -14,7 +14,7 @@ const GEARS = [
     description: 'DOT, ECE 22.06 & ISI certified helmets built for maximum impact dispersion.',
     count: '120+',
     stat: '5★ Safety',
-    image: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Helmet_SXE_l1sz04_c6eyqw.webp'),
+    image: '',
   },
   {
     name: 'Jackets',
@@ -22,7 +22,7 @@ const GEARS = [
     description: 'CE Level 2 armor with abrasion-resistant Cordura® and mesh ventilation.',
     count: '80+',
     stat: 'CE Level 2',
-    image: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Raida_Jacket_itrknv_ijnycz.jpg'),
+    image: '',
   },
   {
     name: 'Gloves',
@@ -30,7 +30,7 @@ const GEARS = [
     description: 'Knuckle protection with TPU sliders and touchscreen-compatible fingertips.',
     count: '65+',
     stat: 'All Season',
-    image: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790422587/GLOVES_rik2zf_gdrpwx.webp'),
+    image: '',
   },
   {
     name: 'Boots',
@@ -38,7 +38,7 @@ const GEARS = [
     description: 'Rigid shank soles with reinforced toe caps and ankle torsion control.',
     count: '45+',
     stat: 'Waterproof',
-    image: optimizeImg('https://res.cloudinary.com/rteryyle/image/upload/v1790422586/Boots_kehggs_amtal1.webp'),
+    image: '',
   },
 ];
 
@@ -149,12 +149,16 @@ const RidingGearShowcase = () => {
                   } overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-lg hover:shadow-2xl hover:shadow-red-500/15 hover:border-red-600 transition-all duration-500 transform-gpu`}
                 >
                   {/* Background Image */}
-                  <img
-                    src={gear.image}
-                    alt={gear.name}
-                    loading="lazy"
-                    className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 filter brightness-95 group-hover:brightness-100 transform-gpu"
-                  />
+                  {gear.image ? (
+                    <img
+                      src={gear.image}
+                      alt={gear.name}
+                      loading="lazy"
+                      className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 filter brightness-95 group-hover:brightness-100 transform-gpu"
+                    />
+                  ) : (
+                    <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200" />
+                  )}
 
                   {/* Light Contrast Scrim Layer (White Bottom Fade) */}
                   <div className="absolute inset-0 bg-gradient-to-t from-white via-white/85 to-transparent opacity-95 group-hover:opacity-90 transition-opacity duration-500" />

@@ -10,7 +10,7 @@ const slides = [
   {
     id: 0,
     image:
-      'https://res.cloudinary.com/rteryyle/image/upload/v1790418823/hero1.jpg',
+      '',
     badge: 'New Season Collection',
     heading: ['RIDE WITHOUT', 'LIMITS'],
     headingAccent: 'LIMITS',
@@ -25,7 +25,7 @@ const slides = [
   {
     id: 1,
     image:
-      'https://res.cloudinary.com/rteryyle/image/upload/v1790418823/hero2.png',
+      '',
     badge: 'Performance Series',
     heading: ['BORN FOR THE', 'TRACK'],
     headingAccent: 'TRACK',
@@ -37,7 +37,7 @@ const slides = [
   {
     id: 2,
     image:
-      'https://res.cloudinary.com/rteryyle/image/upload/v1790418821/hero4.jpg',
+      '',
     badge: 'Rider Essentials',
     heading: ['GEAR UP FOR', 'ADVENTURE'],
     headingAccent: 'ADVENTURE',
@@ -49,7 +49,7 @@ const slides = [
   {
     id: 3,
     image:
-      'https://res.cloudinary.com/rteryyle/image/upload/v1790418819/hero3.avif',
+      '',
     badge: 'Exclusive Brands',
     heading: ['WORLD-CLASS', 'BRANDS'],
     headingAccent: 'BRANDS',
@@ -109,11 +109,6 @@ const HeroCarousel = () => {
     [currentIndex, startInterval]
   );
 
-  const handleImageError = (e) => {
-    e.target.src =
-      'https://placehold.co/1920x1080/111827/374151?text=MotoGearsPitstop';
-  };
-
   const slide = slides[currentIndex];
 
   const imageVariants = {
@@ -157,13 +152,16 @@ const HeroCarousel = () => {
           transition={{ duration: 0.9, ease: [0.77, 0, 0.175, 1] }}
           className="absolute inset-0 will-change-transform"
         >
-          <img
-            src={slide.image}
-            alt={`Slide ${currentIndex + 1}`}
-            loading={currentIndex === 0 ? 'eager' : 'lazy'}
-            onError={handleImageError}
-            className="w-full h-full object-cover object-center"
-          />
+          {slide.image ? (
+            <img
+              src={slide.image}
+              alt={`Slide ${currentIndex + 1}`}
+              loading={currentIndex === 0 ? 'eager' : 'lazy'}
+              className="w-full h-full object-cover object-center"
+            />
+          ) : (
+            <div className="w-full h-full bg-gradient-to-br from-gray-950 via-black to-gray-900" />
+          )}
 
           {/* Overlays */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/10" />

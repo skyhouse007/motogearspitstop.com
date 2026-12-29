@@ -20,7 +20,7 @@ const BRANDS = [
     tagline: 'Illuminate The Ride',
     description: 'Premium auxiliary lighting and mounting systems engineered for extreme adventure and touring.',
     products: '45+ Products',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790580973/maddog_bqfpeb_ljtljq.png',
+    image: '',
     params: { brand: 'Maddog' },
   },
   {
@@ -28,7 +28,7 @@ const BRANDS = [
     tagline: 'Performance Exhausts',
     description: 'Race-inspired stainless steel exhausts engineered for optimal backpressure and performance.',
     products: '30+ Products',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790580973/red-rooster-performance-international-pvt-ltd-cheemasandra-bangalore-sports-bike-exhaust-dealers_yzni94.avif',
+    image: '',
     params: { search: 'Red Rooster' },
   },
   {
@@ -36,7 +36,7 @@ const BRANDS = [
     tagline: 'Ride Smarter',
     description: 'Plug-and-play electronic fuel management systems for optimized torque and engine efficiency.',
     products: '20+ Products',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790580973/fuel_x_c7c6v5_fly1fq.png',
+    image: '',
     params: { search: 'FuelX Pro+' },
   },
   {
@@ -44,7 +44,7 @@ const BRANDS = [
     tagline: 'Stop With Confidence',
     description: 'Precision Japanese brake pads designed for maximum bite, thermal resistance, and longevity.',
     products: '25+ Products',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790580973/VESRAH-1_qjbosf_ravfvn.jpg',
+    image: '',
     params: { search: 'Vesrah Brake pads' },
   },
   {
@@ -52,7 +52,7 @@ const BRANDS = [
     tagline: 'Ride Cool',
     description: 'Advanced helmet cooling and ventilation technology built specifically for hot conditions.',
     products: '15+ Products',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790580973/bluarmor_zwpmjb.webp',
+    image: '',
     params: { brand: 'BluArmor' },
   },
   {
@@ -60,7 +60,7 @@ const BRANDS = [
     tagline: 'Stay Connected',
     description: 'Long-range Bluetooth mesh intercoms for seamless group communications on every ride.',
     products: '18+ Products',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790580973/EJAEA_ktdezx_hvvvlp.webp',
+    image: '',
     params: { brand: 'EJEAS Intercom' },
   },
 ];
@@ -129,10 +129,6 @@ const ShopBySpecificBrands = () => {
     },
     [clearFilters, navigate]
   );
-
-  const handleImageError = (e) => {
-    e.target.src = 'https://placehold.co/800x600/f3f4f6/dc2626?text=BRAND+IMAGE';
-  };
 
   return (
     <section className="relative py-12 sm:py-16 lg:py-24 bg-neutral-50 text-neutral-900 overflow-hidden">
@@ -210,12 +206,15 @@ const ShopBySpecificBrands = () => {
                 transition={{ duration: 0.5, ease: 'easeOut' }}
                 className="absolute inset-0"
               >
-                <img
-                  src={activeBrand.image}
-                  alt={activeBrand.name}
-                  onError={handleImageError}
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
-                />
+                {activeBrand.image ? (
+                  <img
+                    src={activeBrand.image}
+                    alt={activeBrand.name}
+                    className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="w-full h-full bg-neutral-900" />
+                )}
                 {/* High-Contrast Dark Gradient Overlay for Banner Text Legibility */}
                 <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/60 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-r from-neutral-950/80 via-transparent to-transparent" />
@@ -291,12 +290,13 @@ const ShopBySpecificBrands = () => {
                       {/* Left: Thumbnail & Brand Details */}
                       <div className="flex items-center gap-3.5 min-w-0">
                         <div className="relative w-12 h-12 rounded-xl bg-neutral-100 overflow-hidden shrink-0 border border-neutral-200">
-                          <img
-                            src={brand.image}
-                            alt={brand.name}
-                            onError={handleImageError}
-                            className="w-full h-full object-cover object-center"
-                          />
+                          {brand.image ? (
+                            <img
+                              src={brand.image}
+                              alt={brand.name}
+                              className="w-full h-full object-cover object-center"
+                            />
+                          ) : null}
                         </div>
 
                         <div className="min-w-0">

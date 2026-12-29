@@ -4,7 +4,7 @@ const catalogProducts = [
         name: 'RYNOX AIR GT 4 JACKET- CE CERTIFIED CLASS A',
         price: 8499,
         discount: 15,
-        image: 'https://ik.imagekit.io/75x3dyvaw/Product%201-10/product/product1_eeoev4.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/Raida_Jacket_itrknv_i00fes.jpg',
         galleryImages: [
             'https://ik.imagekit.io/75x3dyvaw/Product%201-10/gallery/galleryp11_kv6f8u.webp',
             'https://ik.imagekit.io/75x3dyvaw/Product%201-10/gallery/galleryp13_dfemmh.webp',
@@ -56,7 +56,7 @@ const catalogProducts = [
         name: 'Royal Enfield SUM GUARD FOR HIMALAYAN 450',
         price: 2500,
         discount: 10,
-        image: 'https://ik.imagekit.io/75x3dyvaw/Product%201-10/product/product3_f70tti.jpg',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790423032/Saddle_Bags_mul05z.webp',
         galleryImages: [
             'https://ik.imagekit.io/75x3dyvaw/Product%201-10/gallery/galleryp31_gpz7yb.jpg',
             'https://ik.imagekit.io/75x3dyvaw/Product%201-10/gallery/galleryp32_idsmuq.png',
@@ -186,7 +186,7 @@ const catalogProducts = [
         name: 'Mototrendz Traction Pads for KTM Duke 250 / 390 Gen 2',
         price: 999,
         discount: 0,
-        image: 'https://ik.imagekit.io/75x3dyvaw/Product%201-10/product/product8_y9bqk7.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Helmet_SXE_l1sz04_c6eyqw.webp',
         galleryImages: [
             'https://ik.imagekit.io/75x3dyvaw/Product%201-10/gallery/galleryp81_hbasvj.webp',
             'https://ik.imagekit.io/75x3dyvaw/Product%201-10/gallery/galleryp82_dbm0zc.webp',
@@ -1277,11 +1277,11 @@ const catalogProducts = [
         name: 'Rynox Navigator Backpack 30L',
         price: 3599,
         discount: 25,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1790589046/product50_axjsdv_v94mdq.jpg',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1790589273/galleryp501_zqsfsq_ayooj9.jpg',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1790589274/galleryp502_oerop3_mgmxxh.jpg',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1790589276/galleryp503_nygted_aaiipt.jpg'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Touring',
         subcategory: 'Backpacks',
@@ -2598,11 +2598,11 @@ const catalogProducts = [
         name: 'MOTO CARE CNC CARRIER WITH BACKREST FOR 2025 KTM ADVENTURE 250/390',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091180/product101_ouyua7.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product101_ouyua7_TO6nF_xhad.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091262/galleryp1011_r1fmuc.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091262/galleryp1012_oahkpu.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091261/galleryp1013_ztc1gq.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1011_r1fmuc_6IW5LUh2WB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1012_oahkpu_m0V4mLOUTG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1013_ztc1gq_baQgypycIj.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -2624,11 +2624,11 @@ const catalogProducts = [
         name: 'MOTO CARE HANDLE BAR RISER FOR 2025 KTM ADVENTURE 250/390',
         price: 880,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091180/product102_bm3tdq.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product102_bm3tdq_Pj3AZpQOm5.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091260/galleryp1023_qvf9qy.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091260/galleryp1022_jlfxig.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091261/galleryp1021_cchhvl.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1023_qvf9qy_tooaLNhAgW.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1022_jlfxig_D7JzUgTAq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1021_cchhvl_0rnfE0Nnps.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2650,11 +2650,11 @@ const catalogProducts = [
         name: 'MOTO CARE CRASH GUARD WITH DUAL SLIDERS (ORANGE) FOR 2025 KTM ADVENTURE 250/390',
         price: 5600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091180/product103_hqa9g2.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product103_hqa9g2_Mh1Dvonz6.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091258/galleryp1033_jq0dwm.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091259/galleryp1032_txvudo.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091259/galleryp1031_uezzlg.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1033_jq0dwm_BUyD8ZJb5G.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1032_txvudo_pruDOYx3V.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1031_uezzlg_b6PVcePGS.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2676,11 +2676,11 @@ const catalogProducts = [
         name: 'MOTO CARE FOOTREST FOR 2025 KTM ADVENTURE 250/390',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091179/product104_n6olct.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product104_n6olct_l20pPGunrW.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091257/galleryp1043_icc25y.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091257/galleryp1042_whlz5t.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091258/galleryp1041_km4bog.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1043_icc25y_fAqJi9Go4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1042_whlz5t_7fCJ9B4kTk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1041_km4bog_x54clsaGzP.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2702,11 +2702,11 @@ const catalogProducts = [
         name: 'MOTO CARE CRASH GUARD WITH DUAL SLIDERS FOR 2025 KTM ADVENTURE 250/390',
         price: 5600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091179/product105_ly1jot.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product105_ly1jot_Sf8t0ZOqnD.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091255/galleryp1053_pjof8u.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091255/galleryp1052_v2hgup.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091256/galleryp1051_d1uoxu.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1053_pjof8u_MVK0jjbLaF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1052_v2hgup_qHuKjB_8i.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1051_d1uoxu_eR8maWwhf.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2728,11 +2728,11 @@ const catalogProducts = [
         name: 'MOTO CARE UPPER CRASH GUARD FOR 2025 KTM ADVENTURE 250/390',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091179/product106_oetdtt.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product106_oetdtt_-DfXgJzts.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091253/galleryp1063_zvdibb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091254/galleryp1062_wmtdmh.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091254/galleryp1061_t1ggra.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1063_zvdibb_H_qogB_37-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1062_wmtdmh_PfXkUY7h5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1061_t1ggra_aGRKxC-xzt.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2754,11 +2754,11 @@ const catalogProducts = [
         name: 'MOTO CARE SADDLE STAY WITH PLATE FOR 2025 KTM ADVENTURE 250/390',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091180/pro107_dzm38m.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro107_dzm38m_opB1QCMyv.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091252/galleryp1073_p4g0mi.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091253/galleryp1072_oamfh9.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091253/galleryp1071_eawlzw.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1073_p4g0mi_oNbMbqyhg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1072_oamfh9_hbAdZ0RB2W.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1071_eawlzw_TmbLY2__u.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle bags',
@@ -2780,11 +2780,11 @@ const catalogProducts = [
         name: 'MOTO CARE RADIATOR GUARD FOR 2025 KTM ADVENTURE 250/390',
         price: 1440,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091179/pro108_dtrx5v.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro108_dtrx5v_kJdsI48sPv.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091250/galleryp1083_cqayx0.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091251/galleryp1082_sjn5tj.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091251/galleryp1081_bzajag.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1083_cqayx0_rCNSwxn-5p.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1082_sjn5tj_xTUYqPjMkJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1081_bzajag_hAkVjxr00.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2806,11 +2806,11 @@ const catalogProducts = [
         name: 'MOTO CARE FORK PROTECTOR FOR 2025 KTM ADVENTURE 250/390',
         price: 1440,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091179/pro109_tb0uj2.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro109_tb0uj2_8KwHpAepZ4.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091232/galleryp1101_zsmav1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091232/galleryp1092_dt8h0d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784091232/galleryp1093_n0op6q.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1101_zsmav1_EHUp5iFZXC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1092_dt8h0d_7cKW3_pVYl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1093_n0op6q_8181EBJmZe.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2858,11 +2858,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield POLYCARBONATE VISOR FOR CLASSIC',
         price: 1920,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092159/product111_lkifqb.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product111_lkifqb_mVwAZp8Jn.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092196/galleryp1111_d63cyl.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092196/galleryp1112_efqucj.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092196/galleryp1113_sdrsgu.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1111_d63cyl_xi6r6WGWj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1112_efqucj_1ixqU45ktM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1113_sdrsgu_egqOJOd6R.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
@@ -2884,11 +2884,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield AIR FLY WITH ROPE FOR CLASSIC 350',
         price: 3800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092159/product112_ia3zdu.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/product112_ia3zdu_GjgJLXsnPR.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092194/galleryp1123_ektlvt.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092195/galleryp1122_icodjm.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092195/galleryp1121_d8wjgz.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1123_ektlvt_QsN-U3-_x7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1122_icodjm_EpCdDYJay6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1121_d8wjgz_zgkgn4gmo.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2910,11 +2910,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield DIAMOND CRASH GUARD WITHOUT ROPE (16 GAUGE) FOR CLASSIC 350',
         price: 1120,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092158/pro113_lf91ml.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro113_lf91ml_BCInzoP9-Q.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092193/galleryp1133_eo9t74.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092193/galleryp1132_hde3oh.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092194/galleryp1131_gfeyls.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1133_eo9t74_AzOMiEeOUK.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1132_hde3oh_v0dR_H-o-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1131_gfeyls_snOZb2lD0e.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2936,11 +2936,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SUM GUARD FOR CONTINENTAL GT650',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092158/pro114_s0kxba.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro114_s0kxba_lY4tr2E2JR.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092193/galleryp1141_nchkbe.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092192/galleryp1142_e1njko.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092192/galleryp1143_aqun8o.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1141_nchkbe_xhZ7ES2HAs.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1142_e1njko_PtwQzbq1E.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1143_aqun8o_R42DVd68Ve.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2962,11 +2962,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR CONTINENTAL GT650',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092158/pro115_niokmi.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro115_niokmi_mkFSAJE5Q.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092190/galleryp1153_ktumgz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092191/galleryp1152_ofb2sh.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092191/galleryp1151_tsoac4.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1153_ktumgz_RMrHEt4A-c.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1152_ofb2sh_QkD2kX00x.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1151_tsoac4_zw1dDAxX6.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -2988,11 +2988,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CARRIER WITH BACKREST FOR CONTINENTAL GT650',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092157/pro116_o1gdtb.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro116_o1gdtb_Jc8sAy35ql.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092189/galleryp1163_zry2iq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092190/galleryp1162_okdjpj.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092190/galleryp1161_shlmyu.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1163_zry2iq_TxS7mWhKoc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1162_okdjpj_zk2Egtb0iy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1161_shlmyu_mROdMJhuAZ.png'
         ],
         category: 'Tour',
         subcategory: 'Racks',
@@ -3014,11 +3014,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield HEADLIGHT GRILL FOR CONTINENTAL GT650',
         price: 1040,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092158/pro117_f8jvyb.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro117_f8jvyb_rsVjWJg3fv.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092188/galleryp1173_whvuao.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092188/galleryp1172_sliozz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092189/galleryp1171_afxp6l.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1173_whvuao_JQAMCddGM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1172_sliozz_e8oBNTzgqi.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1171_afxp6l_c1piM3z1dY.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3040,11 +3040,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield RADIATOR GUARD FOR CONTINENTAL GT650',
         price: 720,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092157/pro118_vqlwde.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro118_vqlwde_JvcwNQaFsb.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092187/galleryp1183_nqqeok.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092187/galleryp1182_fpjyes.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092188/galleryp1181_h7dxs2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1183_nqqeok_l5fqBD1lM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1182_fpjyes_tWi68IgaZn.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1181_h7dxs2_f3JCOalkD.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3066,11 +3066,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield DOUBLE FOOTREST FOR CONTINENTAL GT650',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092157/pro119_p5ufiv.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro119_p5ufiv_TMAKqz6YU4.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092186/galleryp1193_n1w950.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092186/galleryp1192_u9tm2v.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092186/galleryp1191_bxfrmd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1193_n1w950_Uo3ygpRV3A.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1192_u9tm2v_pRYpfrkg9d.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1191_bxfrmd_tJoE4phPV6.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3092,11 +3092,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SMALL VISOR FOR CONTINENTAL GT650',
         price: 800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092156/pro120_gyyl4c.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro120_gyyl4c_kMrEKG0-WQ.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092185/galleryp1203_t8oewl.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092185/galleryp1201_sz3j8b.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784092185/galleryp1202_wrfckw.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1203_t8oewl_SwZ4GG-Hwt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1201_sz3j8b_7qGAlMAsvw.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1202_wrfckw_sQZ-yrtsj.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
@@ -3118,11 +3118,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY WITH PLATE FOR CONTINENTAL GT650',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093321/pro121_k7dbgv.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro121_k7dbgv_XSOXjFltc-.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093359/galleryp1213_yrltkt.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093360/galleryp1212_eq2c5a.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093360/galleryp1211_szkj4l.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1213_yrltkt_6xS_ArGNNi.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1212_eq2c5a_N8UAqnyOA7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1211_szkj4l_7Mekr8XIEi.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle Bags',
@@ -3144,11 +3144,11 @@ const catalogProducts = [
         name: 'MOTOCARE MANTIS RALLY TOWER TOURING WINDSHIELD WITH CLAMP KIT FOR ROYAL ENFIELD HIMALAYAN 411',
         price: 15200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093321/pro122_frnoxs.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro122_frnoxs_ZCeha6cL1Y.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093358/galleryp1223_ec8f82.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093358/galleryp1222_kpesvh.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093358/galleryp1221_hw0n1n.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1223_ec8f82_nFPqmySlOV.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1222_kpesvh_5yEenUd_i.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1221_hw0n1n_HPyJEEODt.jpg'
         ],
         category: 'Lighting',
         subcategory: 'Fog Lamps',
@@ -3170,11 +3170,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 2 - HEADLIGHT GRILL FOR HIMALAYAN',
         price: 1040,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093321/pro123_ibxypq.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro123_ibxypq_YT6VXrDLsH.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093356/galleryp1233_ic4pj1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093357/galleryp1232_tteeci.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093357/galleryp1231_igs4qb.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1233_ic4pj1_Psc9AcWOS2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1232_tteeci_-zaC8ampQm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1231_igs4qb_BeO7-yjUhS.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3196,11 +3196,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 3 DUAL SLIDER CRASH GUARD FOR HIMALAYAN',
         price: 4640,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093321/pro124_ziyffv.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro124_ziyffv_YbItZGomH.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093355/galleryp1243_dvbiau.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093355/galleryp1242_wuf4oy.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093355/galleryp1241_lgov7x.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1243_dvbiau_7A6L5rZQgY.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1242_wuf4oy_LwkWqcBhj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1241_lgov7x_kD6rGBkLRz.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3222,11 +3222,11 @@ const catalogProducts = [
         name: 'MOTO CARE TYPE 3 DUAL SLIDER CRASH GUARD FOR HIMALAYAN',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093320/pro125_omw3ki.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro125_omw3ki_g0EBRjamjK.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093353/galleryp1253_zsggs7.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093354/galleryp1252_xf7wn1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093354/galleryp1251_du3igc.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1253_zsggs7_4mxbLhEJ6Q.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1252_xf7wn1_u6PM5NBDf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1251_du3igc_j9dVjb2u37.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3248,11 +3248,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 2 DUAL SLIDER CRASH GUARD WITH PLATE FOR HIMALAYAN',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093320/pro126_g6lspf.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro126_g6lspf_4XZWM-jtfT.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093351/galleryp1263_krfh68.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093352/galleryp1262_o2qkgm.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093352/galleryp1261_xbqza2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1263_krfh68_4CG6eziM7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1262_o2qkgm_j1M-4sVWu1.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1261_xbqza2_2xOHqwtYVg.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3274,11 +3274,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 2 DUAL SLIDER CRASH GUARD FOR HIMALAYAN',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093320/pro127_j05i46.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro127_j05i46_2vtglQHBB.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093350/galleryp1273_qb7z8s.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093350/galleryp1272_jg7vkr.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093351/galleryp1271_fzabzv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1273_qb7z8s_P9u4nTjM7U.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1272_jg7vkr_jlQ1qSZMp9.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1271_fzabzv_YSKp34lhgm.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3300,11 +3300,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 1 DUAL SLIDER CRASH GUARD FOR HIMALAYAN - RED',
         price: 4800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093320/galleryp128_zdju6y.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp128_zdju6y_26DqXgvi__.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093349/galleryp1283_ktfj9i.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093349/galleryp1282_a0esw2.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093349/galleryp1281_zy39rp.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1283_ktfj9i_9MXRRDJLBM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1282_a0esw2_wWJOIEdY9n.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1281_zy39rp_5eV5I1tgUB.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3326,11 +3326,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER WITH PLATE AND BACKREST FOR HIMALAYAN - RED',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093320/pro129_s50379.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro129_s50379_iEGGtfTI2.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093348/galleryp1293_zl15sb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093348/galleryp1292_gz79et.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093348/galleryp1291_sh2rq5.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1293_zl15sb_-McPJblRM0.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1292_gz79et_dD3c94Lm6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1291_sh2rq5_mvWTHCTtnY.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3352,11 +3352,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CARRIER PLATE FOR HIMALAYAN - RED',
         price: 2880,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093320/pro130_xxdaex.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro130_xxdaex_1SMyF0SSD.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093347/galleryp1303_sqjcxe.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093347/galleryp1302_xwlsyb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784093347/galleryp1301_tlyllp.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1303_sqjcxe_jwlzHD6RH3.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1302_xwlsyb_vtWaK5caRt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/galleryp1301_tlyllp_HtoD4NO9B.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3378,11 +3378,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR HIMALAYAN',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094240/pro131_kwdww5.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro131_kwdww5_OySKm3TJL.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094453/gallery1313_ycxcdx.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094454/gallery1312_dwogrw.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094459/gallery1311_qsb9jq.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1313_ycxcdx_nkKxJmPlM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1312_dwogrw_5LoxTsPJM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1311_qsb9jq_8qUDt6aXX.jpg'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3404,11 +3404,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER WITH PLATE FOR HIMALAYAN - BLACK',
         price: 2560,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094239/pro132_frg43n.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro132_frg43n_uMn64f0OV.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094447/gallery1323_ezrsao.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094452/gallery1322_fhczb5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094453/gallery1321_ffesse.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1323_ezrsao_P8k5LgnNnE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1322_fhczb5_-rhwjRsVu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1321_ffesse_BGRFqQOjg.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3430,11 +3430,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield HANDLE WITH PLATE FOR HIMALAYAN',
         price: 1040,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094238/pro133_bcfv1s.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro133_bcfv1s_PvD_yer4Q.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094444/gallery1333_timfiz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094445/gallery1332_tcjgrz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094446/gallery1331_lbhyzv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1333_timfiz_DaUAVFCByP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1332_tcjgrz_kFzww5i5Rt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1331_lbhyzv_TVx4GI_h3t.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3456,11 +3456,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield MASTER CYLINDER CAP FOR HIMALAYAN',
         price: 400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094238/pro134_n2yzlf.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro134_n2yzlf_xEWnLZZ-B5.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094438/gallery1343_hn8e1s.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094439/gallery1342_mbdckd.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094440/gallery1341_jlsmt9.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1343_hn8e1s_aGqMZRjX7h.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1342_mbdckd_TsI-_WGAbv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1341_jlsmt9_t-04OxkNQ3.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3482,11 +3482,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY WITH FOOTREST FOR HIMALAYAN',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094237/pro135_siz2qz.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro135_siz2qz_-mH6iRUPW.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094432/gallery1353_aiu7cw.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094432/gallery1352_itdm47.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094433/gallery1351_kmbvol.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1353_aiu7cw_8CMrRBo4qZ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1352_itdm47_SkgEEf_Ame.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1351_kmbvol_oDpqs-OpC.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle bags',
@@ -3508,11 +3508,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 2 4 SLIDER CRASH GUARD FOR HUNTER 350',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094237/pro136_cajrvw.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro136_cajrvw_ory1g77-ce.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094425/gallery1363_u0ltva.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094426/gallery1362_yzia3p.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094427/gallery1361_pnbqv8.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1363_u0ltva_w_CkVh540.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1362_yzia3p_6M0TaxYQE-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1361_pnbqv8_Ee1Uzxa7UL.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3534,11 +3534,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY (BLACK & WHITE) FOR HUNTER 350',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094236/pro137_o63fud.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro137_o63fud_TJ4-RYVu0.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094423/gallery1373_wjv6ix.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094423/gallery1372_fakout.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094425/gallery1371_brpqqc.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1373_wjv6ix_izNX2VX0J.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1372_fakout_n4kUfklNa.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1371_brpqqc_gNm1I37Rw.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3560,11 +3560,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CRASH GUARD WITH DUAL SLIDERS FOR HUNTER 350',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094236/pro138_ss0a6c.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro138_ss0a6c_EdK1gVZzm.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094278/gallery1383_pchrtu.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094278/gallery1382_pss0nd.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094331/gallery1381_khgsjw.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1383_pchrtu_cjeh1SIMH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1382_pss0nd_TssI_YgD5.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1381_khgsjw_CqJ7UpoI3.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3586,11 +3586,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 2 - TYRE HUGGER FOR HUNTER 350',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094236/pro139_nmb3dc.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro139_nmb3dc_055xMQOJ8.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094260/gallery1393_johkt6.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094261/gallery1391_ncq42f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784094262/gallery1392_gwhgt5.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1393_johkt6_N-qMURzH9j.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1391_ncq42f__jjkTImGK.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gallery1392_gwhgt5_TuuQhq6U0.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3637,11 +3637,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SUM GUARD FOR HUNTER 350',
         price: 1360,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095247/pro141_ku7gvp.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro141_ku7gvp_RK9rsgOk_.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095482/gp1413_kkahlo.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095487/gp1412_y7omeo.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095488/gp1411_v7h3y8.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1413_kkahlo_bx94tnwgy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1412_y7omeo_RWfEaYZkF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1411_v7h3y8_ohvAZB4Rz-.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3663,11 +3663,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR HUNTER 350',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095246/pro142_xprp4n.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro142_xprp4n_DooFoJcgx.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095474/gp1423_dtme66.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095480/gp1422_rgfeyy.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095481/gp1421_jymdic.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1423_dtme66_qL22OuoLX.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1422_rgfeyy_ljarFZaj4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1421_jymdic_fo-t5o1gxM.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3689,11 +3689,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield HEADLIGHT GRILL WITHOUT GLASS FOR HUNTER 350',
         price: 1040,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095245/pro143_rcxxn2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro143_rcxxn2_P_icP0WEf.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095467/gp1433_ehq3v2.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095472/gp1432_tvpssc.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095473/gp1431_jjy6rd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1433_ehq3v2_hhkeY-gZg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1432_tvpssc_d3mSoBiKQ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1431_jjy6rd_O-lqeEnkq.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3715,11 +3715,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER PLATE WITH BACKREST FOR HUNTER 350',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095244/pro144_zrzzc9.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro144_zrzzc9_Wklfhs-y16.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095459/gp1443_wfe9sd.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095465/gp1442_cprf3a.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095466/gp1441_ewlfqy.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1443_wfe9sd_73AulZwXJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1442_cprf3a_O9p_kprxt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1441_ewlfqy_91sNJvv-w.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3741,11 +3741,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield BLACK SMALL VISOR FOR HUNTER 350',
         price: 800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095243/pro145_armldq.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro145_armldq_F4Y359pmR.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095451/gp1453_owhv8d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095452/gp1452_ytbc6y.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095458/gp1451_ky2lhl.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1453_owhv8d_3KtQHvHuZ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1452_ytbc6y_tEU9Db6i_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1451_ky2lhl_fkxgcw_F8.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
@@ -3767,11 +3767,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR INTERCEPTOR',
         price: 4480,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095242/pro146_olb496.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro146_olb496_C-RP8Kdht.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095439/gp1463_otbvzg.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095445/gp1462_efvcit.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095446/gp1461_idntr5.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1463_otbvzg_MSHEkXHrqU.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1462_efvcit_KIFnUeXV-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1461_idntr5_X9jvdtcj-.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3793,11 +3793,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER WITH PLATE FOR INTERCEPTOR',
         price: 2560,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095241/pro147_pt1oz1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro147_pt1oz1_ZW5RbjZnp.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095426/gp1473_n8pdjn.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095427/gp1472_nk3vhe.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095438/gp1471_i75min.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1473_n8pdjn_El9UQ6g8O.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1472_nk3vhe_45CiUSK9BG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1471_i75min_ZF4UScjlM.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3819,11 +3819,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY WITH PLATE FOR INTERCEPTOR 650',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095241/gp148_mcnpss.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp148_mcnpss_6Scgl6ool.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095422/gp1483_bwv0v5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095423/gp1482_hc4rnk.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095425/gp1481_xkm6yj.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1483_bwv0v5_kg6PTpatV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1482_hc4rnk_ZL7zLiuXS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1481_xkm6yj_6kZDbme-9.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle Bags',
@@ -3845,11 +3845,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield HANDLE RISER FOR INTERCEPTOR 650',
         price: 2560,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095240/pro149_yidumr.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro149_yidumr_XFNxt7JECP.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095364/gp1493_rxdooq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095381/gp1492_bwkbua.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095421/gp1491_w9pswo.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1493_rxdooq_Tt9Qo66BS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1492_bwkbua_FfX80P0WL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1491_w9pswo_GXsE4PelM.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3871,11 +3871,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield POLYCARBONATE VISOR FOR INTERCEPTOR',
         price: 1920,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095240/prod150_ut1sep.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/prod150_ut1sep_qL_MQA_e5i.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095363/gpd1503_ojeuca.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095363/gpd1502_veflhj.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784095364/gpd1501_cmihtx.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gpd1503_ojeuca_prLQJmHgo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gpd1502_veflhj_qi3HCTYYD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gpd1501_cmihtx_NA-KimTIt9.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3897,11 +3897,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR METEOR 350',
         price: 4000,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201440/pro151_myfcf7.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro151_myfcf7_HCmraN3xV.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201480/gp1511_smk4aq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201479/gp1512_rbpbjf.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201479/gp1513_ja3fgv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1511_smk4aq_xF03LjcSI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1512_rbpbjf_MFlIs-qff.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1513_ja3fgv_XDeVDxqs4j.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -3923,11 +3923,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER PLATE FOR METEOR 350',
         price: 2560,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201440/pro152_i0bqc5.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro152_i0bqc5_TTw62GyrR.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201477/gp1523_adelk9.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201478/gp1522_sauohd.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201478/gp1521_verpte.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1523_adelk9_rirViS3Mr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1522_sauohd_rb31I9esL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1521_verpte_yT4wstx7Q.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -3949,11 +3949,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SMALL VISOR WITH CLAMP FOR METEOR 350',
         price: 960,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201440/pro153_bmvb2c.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro153_bmvb2c_AUKCrQc-5u.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201476/gp1533_vnxwem.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201476/gp1532_x6q2rr.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201477/gp1531_zqapo6.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1533_vnxwem_C_m_TOojA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1532_x6q2rr_8frABtrMm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1531_zqapo6_HtuD1-Rqha.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
@@ -3975,11 +3975,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SUM GUARD FOR METEOR 350',
         price: 960,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201439/pro154_fxmqxh.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro154_fxmqxh_bADBA48TP.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201474/gp1542_bsqa5q.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201475/gp1543_zjrik9.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201475/gp1541_xzocou.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1542_bsqa5q_3RiNAAjj0k.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1543_zjrik9_GQGkE_2Ne.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1541_xzocou_thxlPyEcN.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -4001,11 +4001,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TAIL TIDY FOR METEOR 350',
         price: 720,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201440/pro155_idcwtk.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro155_idcwtk_3993_yUTj.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201473/gp1553_cg71he.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201473/gp1552_i7fnj9.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201474/gp1551_q38jkp.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1553_cg71he__KcB7ib8V.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1552_i7fnj9_aMSlKR82p.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1551_q38jkp_SD3b6Ydxe6.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -4027,11 +4027,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER PLATE WITH BACKREST (WITH BIKE LOGO) FOR SUPER METEOR 650',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201439/pro156_yj2vev.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro156_yj2vev_ZZ-E9dAfk.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201471/gp1563_pbjmko.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201472/gp1562_hfn5rp.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201472/gp1561_iwvkju.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1563_pbjmko_vYcodP81Q.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1562_hfn5rp_8EVrXVDGqo.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1561_iwvkju__ABAwtXE4.jpg'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -4131,11 +4131,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY WITH PLATE FOR SUPER METEOR 650',
         price: 2880,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201438/pro160_rg2gzs.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro160_rg2gzs_8HvQDvxJN.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201465/gp1603_lwdjs9.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201466/gp1602_gpswwr.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784201466/gp1601_fxn2rc.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1603_lwdjs9_5fAmIc8nZ.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1602_gpswwr_zs3FeNafw.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1601_fxn2rc_E5WuSuoL3.jpg'
         ],
         category: 'Touring',
         subcategory: 'Saddle bags',
@@ -4157,11 +4157,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield PIPE CARRIER FOR SUPER METEOR 650',
         price: 3920,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202373/pro161_sdwjim.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro161_sdwjim_lcpdqgOi-.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202916/gp1613_mce6xr.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202916/gp1612_bp0o2s.jpg'
-            , 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202917/gp1611_el0icj.jpg'],
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1613_mce6xr_ryuVQB4Ey9.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1612_bp0o2s_sx2IZGqsr.jpg'
+            , 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1611_el0icj_2YRbL4wLs.jpg'],
         category: 'Touring',
         subcategory: 'Racks',
         brand: 'Royal Enfield',
@@ -4182,11 +4182,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR REBORN CLASSIC 350',
         price: 5000,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202372/pro162_arpapo.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro162_arpapo_cNmN__-1-Y.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202914/gp1621_elrvwr.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202913/gp1622_cihbxq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202912/gp1623_fqdnq1.png'],
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1621_elrvwr_2c4fIwGih.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1622_cihbxq_btnxUCJ7c.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1623_fqdnq1_rutkhbVBi.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4207,11 +4207,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER PLATE WITH BACKREST FOR REBORN CLASSIC 350',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202371/pro163_c3bvus.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro163_c3bvus_RI2XmxWM5.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202907/gp1631_mi43mx.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202906/gp1632_zbdiqm.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202905/gp1633_rytl3b.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1631_mi43mx_BF2E7JP78.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1632_zbdiqm_KmHaVCYYI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1633_rytl3b_CXw_0CUQV.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -4233,11 +4233,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER WITH PLATE FOR REBORN CLASSIC 350',
         price: 2560,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202370/pro164_adkfnl.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro164_adkfnl_ikwjZhyDY.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202900/gp1641_dn7djn.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202899/gp1642_qsgepz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202898/gp1643_szfzwd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1641_dn7djn_gUm82f4IP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1642_qsgepz_zS8Q79oVe.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1643_szfzwd_uHihht_5H.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -4259,11 +4259,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SUM GUARD FOR REBORN CLASSIC 350',
         price: 960,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202369/pro165_eeac2l.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro165_eeac2l_zDfFYt8HFy.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202889/gp1653_oncr7j.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202890/gp1652_nagund.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202891/gp1651_xm9thv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1653_oncr7j_YJysgna5S.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1652_nagund_bzPSnRVBd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1651_xm9thv_IGCFEoPA_.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -4279,10 +4279,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield PIPE CARRIER WITH BACKREST FOR ROYAL ENFIELD REBORN CLASSIC 350',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202369/pro167_q2bxo6.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202882/gp1671_sxkepb.png'
-            , 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202881/gp1672_ikmwnn.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202880/gp1673_p42z2o.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro167_q2bxo6_5uUxRqJAQ.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1671_sxkepb_dqfEC-MRe.png'
+            , 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1672_ikmwnn_nSCT-OFEH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1673_p42z2o_Xu3Wstnvp.png'],
         category: 'Touring',
         subcategory: 'Racks',
         brand: 'Royal Enfield',
@@ -4303,11 +4303,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield MANTIS RALLY TOWER TOURING WINDSHIELD WITH CLAMP KIT FOR ROYAL ENFIELD HIMALAYAN 450',
         price: 15200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202368/p168_iya24m.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p168_iya24m_OyjoqciU9.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202878/gp1683_frin4u.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202878/gp1682_g6au8h.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202879/gp1681_h3udc4.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1683_frin4u_7YNRCxq7-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1682_g6au8h_kBisEiHsw.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1681_h3udc4__XuyY5rA0.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -4329,11 +4329,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYRE HUGGER FOR HIMALAYAN 450',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202368/pro169_ccmogz.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro169_ccmogz_XQQ1ZtIxS.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202452/gp1693_fzjwsd.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202453/gp1692_u30tte.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202877/gp1691_mby8fu.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1693_fzjwsd_fiO-2z9Vh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1692_u30tte_4Lb7jVCXz.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1691_mby8fu_ESOG_C00sU.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -4355,11 +4355,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CRASH GUARD WITH DUAL SLIDERS (GOLD) FOR HIMALAYAN 450',
         price: 4480,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202367/pro170_rx7qx9.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro170_rx7qx9_XQjKg5skh.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202406/gp1703_gj6ce8.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202407/gp1702_sqc4hd.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784202451/gp1701_wourfp.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1703_gj6ce8_J9p7wa-XJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1702_sqc4hd_6vBzcIgyA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp1701_wourfp_z3ZB35bZf8.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -4381,8 +4381,8 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 3 CRASH GUARD WITH DUAL SLIDERS FOR HIMALAYAN 450',
         price: 4480,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203797/pro171_s22jrg.png',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203855/pg1713_jrq425.png', 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203856/pg1712_kbkzf1.png', 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203859/pg1711_o4uacd.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro171_s22jrg_-QE-VK1io.png',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1713_jrq425_xWnE0fI09.png', 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1712_kbkzf1_-0q_gcgDno.png', 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1711_o4uacd_i5Gj7c8QX.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4529,10 +4529,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield PIPE BACKREST FOR GUERRILLA 450',
         price: 2240,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203789/p177_sq8bmj.png',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203828/pg1773_pb0fik.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203829/pg1772_yxadxl.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203831/pg1771_jljsys.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p177_sq8bmj_f-isqe_LV.png',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1773_pb0fik_vMZhSgkms.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1772_yxadxl_TDIvcFSHx.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1771_jljsys_ZajjslW4r.png'],
         category: 'Touring',
         subcategory: 'Saddle bags',
         brand: 'Royal Enfield',
@@ -4553,10 +4553,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield VISOR FOR GUERRILLA 450',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203787/p178_zg9yuw.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203823/pg1783_ry3g2r.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203824/pg1782_l8xdm8.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784203826/pg1781_bnslio.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p178_zg9yuw_BF1uCDgR5.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1783_ry3g2r_0DemKWkzF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1782_l8xdm8_iXgw9NdpY.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1781_bnslio_K5uuN0hB6.png'],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
         brand: 'Royal Enfield',
@@ -4629,10 +4629,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield HEADLIGHT GRILL FOR GUERRILLA 450',
         price: 880,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205078/p181_zcnvwj.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205209/pg1813_yejkq5.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205211/pg1812_pwaipu.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205212/pg1811_iwjvlk.jpg'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p181_zcnvwj_8geRvNcEL.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1813_yejkq5_wmzVCJvsO.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1812_pwaipu_QOVOQVyFB.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1811_iwjvlk_SIa4mJmKG.jpg'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4653,10 +4653,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SUM GUARD FOR SHOTGUN 650',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205077/p182_n6zbrm.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205195/pg1823_h3dx0w.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205202/pg1822_fmn1w9.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205203/pg1821_homiez.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p182_n6zbrm_xtvTmp2OD.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1823_h3dx0w_EWP3KmdF9t.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1822_fmn1w9_RKguRLoYgj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1821_homiez_P7_VYlkUQ.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4677,10 +4677,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY WITH PLATE WITHOUT FOOTREST FOR SHOTGUN 650',
         price: 3200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205076/p183_xvfzfb.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205186/pg1833_dqhwvs.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205188/pg1832_d0qex2.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205194/pg1831_jpvxwc.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p183_xvfzfb_e4b5QAjz3.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1833_dqhwvs_rB2btbRrI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1832_d0qex2_MPIGQJ4kr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1831_jpvxwc_4nrkMp7G6.png'],
         category: 'Touring',
         subcategory: 'Saddle bags',
         brand: 'Royal Enfield',
@@ -4701,10 +4701,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield RADIATOR GUARD BLACK FOR SHOTGUN 650',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205074/p184_zmbgzv.png',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205171/pg1843_unyjf7.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205179/pg1842_jo0ypz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205180/pg1841_tsui9v.jpg'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p184_zmbgzv_0Jfkk0H51.png',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1843_unyjf7_nVc-QGMYn.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1842_jo0ypz_fOL1mtL5U.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1841_tsui9v_s81yV3fsE.jpg'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4725,10 +4725,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CRASH GUARD WITH DUAL SLIDERS FOR SHOTGUN 650',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205073/p185_eywpzc.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205166/pg1853_o7cx2m.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205168/pg1852_hqvz93.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205170/pg1851_mrj04x.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p185_eywpzc_9l4pcFCrN.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1853_o7cx2m_xRVEgvRjK.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1852_hqvz93_E8k0QtEbk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1851_mrj04x_xR1LZBamg.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4749,10 +4749,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CARRIER WITH BACKREST FOR SHOTGUN 650',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205072/p186_gnmbas.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205142/pg1863_vm1udl.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205144/pg1862_sx3tij.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205164/pg1861_leddzc.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p186_gnmbas_BhWlxb5_f.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1863_vm1udl_d1e2DRxDn.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1862_sx3tij_6pi9rxdxS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1861_leddzc_abnT6gRPx.png'],
         category: 'Touring',
         subcategory: 'Racks',
         brand: 'Royal Enfield',
@@ -4773,10 +4773,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield METAL VISOR FOR BEAR 650',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205070/p187_ovtj65.png',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205138/pg1873_zdthpp.png'
-            , 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205139/pg1872_zwq5m4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205140/pg1871_zo2zyd.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p187_ovtj65_udlE0DRPi.png',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1873_zdthpp__EziRnTzO.png'
+            , 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1872_zwq5m4_lNp7RCh3W.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1871_zo2zyd_ryJmls6YQ.png'],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
         brand: 'Royal Enfield',
@@ -4797,10 +4797,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield ALUMINIUM SUM GUARD FOR BEAR 650',
         price: 2080,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205068/p188_mbghf0.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205133/pg1883_mmivwd.png'
-            , 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205135/pg1882_oxzfea.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205136/pg1881_eppj2v.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p188_mbghf0_jVdnZCTnu.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1883_mmivwd_xDfQGqg6D.png'
+            , 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1882_oxzfea_tcAEHu0lt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1881_eppj2v_2q5B_IjbS.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4846,10 +4846,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SUM GUARD FOR BEAR 650',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205067/p190_g5n9bp.png',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205096/pg1903_t0ofao.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205097/pg1902_yipcs5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784205128/pg1901_ut3ioj.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p190_g5n9bp_EKuVbXgCZ.png',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1903_t0ofao_sB3d2MuOh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1902_yipcs5_dQVTZZKdj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1901_ut3ioj_Uhyx-iPWkp.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4870,10 +4870,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYRE HUGGER FOR BEAR 650',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206035/p191_lwkouv.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206184/pg1913_cnpx1n.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206190/pg1912_optozf.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206192/pg1911_vw1l7x.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p191_lwkouv_4JQkb3jCa.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1913_cnpx1n_4uE-l6oQV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1912_optozf_pncmQUv-u.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1911_vw1l7x_Fw3iSOA_w.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4894,10 +4894,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CRASH GUARD WITH DUAL SLIDERS FOR BEAR 650',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206034/p192_ucn7ob.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206174/pg1923_y9xfwe.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206180/pg1922_r8zl3m.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206182/pg1921_ro6imj.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p192_ucn7ob_1KR51J-hc.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1923_y9xfwe_rk3THAehK.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1922_r8zl3m_Dcw0gdYnH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1921_ro6imj_9R6ZHSRpFU.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -4918,10 +4918,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CARRIER WITH BACKREST FOR BEAR 650',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206033/p194_xniudq.png',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206095/pg1933_rblsmr.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206097/pg1932_tbrjt0.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206173/pg1931_luvwyt.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p194_xniudq_KV0KVXcI3.png',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1933_rblsmr_yK3N9k89K.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1932_tbrjt0_B9yNQ5VeI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1931_luvwyt_GHGzmIHnk.png'],
         category: 'Touring',
         subcategory: 'Racks',
         brand: 'Royal Enfield',
@@ -4942,10 +4942,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield POLYCARBONATE VISOR FOR GOAN CLASSIC 350',
         price: 1920,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206031/p194_lbwmjn.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206077/pg1943_wcaewq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206079/pg1942_ppsvod.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206081/pg1941_hr8zkj.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p194_lbwmjn_bR4sulT9W.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1943_wcaewq_fL4mh_gZIL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1942_ppsvod_C3YBXcJ64.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1941_hr8zkj_fZwl7Lx5C.png'],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
         brand: 'Royal Enfield',
@@ -4966,10 +4966,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield PIPE CARRIER WITH ALUMINIUM PLATE FOR SINGLE SEAT FOR GOAN CLASSIC 350',
         price: 2880,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206030/p195_gvyzpn.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206072/pg1954_khtt85.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206074/pg1952_nsxcae.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206075/pg1951_ulwabw.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p195_gvyzpn_vVK_gkzY7.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1954_khtt85_iaET4Ps8_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1952_nsxcae__o8AuPoWv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1951_ulwabw_bAOzjwyzPf.png'],
         category: 'Touring',
         subcategory: 'Racks',
         brand: 'Royal Enfield',
@@ -4990,10 +4990,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CRASH GUARD WITH DUAL SLIDERS FOR GOAN CLASSIC 350',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206028/p196_oyeguv.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206068/pg1963_stlejm.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206069/pg1962_hnzrhi.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206071/pg1961_iirm3z.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p196_oyeguv_h8U-x7Lz9.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1963_stlejm_tCHrakxQl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1962_hnzrhi_48GUdjmHX.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1961_iirm3z_lDEXUPT1f3.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -5014,10 +5014,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CRASH GUARD WITH DUAL SLIDERS FOR CLASSIC 650',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206027/p197_ktm67c.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206063/pg1973_aovegq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206064/pg1972_yjuql6.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206066/pg1971_rpquc7.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p197_ktm67c_DvQlI01hp.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1973_aovegq_BuigK2W66.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1972_yjuql6_NrBOV2p4X.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1971_rpquc7_3W1ChowUm.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -5063,10 +5063,10 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield DOUBLE FOOTREST FOR CLASSIC 650',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206024/p199_eic9ss.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206057/pg1991_ftirr4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206055/pg1992_zs02jy.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206053/pg1993_hnzkfd.png'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p199_eic9ss_qrmtASaW2.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1991_ftirr4_sGApYFp-t6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1992_zs02jy_3utrBmFqi.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg1993_hnzkfd_eWTjwgZZs.png'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -5087,9 +5087,9 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield 4 SLIDER CRASH GUARD FOR SCRAM 440',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206022/p200_zde1lh.jpg',
-        galleryImages: ['https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206052/pg2001_iwareb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206050/pg2002_snljdh.png', 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784206049/pg2003_k3r4x2.jpg'],
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p200_zde1lh_QX-wBIxwb.jpg',
+        galleryImages: ['https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2001_iwareb_xUveYTBPO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2002_snljdh_5udKf5ita.png', 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2003_k3r4x2_IY8xqWS_wm.jpg'],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
         brand: 'Royal Enfield',
@@ -5110,11 +5110,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 1 - DUAL SLIDER CRASH GUARD FOR SCRAM 440',
         price: 4800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264514/pro210_vzvlng.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pro210_vzvlng_kawskeWMA.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264566/gp2013_ju2th5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264567/gp2012_gkimha.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264568/gp2011_k8pzut.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2013_ju2th5_ClAkraigg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2012_gkimha_AFje85QPW.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2011_k8pzut_cuTKPjd6F.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5136,11 +5136,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield HANDLE WITHOUT PLATE FOR SCRAM 440',
         price: 800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264513/p202_ejf0za.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p202_ejf0za_8FzI2NBEk.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264564/gp2023_atpfkq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264564/gp2022_pm3czc.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264565/gp2021_zvj3d2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2023_atpfkq_ARpTf6GsE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2022_pm3czc_PE7gmj-KZV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2021_zvj3d2_eBupiCR8jD.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5162,11 +5162,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield TYPE 2 - DUAL SLIDER CRASH GUARD WITH PLATE FOR SCRAM 440',
         price: 4640,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264513/p203_hkriif.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p203_hkriif_Kbw1hRXU9.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264562/gp2033_f9ufss.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264562/gp2032_a23jlc.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264563/gp2031_cemgx0.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2033_f9ufss_uLXBhxVfU4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2032_a23jlc_Y5qud_ATn.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2031_cemgx0_8zRRBIp5l.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5188,11 +5188,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield CNC CARRIER WITH PLATE AND BACKREST FOR SCRAM 440',
         price: 3840,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264512/p204_dlnnf8.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p204_dlnnf8_Zubxusb6T.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264559/gp2043_p5goxx.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264560/gp2042_fobvi5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264561/gp2041_bg1e8o.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2043_p5goxx_XjV17OFDA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2042_fobvi5_syQiKUe0u.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2041_bg1e8o_mVIAVMVrp.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5214,11 +5214,11 @@ const catalogProducts = [
         name: 'MOTO CARE Royal Enfield SADDLE STAY WITH PLATE FOR SCRAM 440',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264511/p205_zjwwdp.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p205_zjwwdp_Nq2o0fs5S.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264556/gp2053_orrp6e.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264558/gp2052_gblvrw.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264558/gp2051_lbvtkw.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2053_orrp6e__CovWGb7W.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2052_gblvrw_UHRbJU_xJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2051_lbvtkw_ACF4qCqV1.jpg'
         ],
         category: 'Touring',
         subcategory: 'Saddle bags',
@@ -5240,11 +5240,11 @@ const catalogProducts = [
         name: 'MOTO CARE LOWER CRASH GUARD FOR BMW G 310 GS',
         price: 7200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264510/p206_hyqfcy.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p206_hyqfcy_z9wcyTRcE.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264554/gp2063_zehxi3.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264555/gp2062_tdckl3.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264556/gp2061_ojyhmr.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2063_zehxi3_lsFkMsmcV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2062_tdckl3_0nsCwYCeh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2061_ojyhmr_UR8kcGXpv.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5266,11 +5266,11 @@ const catalogProducts = [
         name: 'MOTO CARE UPPER LOWER CRASH GUARD FOR BMW G 310 GS - RED',
         price: 12800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264510/p207_foggfy.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p207_foggfy_SD4Fn8dAR.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264552/gp2073_hbsjhh.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264552/gp2072_v05nif.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264553/gp2071_sxsqca.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2073_hbsjhh_GeEYan1VP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2072_v05nif_cQT8dFBpm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2071_sxsqca_-VQ47QHzy.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5292,11 +5292,11 @@ const catalogProducts = [
         name: 'MOTO CARE BMW RADIATOR GUARD FOR G 310 GS - BLACK',
         price: 1040,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264509/p208_fxbl5h.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p208_fxbl5h_OEuVmxFwd.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264549/gp2083_pbjmjy.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264550/gp2082_u8lrad.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264551/gp2081_ehqdsm.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2083_pbjmjy_fBxmkY-zqw.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2082_u8lrad_sXG3wuQMM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2081_ehqdsm_6nH6eZ1ys.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5319,11 +5319,11 @@ const catalogProducts = [
         name: 'MOTO CARE BMW TYRE HUGGER FOR BMW GS 310',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264509/p209_upflmw.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p209_upflmw_Y1yDFij3k.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264547/gp2093_otosu3.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264548/gp2092_uzet3x.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264548/gp2091_ri2z4s.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2093_otosu3_kC4PPhs_LO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2092_uzet3x_DfpIQy6QL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2091_ri2z4s_QJIMpXqTz.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5345,11 +5345,11 @@ const catalogProducts = [
         name: 'MOTO CARE BMW SADDLE STAY WITH PLATE FOR G 310 GS',
         price: 3200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264510/p210_dkeyzg.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p210_dkeyzg_fzY2LWme2.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264544/gp2103_qop4qy.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264545/gp2102_c0fcgs.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784264546/gp2101_qhgpcz.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2103_qop4qy_jWRRuFLIr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2102_c0fcgs_j1m67BIIf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/gp2101_qhgpcz_O6BAn1ecj.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle bags',
@@ -5397,11 +5397,11 @@ const catalogProducts = [
         name: 'MOTO CARE CARRIER WITH BACKREST FOR BMW G310R',
         price: 3360,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784265976/p211_o5pfxg.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p211_o5pfxg_UE2tkKfYi.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266028/pg2113_xe66i8.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266029/pg2112_m4ieny.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266031/pg2111_zksa3s.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2113_xe66i8_V1gLSmZxri.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2112_m4ieny_osa1iaQ2w.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2111_zksa3s_9Ef_o5_hs.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -5423,11 +5423,11 @@ const catalogProducts = [
         name: 'MOTO CARE POLYCARBONATE VISOR FOR BMW G310R',
         price: 1760,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784265975/p212_dsqciy.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p212_dsqciy_l6q3-YMKB.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266025/pg2123_n94uyz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266026/pg2122_mbkl7u.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266027/pg2121_febtj9.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2123_n94uyz_OdUR4kDj5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2122_mbkl7u_W_10uptdD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2121_febtj9_G_GQn0QsQ.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Wind Deflectors',
@@ -5475,11 +5475,11 @@ const catalogProducts = [
         name: 'MOTO CARE SADDLE STAY FOR BMW G310R',
         price: 3200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784265973/p214_fvipuw.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p214_fvipuw_uQong2T32.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266018/pg2143_yomsdb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266019/pg2142_htfhmw.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266020/pg2141_papboj.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2143_yomsdb_CpQL4583f.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2142_htfhmw_htxo2CdK0.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2141_papboj_pS5nV5_Iv.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle bags',
@@ -5526,11 +5526,11 @@ const catalogProducts = [
         name: 'MODERN TECH Bash Plate / BMW GS 310',
         price: 3360,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784265970/p216_anjm9t.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p216_anjm9t_1TmuUYbXM.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266010/pg2163_vueaoe.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266012/pg2162_wfjnaq.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784266013/pg2161_xwtuhv.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2163_vueaoe_-bwyo_VAR.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2162_wfjnaq_5s6J2wvqvL.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/pg2161_xwtuhv_qPCkZetLWu.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5655,11 +5655,11 @@ const catalogProducts = [
         name: 'MODERN TECH Dynamic Crash Guard / BMW GS 310',
         price: 9500,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268943/p121_yym7xc.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p121_yym7xc_vaslEqjG63.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784269528/p1212_amnfcq.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784269528/p1213_u2n5rt.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784269529/p1211_fclfvo.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1212_amnfcq_onL5KY9IT.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1213_u2n5rt_H1g3YR2pgK.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1211_fclfvo_ypc3NgkLe.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5681,11 +5681,11 @@ const catalogProducts = [
         name: 'MODERN TECH Top Rack With Back Rest / BMW GS 310',
         price: 2200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268942/p122_lmdvlm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p122_lmdvlm_eZsGa4oJ5.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268987/p1223_llkk6z.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268987/p1222_wrmjav.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268988/p1221_aqkerd.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1223_llkk6z_4j5VXHdas.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1222_wrmjav_BLQUk66_l.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1221_aqkerd_Ylu2iihgQU.webp'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -5707,11 +5707,11 @@ const catalogProducts = [
         name: 'MODERN TECH Center Stand / BMW GS 310',
         price: 4900,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268942/p123_dkv41w.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p123_dkv41w_zTUm2JsTB.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268985/p1233_ssjh1n.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268986/p1232_alswlz.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268986/p1231_lngdsl.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1233_ssjh1n_4y4hChkjC.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1232_alswlz_VxoT8dxYw.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1231_lngdsl_6g75Oops-.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5733,11 +5733,11 @@ const catalogProducts = [
         name: 'MODERN TECH Wheel Hugger Mudguard / BMW GS 310',
         price: 1300,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268942/p124_wt75iy.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p124_wt75iy_lTtaD6JSe.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268984/p1243_y4wysg.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268984/p1242_o9cbba.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268985/p1241_hp5ft9.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1243_y4wysg_rDzM3EIf_.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1242_o9cbba_ihOAfdQBB.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1241_hp5ft9_Kp2Du2mTR.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5810,11 +5810,11 @@ const catalogProducts = [
         name: 'MODERN TECH Royal Enfield 2 Part Bash Plate - Meteor 350',
         price: 3500,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268940/p127_rsatpe.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p127_rsatpe_zgk6c95IMt.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268979/p1273_a5kiee.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268979/p1272_useows.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268980/p1271_jhtqey.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1273_a5kiee_XG5wEB08Z.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1272_useows_Ud_MxUBT3.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1271_jhtqey_ffi6lSzPNR.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5836,11 +5836,11 @@ const catalogProducts = [
         name: 'MODERN TECH Royal Enfield 3 In 1 Carrier With Back Rest / Classic 350',
         price: 4500,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268941/p128_wjcryt.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p128_wjcryt_hOshGjJ3P.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268977/p1283_tjerik.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268978/p1282_bqikdq.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268978/p1281_ycvmq0.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1283_tjerik_GvL8QZ2DE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1282_bqikdq_bvPXiNWEdO.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1281_ycvmq0_yWWwdQjtut.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -5887,11 +5887,11 @@ const catalogProducts = [
         name: 'MODERN TECH Royal Enfield Afterburn Performance Slip-On Exhaust for Himalayan 450',
         price: 7000,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268941/p230_sksku5.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p230_sksku5_bxmo039Mg.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268974/p2333_sgobay.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268974/p2332_krtt7q.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784268975/p2331_hl2eu6.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p2333_sgobay_bwLfU5OHP.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p2332_krtt7q_XDtzi2wgo.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p2331_hl2eu6_EwpFsxPGL.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -6843,11 +6843,11 @@ const catalogProducts = [
         name: 'MODERN TECH Royal Enfield Saddle Stay for Himalayan 450',
         price: 3700,
         discount: 10,
-        image: 'https://res.cloudinary.com/dbplgk8d8/image/upload/v1776059586/Royal_Enfield_Himalayan_450_just_got_an_upgrade_Watch_how_the_Himalayan_450_is_equipped_with_top-tier_Modern_Tech_accessories_transforming_it_into_the_ultimate_touring_machine_Ready_f_6fa343d9-1048-4398-8a5a-e777af91e951_qdue5d.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420710/touringessential_ydqs83.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dbplgk8d8/image/upload/v1776059588/WhatsApp_Image_2025-07-02_at_2.09.53_PM_enuhr0.webp',
-            'https://res.cloudinary.com/dbplgk8d8/image/upload/v1776059587/20_b9fb9000-dbff-4e9d-8694-18df55c98f9c_lcqopd.webp',
-            'https://res.cloudinary.com/dbplgk8d8/image/upload/v1776059586/11_ee75aaf7-510c-47df-86ba-c01dea8a0008_tjrh2f.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Touring',
         subcategory: 'Saddle Bags',
@@ -9867,11 +9867,11 @@ const catalogProducts = [
         name: 'EJEAS Intercom X10 Mesh Bluetooth Motorcycle Helmet Intercom Headset',
         price: 3999,
         discount: 0,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781277663/X10_mian_1-2_qpk1dd.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/X10_mian_1-2_qpk1dd_Z7VpFdbb2.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781277677/Screenshot_2026-06-12_at_8.41.52_PM_euyafm.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781277676/Screenshot_2026-06-12_at_8.41.46_PM_z2y5k4.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781277677/Screenshot_2026-06-12_at_8.41.59_PM_ycrsbr.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Screenshot_2026-06-12_at_8.41.52_PM_euyafm_IA3PILagO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Screenshot_2026-06-12_at_8.41.46_PM_z2y5k4_OvHvkIjYd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Screenshot_2026-06-12_at_8.41.59_PM_ycrsbr_PFjzEuSCe.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -9893,11 +9893,11 @@ const catalogProducts = [
         name: 'Red Rooster Galactic Adventure 390',
         price: 14000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/Untitled-design-24_vqemvm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled-design-24_vqemvm_AgSjj7ja5.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287143/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq_fBKdL9XHo.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw_WbGgfAJ5X.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf_-WniNhyxcH.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -9919,11 +9919,11 @@ const catalogProducts = [
         name: 'Red Rooster Galactic Adventure 390 (Gen 3)',
         price: 14000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/Untitled-design-24_vqemvm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled-design-24_vqemvm_AgSjj7ja5.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287143/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq_fBKdL9XHo.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw_WbGgfAJ5X.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf_-WniNhyxcH.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -9945,11 +9945,11 @@ const catalogProducts = [
         name: 'Red Rooster Galactic Duke 390 (Gen 2)',
         price: 14000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781287396/Galactic_for_Duke_250__page-0003_ofjc4g.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Galactic_for_Duke_250__page-0003_ofjc4g__DDuWNq6mX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287143/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq_fBKdL9XHo.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw_WbGgfAJ5X.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf_-WniNhyxcH.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -9971,11 +9971,11 @@ const catalogProducts = [
         name: 'Red Rooster Galactic Duke 390 (Gen 1)',
         price: 14000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781287396/Galactic_for_Duke_250__page-0003_ofjc4g.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Galactic_for_Duke_250__page-0003_ofjc4g__DDuWNq6mX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287143/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287142/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Galactic-Top-scaled_6ec1cb2a-184d-4998-874b-2677a1528957_esc4lq_fBKdL9XHo.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0181-scaled_71b9a84a-3875-4b07-b923-1a300a34a77d_gaojzw_WbGgfAJ5X.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0201-scaled_387dc344-4a03-44ab-8b62-d9b9e2c76c5e_pylccf_-WniNhyxcH.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -9997,11 +9997,11 @@ const catalogProducts = [
         name: 'Red Rooster Rumbler Polish for Thunderbird 350',
         price: 10500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781287798/Thunderbird_350_-_RUmbler_Polish_jpg_lft5y7.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Thunderbird_350_-_RUmbler_Polish_jpg_lft5y7_ogTaah4xq.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287800/RUMBLER-POLISH-SIDE-VIEW-scaled_1_ivk4l9.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287799/Rumbler-p_1_ibboid.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287799/Rumbler-p_1_ibboid.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/RUMBLER-POLISH-SIDE-VIEW-scaled_1_ivk4l9_n4IID4HHt.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-p_1_ibboid_OYMklmIDK.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-p_1_ibboid_OYMklmIDK.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10023,11 +10023,11 @@ const catalogProducts = [
         name: 'Red Rooster Stellar Header Pipe - Matte',
         price: 16500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781287925/Stellar-Header-Pipe_5c7e6ed5-3d0e-494b-8378-316d6c1bb776_acncqw.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar-Header-Pipe_5c7e6ed5-3d0e-494b-8378-316d6c1bb776_acncqw_NqMwdUbBiE.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287924/HeaderPipe-BlackforGtandinterceptor_woijhb.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287925/Stellar-Header-Pipe_5c7e6ed5-3d0e-494b-8378-316d6c1bb776_acncqw.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781287924/HeaderPipe-BlackforGtandinterceptor_woijhb.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HeaderPipe-BlackforGtandinterceptor_woijhb_rE7yPG_w-.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar-Header-Pipe_5c7e6ed5-3d0e-494b-8378-316d6c1bb776_acncqw_NqMwdUbBiE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HeaderPipe-BlackforGtandinterceptor_woijhb_rE7yPG_w-.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10049,11 +10049,11 @@ const catalogProducts = [
         name: 'Red Rooster Vertex Polish for Himalayan',
         price: 99000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288024/Vetex_Polish_for_Himalayan_page-0010_idxzt4.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vetex_Polish_for_Himalayan_page-0010_idxzt4_ozcmukDFI.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288022/Untitled-design-24_ql58el.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288023/vertex-polish_whrgx7.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288024/Vetex_Polish_for_Himalayan_page-0010_idxzt4.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled-design-24_ql58el_YIakqj_bk6.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/vertex-polish_whrgx7_dlmFmkOMTf.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vetex_Polish_for_Himalayan_page-0010_idxzt4_ozcmukDFI.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10075,11 +10075,11 @@ const catalogProducts = [
         name: 'Red Rooster Stellar Matte for Continental GT650',
         price: 20750,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288129/Stellar_Matte_for_GT_650__page-0002_xss7d8.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_Matte_for_GT_650__page-0002_xss7d8_-l-sgtLpXT.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288130/stellar-m_k3nm4o.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288131/STELLAR-MATTE-SIDE-1-scaled_pwm2kp.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288130/stellar-m_k3nm4o.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/stellar-m_k3nm4o_ue1tdqzSBV.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/STELLAR-MATTE-SIDE-1-scaled_pwm2kp_5iR2BCDT_.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/stellar-m_k3nm4o_ue1tdqzSBV.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10101,11 +10101,11 @@ const catalogProducts = [
         name: 'Red Rooster Rumbler Ace - Polish for Meteor 350',
         price: 10000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288376/Rumbler_Ace_-_Polish_for_Meteor_350__compressed_page-0007_1_q40t0t.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler_Ace_-_Polish_for_Meteor_350__compressed_page-0007_1_q40t0t_umTvpW3Pt.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288375/Rumbler-Ace-p_hmoivy.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288374/RRP-Rumbler-Ace-Polish-Side-View-1-scaled_bfj2jm.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288376/Rumbler_Ace_-_Polish_for_Meteor_350__compressed_page-0007_1_q40t0t.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-Ace-p_hmoivy_hMgBEhpbTq.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/RRP-Rumbler-Ace-Polish-Side-View-1-scaled_bfj2jm_uz_hyNTIP.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler_Ace_-_Polish_for_Meteor_350__compressed_page-0007_1_q40t0t_umTvpW3Pt.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10127,11 +10127,11 @@ const catalogProducts = [
         name: 'Red Rooster Rumbler Classic 350 - Matte',
         price: 10500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288529/Rumbler_Matte_for_Classic_350__page-0006_uhk24g.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler_Matte_for_Classic_350__page-0006_uhk24g_iqpPp839_.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288528/RUMBLER-MATTE-SIDE-VIEW-1-scaled_rpttrm.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288527/Rumbler-m_kbgopo.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288529/Rumbler_Matte_for_Classic_350__page-0006_uhk24g.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/RUMBLER-MATTE-SIDE-VIEW-1-scaled_rpttrm_R8LXYqKtf_.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-m_kbgopo_DrTSz1CBF.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler_Matte_for_Classic_350__page-0006_uhk24g_iqpPp839_.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10153,11 +10153,11 @@ const catalogProducts = [
         name: 'Red Rooster Polestar Pro Polish for Classic Reborn 350',
         price: 10750,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288631/Reborn_350_-_Polestar_Pro_Polish_olbyzf.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Reborn_350_-_Polestar_Pro_Polish_olbyzf_lTC7qUHzQ9.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288630/polester-p_roig6m.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288631/Reborn_350_-_Polestar_Pro_Polish_olbyzf.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288630/polester-p_roig6m.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/polester-p_roig6m_8n9qg4g2W.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Reborn_350_-_Polestar_Pro_Polish_olbyzf_lTC7qUHzQ9.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/polester-p_roig6m_8n9qg4g2W.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10204,11 +10204,11 @@ const catalogProducts = [
         name: 'Red Rooster Astral Pro - Polish',
         price: 22150,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288799/Astral_Pro_Polish_for_Super_Meteor_650__page-0006_biuia2.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Astral_Pro_Polish_for_Super_Meteor_650__page-0006_biuia2_u4Yq0ZRJO.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288800/Astral-Pro-1_jrskn1.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288799/Astral_Pro_Polish_for_Super_Meteor_650__page-0006_biuia2.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288801/Astral-Pro_njiukp.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Astral-Pro-1_jrskn1_t5ifCUhdB.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Astral_Pro_Polish_for_Super_Meteor_650__page-0006_biuia2_u4Yq0ZRJO.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Astral-Pro_njiukp_HEGd-Fnz1O.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10230,11 +10230,11 @@ const catalogProducts = [
         name: 'Red Rooster Rumbler Max - Polish for Royal Enfield Hunter 350',
         price: 8990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781288899/Rumbler_Max_Polish_for_Hunter_350__page-0003_rckxgy.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler_Max_Polish_for_Hunter_350__page-0003_rckxgy__sVvCPYv8.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288896/Rumbler-Max-Polish-1_bqw4qx.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288898/Rumbler-Max-Polish_lbxl23.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781288899/Rumbler_Max_Polish_for_Hunter_350__page-0003_rckxgy.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-Max-Polish-1_bqw4qx_kh0YR_xx3s.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-Max-Polish_lbxl23_PhSjq5KHO.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler_Max_Polish_for_Hunter_350__page-0003_rckxgy__sVvCPYv8.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10256,11 +10256,11 @@ const catalogProducts = [
         name: 'Red Rooster Stellar X - Polish',
         price: 13600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781289464/Stellar_X_Polish_jpg_bxm0fd.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Polish_jpg_bxm0fd_cIYezuyoI.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289463/Stellar_X_Polish_mz7gf6.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289464/Stellar_X_Polish_jpg_bxm0fd.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289463/Stellar_X_Polish_mz7gf6.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Polish_mz7gf6_xSrff925xs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Polish_jpg_bxm0fd_cIYezuyoI.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Polish_mz7gf6_xSrff925xs.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10282,11 +10282,11 @@ const catalogProducts = [
         name: 'Red Rooster Stellar X - Black',
         price: 13600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781289558/Stellar_X_Black_jpg_ot2f9f.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Black_jpg_ot2f9f_EE4L015wY.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289556/Stellar_X_Black_hmgtia.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289558/Stellar_X_Black_jpg_ot2f9f.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289556/Stellar_X_Black_hmgtia.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Black_hmgtia_rRWflC62c.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Black_jpg_ot2f9f_EE4L015wY.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_X_Black_hmgtia_rRWflC62c.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10308,11 +10308,11 @@ const catalogProducts = [
         name: 'Red Rooster Rumbler Ace - Black for Meteor 350',
         price: 10000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781289676/Meteor_350_-_RUmbler_Ace_Black_hgkw2c.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Meteor_350_-_RUmbler_Ace_Black_hgkw2c_64i1xwoRKe.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289675/RRP-Rumbler-Ace-Black-Matte-Side-View-scaled_bstfc2.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289673/Rumbler-Ace_mbfx6y.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289676/Meteor_350_-_RUmbler_Ace_Black_hgkw2c.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/RRP-Rumbler-Ace-Black-Matte-Side-View-scaled_bstfc2_8lQV7o29N.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Rumbler-Ace_mbfx6y_whX9YznlZ.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Meteor_350_-_RUmbler_Ace_Black_hgkw2c_64i1xwoRKe.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10334,11 +10334,11 @@ const catalogProducts = [
         name: 'Red Rooster Stellar for Shotgun 650 - Black',
         price: 20750,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781289763/1_17903114-8b9a-46f0-9d21-983d95a7908e_zbxbrn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1_17903114-8b9a-46f0-9d21-983d95a7908e_zbxbrn_QGD2U3zzC.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289766/3_8d7d4017-88c0-4cde-b3ed-ba3546e8fed3_fvhckt.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289765/2_5988a1e2-9499-4410-987d-0a5bd20efa3c_i171qg.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289763/1_17903114-8b9a-46f0-9d21-983d95a7908e_zbxbrn.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/3_8d7d4017-88c0-4cde-b3ed-ba3546e8fed3_fvhckt_B6E0nzkYT.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/2_5988a1e2-9499-4410-987d-0a5bd20efa3c_i171qg_YwmPLAuHK.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1_17903114-8b9a-46f0-9d21-983d95a7908e_zbxbrn_QGD2U3zzC.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10360,11 +10360,11 @@ const catalogProducts = [
         name: 'Red Rooster Astral - Black',
         price: 21250,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781289856/Astral_-_Black_for_Super_Meteor_650_compressed_page-0009_s2v4m6.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Astral_-_Black_for_Super_Meteor_650_compressed_page-0009_s2v4m6_13WN0fKC7.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289852/ASTRAL_BLACK_MATTE-SIDE_VIEW_f9cgdd.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289854/ASTRALBLACKMATTE-TOP_mmd71w.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289856/Astral_-_Black_for_Super_Meteor_650_compressed_page-0009_s2v4m6.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/ASTRAL_BLACK_MATTE-SIDE_VIEW_f9cgdd_dL-yVPn7LL.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/ASTRALBLACKMATTE-TOP_mmd71w_v3OklZGn1.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Astral_-_Black_for_Super_Meteor_650_compressed_page-0009_s2v4m6_13WN0fKC7.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10386,11 +10386,11 @@ const catalogProducts = [
         name: 'Red Rooster Stellar Black for Continental GT650',
         price: 20750,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781290108/Stellar_Black_for_GT_650__compressed_page-0007_elosjg.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Stellar_Black_for_GT_650__compressed_page-0007_elosjg_GLqivJ10M.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290110/STELLAR-BLACK-SIDE-VIEW-scaled_mvldjq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289854/ASTRALBLACKMATTE-TOP_mmd71w.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781289854/ASTRALBLACKMATTE-TOP_mmd71w.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/STELLAR-BLACK-SIDE-VIEW-scaled_mvldjq_7TolrdF3h.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/ASTRALBLACKMATTE-TOP_mmd71w_v3OklZGn1.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/ASTRALBLACKMATTE-TOP_mmd71w_v3OklZGn1.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10412,11 +10412,11 @@ const catalogProducts = [
         name: 'Red Rooster Vertex Matte for Himalayan',
         price: 9900,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781290262/Vertex_Matte_for_Himalayan_page-0004_f9553342-aa80-4a5c-a2cb-9b52d4965db9_tlt6qr.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vertex_Matte_for_Himalayan_page-0004_f9553342-aa80-4a5c-a2cb-9b52d4965db9_tlt6qr_I-11NsgMN.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290264/vertex-1_tligh4.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290266/Vetex-side-1-scaled_iabzu7.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290264/vertex-1_tligh4.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/vertex-1_tligh4_WK6dSn2FfE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vetex-side-1-scaled_iabzu7_tTfjYo6y4r.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/vertex-1_tligh4_WK6dSn2FfE.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10438,11 +10438,11 @@ const catalogProducts = [
         name: 'Red Rooster Vertex Black for Himalayan',
         price: 9900,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781290368/Vertex_Black_for_Himalayan_page-0003_cbr81w.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vertex_Black_for_Himalayan_page-0003_cbr81w_V5fdaPRwb.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290370/Vertex_ldomua.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290372/IMG0163-scaled_llzgmv.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290370/Vertex_ldomua.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vertex_ldomua_hlSa_pgq6.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/IMG0163-scaled_llzgmv_vBCAnu0Ab.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Vertex_ldomua_hlSa_pgq6.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10464,11 +10464,11 @@ const catalogProducts = [
         name: 'Red Rooster Celesta Pro - Black',
         price: 17200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781290832/CELESTA-PRO-BLACK-TOP-scaled_eroyyd.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CELESTA-PRO-BLACK-TOP-scaled_eroyyd_uTXUMe004.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290833/Untitled-design-21_jgbzos.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290832/CELESTA-PRO-BLACK-TOP-scaled_eroyyd.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781290833/Untitled-design-21_jgbzos.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled-design-21_jgbzos_s11Gfiku38.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CELESTA-PRO-BLACK-TOP-scaled_eroyyd_uTXUMe004.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled-design-21_jgbzos_s11Gfiku38.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10490,11 +10490,11 @@ const catalogProducts = [
         name: 'Red Rooster Polaris for Xpulse 210 Black',
         price: 13500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781291264/PolarisforXpulse200Black_btrzkp.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/PolarisforXpulse200Black_btrzkp_LkvDIynoS.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291266/PolarisforXpulse200Black_1_pufnxl.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291264/PolarisforXpulse200Black_btrzkp.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291266/PolarisforXpulse200Black_1_pufnxl.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/PolarisforXpulse200Black_1_pufnxl_JNl95hLAq.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/PolarisforXpulse200Black_btrzkp_LkvDIynoS.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/PolarisforXpulse200Black_1_pufnxl_JNl95hLAq.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10516,11 +10516,11 @@ const catalogProducts = [
         name: 'Red Rooster Polaris for Xpulse 210 Polish',
         price: 13500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781291106/CELESTA-PRO-SIDE-VIEW-1-scaled_u7eugs.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CELESTA-PRO-SIDE-VIEW-1-scaled_u7eugs_mQJw5vgmF.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291103/celesta-pro-p_btdcka.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291106/CELESTA-PRO-SIDE-VIEW-1-scaled_u7eugs.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291103/celesta-pro-p_btdcka.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/celesta-pro-p_btdcka_l5N2SbyO5q.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CELESTA-PRO-SIDE-VIEW-1-scaled_u7eugs_mQJw5vgmF.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/celesta-pro-p_btdcka_l5N2SbyO5q.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10542,11 +10542,11 @@ const catalogProducts = [
         name: 'Red Rooster Pegasus RS Black',
         price: 10500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781292006/Pegasus_RS_for_Honda_CB_350_RS_page-0001_kymjj3.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus_RS_for_Honda_CB_350_RS_page-0001_kymjj3_5IlcnF3zzL.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291726/Pegasus-RS_eonidz.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292003/Pegasus-RS-p_i3qsni.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291726/Pegasus-RS_eonidz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus-RS_eonidz_mdVNygpTI.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus-RS-p_i3qsni_Ksr2CY5gs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus-RS_eonidz_mdVNygpTI.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10568,11 +10568,11 @@ const catalogProducts = [
         name: 'Red Rooster Pegasus RS Polish',
         price: 10500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781292006/Pegasus_RS_for_Honda_CB_350_RS_page-0001_kymjj3.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus_RS_for_Honda_CB_350_RS_page-0001_kymjj3_5IlcnF3zzL.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291726/Pegasus-RS_eonidz.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292003/Pegasus-RS-p_i3qsni.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781291726/Pegasus-RS_eonidz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus-RS_eonidz_mdVNygpTI.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus-RS-p_i3qsni_Ksr2CY5gs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Pegasus-RS_eonidz_mdVNygpTI.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10594,11 +10594,11 @@ const catalogProducts = [
         name: 'Red Rooster Altair Black',
         price: 13500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781292141/Untitleddesign_4_vvwkph.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitleddesign_4_vvwkph_G5rPUmeg3.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292138/Untitled_design_7_qm4uor.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292141/Untitleddesign_4_vvwkph.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292138/Untitled_design_7_qm4uor.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled_design_7_qm4uor_wI_VNClAy.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitleddesign_4_vvwkph_G5rPUmeg3.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled_design_7_qm4uor_wI_VNClAy.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -10620,11 +10620,11 @@ const catalogProducts = [
         name: 'BluArmor C20 - Helmet Bluetooth Communication Device, Intercom ',
         price: 9999,
         discount: 0,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781292566/C20_Box_Website_70804025-7a38-4942-9cae-a8a387176c7d_cpypyn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/C20_Box_Website_70804025-7a38-4942-9cae-a8a387176c7d_cpypyn_eCZDDl7hm.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292572/WhatsApp_Image_2025-06-11_at_18.27.49_4_46cdb100-9234-4385-8474-2489d2949468_nnfwmf.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292570/WhatsApp_Image_2025-06-11_at_18.27.49_3_bc9dd1b9-0fce-4374-a748-94317492d779_r0katz.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292567/WhatsApp_Image_2025-06-11_at_18.27.49_2_1eeb6115-3175-4585-b080-18c04ff9696c_epofzz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsApp_Image_2025-06-11_at_18.27.49_4_46cdb100-9234-4385-8474-2489d2949468_nnfwmf_5Mj2DYhpC.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsApp_Image_2025-06-11_at_18.27.49_3_bc9dd1b9-0fce-4374-a748-94317492d779_r0katz_Wxtku_57_.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsApp_Image_2025-06-11_at_18.27.49_2_1eeb6115-3175-4585-b080-18c04ff9696c_epofzz_zuuD9Q_xB.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -10646,11 +10646,11 @@ const catalogProducts = [
         name: 'BluArmor HS1 Helmet Bluetooth Device, Intercom ',
         price: 2999,
         discount: 0,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781292823/06HS1fullview02_gj4tx5.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/06HS1fullview02_gj4tx5_LK886zYQN.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292820/02HS1Fullview_1024x1024_bbc85968-3b94-495a-bf5a-8b94627dc8bc_w5o7tr.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292818/03HS1USb_1024x1024_5d6eab71-fc3f-4757-b593-9008c7b2530d_cqoezf.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292815/05HS1MicView_1024x1024_4d155a4d-1a50-4dd8-bea7-70d9831b7788_ogbasz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/02HS1Fullview_1024x1024_bbc85968-3b94-495a-bf5a-8b94627dc8bc_w5o7tr_zPa6AcQTil.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/03HS1USb_1024x1024_5d6eab71-fc3f-4757-b593-9008c7b2530d_cqoezf_gKJbc4w-G7.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/05HS1MicView_1024x1024_4d155a4d-1a50-4dd8-bea7-70d9831b7788_ogbasz_wvheV9qDGn.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -10672,11 +10672,11 @@ const catalogProducts = [
         name: 'BluArmor C50 - Helmet Bluetooth Communication Device, Intercom ',
         price: 15199,
         discount: 0,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781292964/C50-Box_ifqobw.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/C50-Box_ifqobw_TtqPeKq5Y.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292961/C50-3_Button_Module_Docking_1024x1024_1_zfhqr1.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292966/Empty-Dock_1024x1024_1_zx1kby.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781292973/C50-ClickDock_Left_Quarter_view_1024x1024_8145802c-6754-4a24-81d6-7fb54959c450_qa6kag.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/C50-3_Button_Module_Docking_1024x1024_1_zfhqr1_wVRQvjK7Z.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Empty-Dock_1024x1024_1_zx1kby_NCwyk78I7Q.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/C50-ClickDock_Left_Quarter_view_1024x1024_8145802c-6754-4a24-81d6-7fb54959c450_qa6kag_fyfhJSift.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -10698,11 +10698,11 @@ const catalogProducts = [
         name: 'BluArmor C30 Helmet Bluetooth Communication Device, Intercom ',
         price: 10999,
         discount: 0,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293107/Front_View_evw5dv.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Front_View_evw5dv_zvCC5yLCs.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293104/3PSide1_pcfisr.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293103/3P_Bottom_kfe4yj.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293109/OnHelmet_h2hkwl.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/3PSide1_pcfisr_JEu0bEDlm.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/3P_Bottom_kfe4yj_eu8Pr5QTkX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/OnHelmet_h2hkwl_q-p8PrtOU.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -10724,11 +10724,11 @@ const catalogProducts = [
         name: 'BluArmor C50Pro - Helmet Bluetooth Communication Device, Intercom ',
         price: 23799,
         discount: 0,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293222/C50-Pro_Box_1024x902_f89bc591-86b4-48c4-98e3-08f80b8721a2_yhuqfj.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/C50-Pro_Box_1024x902_f89bc591-86b4-48c4-98e3-08f80b8721a2_yhuqfj_CpUkol71p.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293218/c50-dock_magnetic2_trailblazer2_b_1024x1024_98af9922-36df-4699-b785-522e6fb4a5b9_eqvdyz.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293216/C50-ClickDock_Left_Quarter_view_1024x1024_8145802c-6754-4a24-81d6-7fb54959c450_maopai.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293210/c50-b_1024x1024_d90d58ee-fdb8-424d-a9b9-9c6f8466c2b6_zqpsc5.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/c50-dock_magnetic2_trailblazer2_b_1024x1024_98af9922-36df-4699-b785-522e6fb4a5b9_eqvdyz_R8bZsxM3Z.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/C50-ClickDock_Left_Quarter_view_1024x1024_8145802c-6754-4a24-81d6-7fb54959c450_maopai_LGbyW1It9.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/c50-b_1024x1024_d90d58ee-fdb8-424d-a9b9-9c6f8466c2b6_zqpsc5_zzrcu64yT.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -10750,11 +10750,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Duke 125 (2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10776,11 +10776,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Duke 250 (2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10802,11 +10802,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM RC 200 (2012-2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10828,11 +10828,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM RC 390 (2012-2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10854,11 +10854,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM RC 125 (2012-2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10880,11 +10880,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Adventure 250 (2025)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10906,11 +10906,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Duke 250 (2012-2023)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10932,11 +10932,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Duke 200 (2012-2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10958,11 +10958,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Duke 125 (2012-2023)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -10984,11 +10984,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Duke 390 (2012-2023)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11010,11 +11010,11 @@ const catalogProducts = [
         name: 'FuelX Lite KTM RC 390 (2012-2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11036,11 +11036,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ KTM Adventure 250 (2021-2023)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11062,11 +11062,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Guerrilla 450 (2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11088,11 +11088,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Scram 411 (2022-2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11114,11 +11114,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Himalayan (2017-2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11140,11 +11140,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Bullet 350 (2023-2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11166,11 +11166,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield HUNTER 350 (2022-2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11192,11 +11192,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Classic 500 (2017-2019)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11218,11 +11218,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Bullet 350 Euro 5+ (2025)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11244,11 +11244,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Meteor 350 Euro 5+ (2025)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11270,11 +11270,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Hunter 350 Euro 5+ (2025)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11296,11 +11296,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Classic 350 Euro 5+ (2025)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11322,11 +11322,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Guerrilla 450 Euro 5+ (2025)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11348,11 +11348,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Super Meteor 650 (2023-2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11374,11 +11374,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Shotgun 650 Euro 5 (2024-2025)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11400,11 +11400,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Continental GT 535 (2017-2019)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11426,11 +11426,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Royal Enfield Classic/Meteor 350 (2021-2024)',
         price: 13450,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11452,11 +11452,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Bajaj NS 200 (2023)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11478,11 +11478,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Bajaj RS 200 (2021)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11504,11 +11504,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Bajaj RS 200 (2022)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11530,11 +11530,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Bajaj NS 400Z (2026)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11556,11 +11556,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Bajaj NS 200 (2021-2022)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11582,11 +11582,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ BMW G 310 R/GS 310 (2018)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11608,11 +11608,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Yamaha YZF R3 (2015)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11634,11 +11634,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Yamaha YZF R3 (2018)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11660,11 +11660,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Yamaha YZF R3 (2023)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11686,11 +11686,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Yamaha R15 V4/M (2022)',
         price: 13490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11712,11 +11712,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Yamaha R15 V4/M (2023)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11738,11 +11738,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Yamaha MT07 (2020-2024)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11764,11 +11764,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Aprilia RS 457 INDIA SPEC ONLY (2024)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11790,11 +11790,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Hero Xpulse 210 (2025)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11816,11 +11816,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Hero Xpulse 200 4V (2022-2024)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11842,11 +11842,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Hero Xpulse 200 4V Dual O2 (2024)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11868,11 +11868,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Hero Xpulse Rally Pro 4v (2022-2024)',
         price: 14490,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11894,11 +11894,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Harley Davidson 440X (2026)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11920,11 +11920,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Harley Davidson 440X (2023)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11946,11 +11946,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Harley Davidson Forty Eight (2012)',
         price: 34990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11972,11 +11972,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Honda CB 300F (2022)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -11998,11 +11998,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Honda CB 350RS (2021)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -12024,11 +12024,11 @@ const catalogProducts = [
         name: 'FuelX Pro+ Honda H NESS (2020-2023)',
         price: 13990,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293849/Fuelx-pro-3_doce7z.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293854/FXPP1_cnvphn.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781293851/FUELX-PRO-1_hw9d3i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Fuelx-pro-3_doce7z_Y3JKSl7H4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FXPP1_cnvphn_U-mEPNO0d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/FUELX-PRO-1_hw9d3i_G0B5VbbvI.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -12050,11 +12050,11 @@ const catalogProducts = [
         name: 'MODERN TECH APRILIA RS 457 MIDDLE RISER',
         price: 3700,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781296926/Untitled_design_14_b8h8rp.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled_design_14_b8h8rp_faMP7A5v36.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781296926/Untitled_design_14_b8h8rp.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781296926/Untitled_design_14_b8h8rp.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781296926/Untitled_design_14_b8h8rp.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled_design_14_b8h8rp_faMP7A5v36.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled_design_14_b8h8rp_faMP7A5v36.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitled_design_14_b8h8rp_faMP7A5v36.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12076,11 +12076,11 @@ const catalogProducts = [
         name: 'MODERN TECH APRILIA RS 457 OEM FITMENT MOUNT WITH MOBILE HOLDER CNC',
         price: 5500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781297141/Untitleddesign_7_u9671b.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitleddesign_7_u9671b_-L_PfPRnj.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297141/Untitleddesign_7_u9671b.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297141/Untitleddesign_7_u9671b.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297141/Untitleddesign_7_u9671b.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitleddesign_7_u9671b_-L_PfPRnj.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitleddesign_7_u9671b_-L_PfPRnj.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Untitleddesign_7_u9671b_-L_PfPRnj.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12102,11 +12102,11 @@ const catalogProducts = [
         name: 'MOTO CARE TYRE HUGGER FOR APRILLA RS 457',
         price: 1599,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781297579/1750576802_6857aea24270d_hhu4vv.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1750576802_6857aea24270d_hhu4vv_jkFJHpYY9.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297582/1750576811_6857aeabe5c5c_zrtguu.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297584/1750576828_6857aebc17338_m4d6gj.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297588/1750576820_6857aeb4b6aae_mflzbw.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1750576811_6857aeabe5c5c_zrtguu_lmsilHow4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1750576828_6857aebc17338_m4d6gj_E3dr7Acc3.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1750576820_6857aeb4b6aae_mflzbw_fUEJREirW.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12128,11 +12128,11 @@ const catalogProducts = [
         name: 'MOTO CARE CNC CARRIER WITH BACKREST FOR APRILLA RS 457',
         price: 3600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781297690/1739427795_67ad8fd327dc9_fnufxi.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427795_67ad8fd327dc9_fnufxi_R1EaJcQYs5.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297693/1739427806_67ad8fde58992_rpnf0a.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297695/1739427820_67ad8fec723b7_e0olnc.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297698/1739427835_67ad8ffb6e387_bxjral.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427806_67ad8fde58992_rpnf0a_qj4uoF54xB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427820_67ad8fec723b7_e0olnc_4wLtO9wCA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427835_67ad8ffb6e387_bxjral_p2A1wEL6I.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12154,11 +12154,11 @@ const catalogProducts = [
         name: 'MOTO CARE SADDLE STAY WITH PLATE FOR APRILLA RS 457',
         price: 2400,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781297811/1739427383_67ad8e3766d3b_nvuiv5.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427383_67ad8e3766d3b_nvuiv5_sox_n9fyN9.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297808/1739427393_67ad8e4190ce6_gjxup0.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297805/1739427402_67ad8e4aa1cf8_xpqmk8.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297802/1739427374_67ad8e2ecabdf_e5zsp8.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427393_67ad8e4190ce6_gjxup0_bKeXGG0LRv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427402_67ad8e4aa1cf8_xpqmk8_-C2yQihOjd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427374_67ad8e2ecabdf_e5zsp8_Nb7b_2Q8E.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12180,11 +12180,11 @@ const catalogProducts = [
         name: 'MOTO CARE FORK SLIDERS FOR APRILLA RS 457',
         price: 2240,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781297901/1739427182_67ad8d6ed51ab_gqne5a.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427182_67ad8d6ed51ab_gqne5a_Zg8m7K-wP.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297904/1739427196_67ad8d7c09cd3_xmpvli.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297901/1739427182_67ad8d6ed51ab_gqne5a.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297904/1739427196_67ad8d7c09cd3_xmpvli.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427196_67ad8d7c09cd3_xmpvli_jZ8rzQNhW.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427182_67ad8d6ed51ab_gqne5a_Zg8m7K-wP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739427196_67ad8d7c09cd3_xmpvli_jZ8rzQNhW.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12206,11 +12206,11 @@ const catalogProducts = [
         name: 'MOTO CARE FRAME SLIDERS FOR APRILLA RS 457',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781297980/1739426896_67ad8c50754f0_vberip.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739426896_67ad8c50754f0_vberip_NEZ9rqP_i.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297982/1739426904_67ad8c58a6417_dipwyq.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297985/1739426916_67ad8c64daa0a_oit3hc.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781297982/1739426904_67ad8c58a6417_dipwyq.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739426904_67ad8c58a6417_dipwyq_YHBmK1c8gm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739426916_67ad8c64daa0a_oit3hc_XEoQ1s_pQ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739426904_67ad8c58a6417_dipwyq_YHBmK1c8gm.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12232,11 +12232,11 @@ const catalogProducts = [
         name: 'MOTO CARE UPPER LOWER CRASH GUARD (RED) FOR APACHE RTX 300',
         price: 5600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781298343/1775916847_69da572f06687_bmibhz.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916847_69da572f06687_bmibhz_3h81BYj5J.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298341/1775916838_69da572607b40_d6qxeh.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298343/1775916847_69da572f06687_bmibhz.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298341/1775916838_69da572607b40_d6qxeh.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916838_69da572607b40_d6qxeh_PvQB_9uW09.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916847_69da572f06687_bmibhz_3h81BYj5J.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916838_69da572607b40_d6qxeh_PvQB_9uW09.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12258,11 +12258,11 @@ const catalogProducts = [
         name: 'MOTO CARE UPPER LOWER CRASH GUARD (WHITE) FOR APACHE RTX 300',
         price: 5600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781298429/1775916734_69da56bef3b79_yt2mhf.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916734_69da56bef3b79_yt2mhf_Ll1kvgdS_n.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298432/1775916726_69da56b628996_ghjwkr.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298429/1775916734_69da56bef3b79_yt2mhf.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298432/1775916726_69da56b628996_ghjwkr.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916726_69da56b628996_ghjwkr_unxW73pUz.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916734_69da56bef3b79_yt2mhf_Ll1kvgdS_n.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916726_69da56b628996_ghjwkr_unxW73pUz.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12284,11 +12284,11 @@ const catalogProducts = [
         name: 'MOTO CARE SUM GUARD FOR APACHE RTX 300',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781298558/1775916438_69da5596e0b5d_w8k75f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916438_69da5596e0b5d_w8k75f_jCR-7EePd.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298562/1775916446_69da559eabfc9_jp7pjj.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298565/1775916452_69da55a46fd0b_jphqwz.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298558/1775916438_69da5596e0b5d_w8k75f.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916446_69da559eabfc9_jp7pjj_IS63pW7RH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916452_69da55a46fd0b_jphqwz_oQPRWTtNkB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1775916438_69da5596e0b5d_w8k75f_jCR-7EePd.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12310,11 +12310,11 @@ const catalogProducts = [
         name: 'MOTO CARE PIPE CARRIER FOR APACHE RTX 300',
         price: 3040,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781298665/1774354937_69c281f94a79c_bfpglc.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354937_69c281f94a79c_bfpglc_pCaJaefGZ.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298668/1774354945_69c2820189fc1_ubejr7.jpg',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298672/1774354954_69c2820a17392_ykogtc.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298665/1774354937_69c281f94a79c_bfpglc.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354945_69c2820189fc1_ubejr7_a1m5tD5G7.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354954_69c2820a17392_ykogtc_riUptv3it.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354937_69c281f94a79c_bfpglc_pCaJaefGZ.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12336,11 +12336,11 @@ const catalogProducts = [
         name: 'MOTO CARE PIPE CARRIER WITH BACKREST FOR APACHE RTX 300',
         price: 4080,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781298750/1774354806_69c28176d6e6a_sxcjrv.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354806_69c28176d6e6a_sxcjrv_e666X0MUs.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298753/1774354815_69c2817fa2f76_hgg7jl.jpg',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298757/1774354824_69c281888e715_igsjxx.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298760/1774354831_69c2818f8ccf4_j2dc76.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354815_69c2817fa2f76_hgg7jl_ikGJHLJml.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354824_69c281888e715_igsjxx_5D_WWobF1.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1774354831_69c2818f8ccf4_j2dc76_8WTi2Hcfk.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12362,11 +12362,11 @@ const catalogProducts = [
         name: 'MOTO CARE GPS MOUNT FOR APACHE RTX 300',
         price: 1360,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781298924/1772786734_69aa942e83a5b_nppuqn.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1772786734_69aa942e83a5b_nppuqn_sx04fktrz.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298928/1772786747_69aa943b7529d_fb7bpm.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298932/1772786753_69aa9441d5d94_jwhy3d.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781298935/1772786624_69aa93c0c7b1f_e7okwv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1772786747_69aa943b7529d_fb7bpm_sy6E8RLnk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1772786753_69aa9441d5d94_jwhy3d__TSfn037Q.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1772786624_69aa93c0c7b1f_e7okwv_eKTm7Pmw5.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12388,11 +12388,11 @@ const catalogProducts = [
         name: 'MOTO CARE UPPER LOWER CRASH GUARD FOR APACHE RTX 300',
         price: 5600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299024/1771414401_6995a3810bea9_vgdxms.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771414401_6995a3810bea9_vgdxms_Gbp9l9Jf5.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299017/1771414341_6995a345ae545_elv1zw.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299021/1771414422_6995a3964f659_i7iik7.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299017/1771414341_6995a345ae545_elv1zw.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771414341_6995a345ae545_elv1zw_-pmTlzkBc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771414422_6995a3964f659_i7iik7_zVX9PaBkG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771414341_6995a345ae545_elv1zw_-pmTlzkBc.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12414,11 +12414,11 @@ const catalogProducts = [
         name: 'MOTO CARE SADDLE STAY WITH PLATE FOR APACHE RTX 300',
         price: 3200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299105/1771413673_6995a0a9bb421_lnawcl.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413673_6995a0a9bb421_lnawcl_1DEX_NdHH3.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299109/1771413436_69959fbcc31cb_nakmak.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299113/1771413686_6995a0b6e8a68_zbdncl.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299103/1771413695_6995a0bfa3bcf_btnqok.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413436_69959fbcc31cb_nakmak_f_M0H98IL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413686_6995a0b6e8a68_zbdncl_oUSPJ5wpW.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413695_6995a0bfa3bcf_btnqok_jqqJRPCo7Z.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12440,11 +12440,11 @@ const catalogProducts = [
         name: 'MOTO CARE CNC CARRIER WITH BACKREST FOR APACHE RTX 300',
         price: 2480,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299206/1771413291_69959f2b50f4f_etlmsd.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413291_69959f2b50f4f_etlmsd_faKDCgT3i.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299210/1771413237_69959ef5677eb_ztgziv.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299202/1771413301_69959f35150a4_t3cyzb.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299199/1771413308_69959f3cc1e2e_jlv1sz.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413237_69959ef5677eb_ztgziv_lrek6U6W8.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413301_69959f35150a4_t3cyzb_j9EodEsaf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1771413308_69959f3cc1e2e_jlv1sz_ffZRFxTZU.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12466,11 +12466,11 @@ const catalogProducts = [
         name: 'MOTO CARE TYRE HUGGER FOR APACHE RTX 300',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299307/1770980512_698f04a0b6661_an3a1g.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1770980512_698f04a0b6661_an3a1g_B3PXRPNFz.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299302/1770980396_698f042c370ce_rhbfxh.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299310/1770980522_698f04aa5c680_cj50up.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299313/1770980528_698f04b0a71b7_ny7jat.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1770980396_698f042c370ce_rhbfxh_2XWQaMMdv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1770980522_698f04aa5c680_cj50up_qZWjVJQE5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1770980528_698f04b0a71b7_ny7jat_8DHB70JYe.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12492,11 +12492,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE 300 RTX GPS MOUNT',
         price: 1400,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299493/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr_d8LCHGSgD.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299493/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299493/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299493/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr_d8LCHGSgD.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr_d8LCHGSgD.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.10PM_xpdqqr_d8LCHGSgD.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12518,11 +12518,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE 300 RTX FOOT REST',
         price: 1500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299554/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o_OAAZRjAG_D.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299554/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299554/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299554/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o_OAAZRjAG_D.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o_OAAZRjAG_D.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_917e4d10-0a13-49cc-8d40-918082431691_uhma0o_OAAZRjAG_D.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12544,11 +12544,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE 300 RTX RADIATOR GRILL',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299637/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc_lfuEdn2Hw.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299637/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299637/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299637/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc_lfuEdn2Hw.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc_lfuEdn2Hw.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_2_rlfnhc_lfuEdn2Hw.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12570,11 +12570,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE RTX 300 X CRASH GUARD',
         price: 6800,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299726/WhatsAppImage2026-03-18at12.02.27PM_bstklp.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-18at12.02.27PM_bstklp_SQ7t3PpVt.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299722/WhatsApp_Image_2026-03-18_at_12.06.06_PM_fqgfzk.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299718/WhatsApp_Image_2026-03-21_at_11.43.10_AM_w7pxwu.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299726/WhatsAppImage2026-03-18at12.02.27PM_bstklp.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsApp_Image_2026-03-18_at_12.06.06_PM_fqgfzk_AUCGwbF1u.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsApp_Image_2026-03-21_at_11.43.10_AM_w7pxwu_Ek1i1bPp3.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-18at12.02.27PM_bstklp_SQ7t3PpVt.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12596,11 +12596,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE 300 RTX SIDE STAND BASE',
         price: 800,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12622,11 +12622,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE 300 RTX REAR BRAKE FLUID CAP',
         price: 360,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299985/WhatsAppImage2026-02-24at3.53.09_woihoz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09_woihoz_hLA50LmoL.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299985/WhatsAppImage2026-02-24at3.53.09_woihoz.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299985/WhatsAppImage2026-02-24at3.53.09_woihoz.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299985/WhatsAppImage2026-02-24at3.53.09_woihoz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09_woihoz_hLA50LmoL.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09_woihoz_hLA50LmoL.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09_woihoz_hLA50LmoL.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12648,11 +12648,11 @@ const catalogProducts = [
         name: 'MODERN TECH TVS APACHE 300 RTX TOP RACK WITH BACK REST',
         price: 4200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781299805/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-03-21at11.50.12AM_1_bgziph_4mdcHY3GC5.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12699,11 +12699,11 @@ const catalogProducts = [
         name: 'RK TECH Radiator Guard For KAWASAKI Z900 (Type-2)',
         price: 4200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781300618/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx_riazYj3xp.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781300618/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781300618/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781300618/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx_riazYj3xp.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx_riazYj3xp.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at35616AM-1733437654084_fxodhx_riazYj3xp.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12750,11 +12750,11 @@ const catalogProducts = [
         name: 'Rk tech Kawasaki Z900 Crash Protection Kit Box',
         price: 17499,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301125/kawasakiz900COMBO2026-2028FINAL-1775369457310_auajsm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/kawasakiz900COMBO2026-2028FINAL-1775369457310_auajsm_hPOM-KN0p.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301129/Z9002026-1775369457796_s9kest.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301125/kawasakiz900COMBO2026-2028FINAL-1775369457310_auajsm.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301129/Z9002026-1775369457796_s9kest.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Z9002026-1775369457796_s9kest_fGhE3lq6b.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/kawasakiz900COMBO2026-2028FINAL-1775369457310_auajsm_hPOM-KN0p.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/Z9002026-1775369457796_s9kest_fGhE3lq6b.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12776,11 +12776,11 @@ const catalogProducts = [
         name: 'RK TECH Radiator Guard For KAWASAKI Z900 (Type-3)',
         price: 4999,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301213/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s_07MnpX5Sw.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301213/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301213/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301213/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s_07MnpX5Sw.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s_07MnpX5Sw.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2024-12-06at32336AM-1733437356383_b8pb0s_07MnpX5Sw.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12802,11 +12802,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 GRAB GRILL',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301394/WhatsAppImage2026-02-24at3.53.09PM_uivwgv.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09PM_uivwgv_D3F1hx0PZi.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301394/WhatsAppImage2026-02-24at3.53.09PM_uivwgv.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301394/WhatsAppImage2026-02-24at3.53.09PM_uivwgv.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301394/WhatsAppImage2026-02-24at3.53.09PM_uivwgv.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09PM_uivwgv_D3F1hx0PZi.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09PM_uivwgv_D3F1hx0PZi.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.09PM_uivwgv_D3F1hx0PZi.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12828,11 +12828,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 GPS MOUNT',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301466/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu_lAIiD0YOp.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301466/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301466/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301466/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu_lAIiD0YOp.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu_lAIiD0YOp.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at4.11.37PM_nxk1xu_lAIiD0YOp.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12854,11 +12854,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 LADIES FOOT REST',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301546/WhatsAppImage2026-02-24at3.53.06PM_xeymqx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_xeymqx_vOEsQm3M6F.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301546/WhatsAppImage2026-02-24at3.53.06PM_xeymqx.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301546/WhatsAppImage2026-02-24at3.53.06PM_xeymqx.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301546/WhatsAppImage2026-02-24at3.53.06PM_xeymqx.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_xeymqx_vOEsQm3M6F.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_xeymqx_vOEsQm3M6F.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/WhatsAppImage2026-02-24at3.53.06PM_xeymqx_vOEsQm3M6F.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12880,11 +12880,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 CRASH GUARD',
         price: 4500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301739/xsrcrashguard_avwtdq.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrcrashguard_avwtdq_7f93X-K_2.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301739/xsrcrashguard_avwtdq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301739/xsrcrashguard_avwtdq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301739/xsrcrashguard_avwtdq.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrcrashguard_avwtdq_7f93X-K_2.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrcrashguard_avwtdq_7f93X-K_2.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrcrashguard_avwtdq_7f93X-K_2.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12906,11 +12906,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 RADIATOR GRILL',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301825/XSR155RADITORGRILL_qbpyhi.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XSR155RADITORGRILL_qbpyhi_ocpXjNWONT.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301825/XSR155RADITORGRILL_qbpyhi.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301825/XSR155RADITORGRILL_qbpyhi.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301825/XSR155RADITORGRILL_qbpyhi.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XSR155RADITORGRILL_qbpyhi_ocpXjNWONT.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XSR155RADITORGRILL_qbpyhi_ocpXjNWONT.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XSR155RADITORGRILL_qbpyhi_ocpXjNWONT.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12932,11 +12932,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 TOP RACK WITH BACKREST',
         price: 3500,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781301922/xsrtoprackwithbackrest_jomrf9.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrtoprackwithbackrest_jomrf9_ocHX5un0Y.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301922/xsrtoprackwithbackrest_jomrf9.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301922/xsrtoprackwithbackrest_jomrf9.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781301922/xsrtoprackwithbackrest_jomrf9.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrtoprackwithbackrest_jomrf9_ocHX5un0Y.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrtoprackwithbackrest_jomrf9_ocHX5un0Y.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrtoprackwithbackrest_jomrf9_ocHX5un0Y.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12958,11 +12958,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 HEAD LIGHT GRILL',
         price: 950,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302123/xsrheadlightgrill_vivf0i.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrheadlightgrill_vivf0i_u1j2qkl-A.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302123/xsrheadlightgrill_vivf0i.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302123/xsrheadlightgrill_vivf0i.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302123/xsrheadlightgrill_vivf0i.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrheadlightgrill_vivf0i_u1j2qkl-A.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrheadlightgrill_vivf0i_u1j2qkl-A.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/xsrheadlightgrill_vivf0i_u1j2qkl-A.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -12984,11 +12984,11 @@ const catalogProducts = [
         name: 'MODERN TECH YAMAHA XSR 155 HANDLE BAR RISER 50 X 70 MM -SILVER -BLACK',
         price: 3000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302299/moderntech_-_962_u0t5v5.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/moderntech_-_962_u0t5v5_Adc74D6v1.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302299/moderntech_-_962_u0t5v5.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302299/moderntech_-_962_u0t5v5.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302299/moderntech_-_962_u0t5v5.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/moderntech_-_962_u0t5v5_Adc74D6v1.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/moderntech_-_962_u0t5v5_Adc74D6v1.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/moderntech_-_962_u0t5v5_Adc74D6v1.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13010,11 +13010,11 @@ const catalogProducts = [
         name: 'MOTO CARE RADIATOR GUARD FOR YAMAHA XSR 155',
         price: 720,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302470/1767875391_695fa33fbe1e9_uquo92.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875391_695fa33fbe1e9_uquo92_qKi1Dm4Zt.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302474/1767875382_695fa336a5f76_lm6l3o.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302478/1767875403_695fa34b99cf0_jzybf6.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302474/1767875382_695fa336a5f76_lm6l3o.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875382_695fa336a5f76_lm6l3o_aqEx_EqNN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875403_695fa34b99cf0_jzybf6_6t1ml-im_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875382_695fa336a5f76_lm6l3o_aqEx_EqNN.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13036,11 +13036,11 @@ const catalogProducts = [
         name: 'MOTO CARE SADDLE STAY WITH PLATE FOR YAMAHA XSR 155',
         price: 2720,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302577/1767875574_695fa3f6700f1_ovymdo.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875574_695fa3f6700f1_ovymdo_jZLNE2E3h.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302573/1767875563_695fa3ebe3701_tlyobi.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302568/1767875607_695fa417bea5e_syxgei.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302568/1767875607_695fa417bea5e_syxgei.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875563_695fa3ebe3701_tlyobi_u5re95WLV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875607_695fa417bea5e_syxgei_TEPJ-5JOF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767875607_695fa417bea5e_syxgei_TEPJ-5JOF.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13062,11 +13062,11 @@ const catalogProducts = [
         name: 'MOTO CARE YAMAHA XSR 155 HANDLE BAR RISER 50 X 70 MM -SILVER -BLACK',
         price: 2560,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302685/1767702246_695cfee60d6b9_q11mlt.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767702246_695cfee60d6b9_q11mlt_Pa5CDtNwN.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302690/1767702261_695cfef57d533_csfxeh.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302680/1767702267_695cfefb90a55_mu76tt.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302694/1767702251_695cfeebf3515_ynjqux.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767702261_695cfef57d533_csfxeh_0ihNYZ0TD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767702267_695cfefb90a55_mu76tt_Z-uCA45gd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767702251_695cfeebf3515_ynjqux_RoF1MtiGP.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13088,11 +13088,11 @@ const catalogProducts = [
         name: 'MOTO CARE TYPE 1 TYRE HUGGER FOR YAMAHA XSR 155',
         price: 1600,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302789/1767696085_695ce6d51c0f7_a1fspq.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767696085_695ce6d51c0f7_a1fspq_7CkcfljC4.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302794/1767696097_695ce6e1e2bc0_qsqnzd.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302798/1767696106_695ce6ea490c0_pvl7xv.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302794/1767696097_695ce6e1e2bc0_qsqnzd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767696097_695ce6e1e2bc0_qsqnzd_bsIbchX3y.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767696106_695ce6ea490c0_pvl7xv_QxzekAryy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767696097_695ce6e1e2bc0_qsqnzd_bsIbchX3y.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13114,11 +13114,11 @@ const catalogProducts = [
         name: 'MOTO CARE PIPE CARRIER WITH BACKREST FOR YAMAHA XSR 155',
         price: 3920,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781302887/1767452567_69592f975df61_xivbbk.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767452567_69592f975df61_xivbbk_kI6kfN4kK.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302893/1767452551_69592f8777651_dc7zps.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302897/1767452575_69592f9fb4d00_o8oskf.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781302906/1767452582_69592fa60c2a7_buzke9.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767452551_69592f8777651_dc7zps_Ml0BA7heV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767452575_69592f9fb4d00_o8oskf_LdKVlzDky.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1767452582_69592fa60c2a7_buzke9_8GIQOsGwB3.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13140,11 +13140,11 @@ const catalogProducts = [
         name: 'MOTO CARE FORK SLIDERS FOR YEZDI ADVENTURE',
         price: 800,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303146/1739432745_67ada3297f827_nnk81m.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739432745_67ada3297f827_nnk81m_osa8ZwLu_.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303155/1739432756_67ada3342892f_tnysnd.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303146/1739432745_67ada3297f827_nnk81m.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303155/1739432756_67ada3342892f_tnysnd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739432756_67ada3342892f_tnysnd_OWICmIU-VQ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739432745_67ada3297f827_nnk81m_osa8ZwLu_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739432756_67ada3342892f_tnysnd_OWICmIU-VQ.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13166,11 +13166,11 @@ const catalogProducts = [
         name: 'MOTO CARE NEW RADIATOR GUARD FOR YEZDI ADVENTURE 2024 MODEL',
         price: 1040,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303241/1739425936_67ad889088cbe_fkjn8s.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739425936_67ad889088cbe_fkjn8s_-4oISlTI3.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303245/1739425956_67ad88a48cf4d_fl8ccw.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303235/1739425946_67ad889ac3eac_xlno7z.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303245/1739425956_67ad88a48cf4d_fl8ccw.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739425956_67ad88a48cf4d_fl8ccw_1YBEsPVQu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739425946_67ad889ac3eac_xlno7z_U_8zgKB1c.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1739425956_67ad88a48cf4d_fl8ccw_1YBEsPVQu.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13192,11 +13192,11 @@ const catalogProducts = [
         name: 'MOTO CARE LEFT FOOT REST FOR YEZDI ADVENTURE',
         price: 880,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303397/1732702644_6746f1b4693fe_lacuql.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1732702644_6746f1b4693fe_lacuql_orq8cChBA.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303401/1732702619_6746f19bca4fc_rwsvur.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303397/1732702644_6746f1b4693fe_lacuql.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303401/1732702619_6746f19bca4fc_rwsvur.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1732702619_6746f19bca4fc_rwsvur_dmW9BX7PE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1732702644_6746f1b4693fe_lacuql_orq8cChBA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1732702619_6746f19bca4fc_rwsvur_dmW9BX7PE.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13218,11 +13218,11 @@ const catalogProducts = [
         name: 'MOTO CARE CRASH GUARD FOR YEZDI ADVENTURE 2024 MODEL',
         price: 4160,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303482/1737191623_678b70c750c1c_fbezcs.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1737191623_678b70c750c1c_fbezcs_0CXmbtGND.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303487/1737191646_678b70ded074f_cjzlpf.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303477/1737191597_678b70ad2c724_ljy7zo.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303487/1737191646_678b70ded074f_cjzlpf.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1737191646_678b70ded074f_cjzlpf_7kAGJENi8.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1737191597_678b70ad2c724_ljy7zo_watuDqpCp.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1737191646_678b70ded074f_cjzlpf_7kAGJENi8.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13244,11 +13244,11 @@ const catalogProducts = [
         name: 'MOTO CARE CNC CARRIER PLATE AND BACKREST FOR YEZDI ADVENTURE',
         price: 2320,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303575/1714137185_662ba86179f3b_creqiw.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714137185_662ba86179f3b_creqiw_OTIuGqqyc.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303580/1714137215_662ba87fac401_qb5st6.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303575/1714137185_662ba86179f3b_creqiw.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303580/1714137215_662ba87fac401_qb5st6.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714137215_662ba87fac401_qb5st6_S8aifm93h.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714137185_662ba86179f3b_creqiw_OTIuGqqyc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714137215_662ba87fac401_qb5st6_S8aifm93h.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13270,11 +13270,11 @@ const catalogProducts = [
         name: 'MOTO CARE HEADLIGHT GRILL FOR YEZDI ADVENTURE',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303657/1711552310_66043736c95bd_x1g43e.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1711552310_66043736c95bd_x1g43e_-pUuAdn_O.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303662/1711552320_66043740a659d_tyabwz.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303667/1711552329_66043749bfe41_udb7ua.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303657/1711552310_66043736c95bd_x1g43e.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1711552320_66043740a659d_tyabwz_ui8ishyUS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1711552329_66043749bfe41_udb7ua_HT-I4dBCI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1711552310_66043736c95bd_x1g43e_-pUuAdn_O.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13296,11 +13296,11 @@ const catalogProducts = [
         name: 'MOTO CARE RADIATOR GUARD FOR YEZDI ADVENTURE',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303744/1714136091_662ba41bf1a64_ta4gl5.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714136091_662ba41bf1a64_ta4gl5_P3LtIQkVm.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303749/1714136145_662ba4515d8a8_exke1w.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303754/1714136168_662ba46824407_dga3b4.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303744/1714136091_662ba41bf1a64_ta4gl5.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714136145_662ba4515d8a8_exke1w_NysUexndo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714136168_662ba46824407_dga3b4_R77I5WPrG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1714136091_662ba41bf1a64_ta4gl5_P3LtIQkVm.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13322,11 +13322,11 @@ const catalogProducts = [
         name: 'MOTO CARE CNC CARRIER PLATE FOR YEZDI ADVENTURE',
         price: 1280,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303823/1709379828_65e310f4927cf_dzofcd.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1709379828_65e310f4927cf_dzofcd_aRdm7dfn0.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303818/1709379821_65e310ed0448a_iv60vr.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303823/1709379828_65e310f4927cf_dzofcd.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303818/1709379821_65e310ed0448a_iv60vr.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1709379821_65e310ed0448a_iv60vr_DbbIBPjVE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1709379828_65e310f4927cf_dzofcd_aRdm7dfn0.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1709379821_65e310ed0448a_iv60vr_DbbIBPjVE.png'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13348,11 +13348,11 @@ const catalogProducts = [
         name: 'MODERN TECH YEZDI ADVENTURE CRASH GUARD',
         price: 5000,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781303952/CG_eaadqq.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CG_eaadqq_SndiaeSto.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303952/CG_eaadqq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303952/CG_eaadqq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781303952/CG_eaadqq.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CG_eaadqq_SndiaeSto.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CG_eaadqq_SndiaeSto.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/CG_eaadqq_SndiaeSto.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13374,11 +13374,11 @@ const catalogProducts = [
         name: 'MODERN TECH YEZDI ADVENTURE HEAD LIGHT GRILL',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781304041/HL_zdjjus.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HL_zdjjus_H-2XhRQaE.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781304041/HL_zdjjus.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781304041/HL_zdjjus.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781304041/HL_zdjjus.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HL_zdjjus_H-2XhRQaE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HL_zdjjus_H-2XhRQaE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HL_zdjjus_H-2XhRQaE.webp'
         ],
         category: 'Bike Accessories',
         subcategory: '',
@@ -13400,11 +13400,11 @@ const catalogProducts = [
         name: 'AXOR APEX SOLID BLACK',
         price: 4995,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781429721/AXORAPEXSOLIDBLKS1_1_vmbunz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS1_1_vmbunz_pYrnh00vZC.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781429715/AXORAPEXSOLIDBLKS_1_ydjnyv.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781429726/AXORAPEXSOLIDBLKS2_1_rghx9h.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781429721/AXORAPEXSOLIDBLKS1_1_vmbunz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS_1_ydjnyv_NlkHR5bU3.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS2_1_rghx9h_NFYbNyWHs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS1_1_vmbunz_pYrnh00vZC.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13451,11 +13451,11 @@ const catalogProducts = [
         name: 'Axor Retro Jet Euro Globe Dull Black',
         price: 2681,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781430070/1_51659ac9-c107-4343-b02c-836d5c851867_jwdomm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1_51659ac9-c107-4343-b02c-836d5c851867_jwdomm_67GPbZ-lO.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430076/2_ae79e767-5ef0-4bf0-ae95-621c0861145f_ti3fyu.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430082/3_da9faea8-c0be-4174-a796-0f1bdebcd883_otviy8.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430087/4_17b50dab-a888-432f-a908-ea5b0b3374e2_vjl4re.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/2_ae79e767-5ef0-4bf0-ae95-621c0861145f_ti3fyu_lv_mzxeZd.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/3_da9faea8-c0be-4174-a796-0f1bdebcd883_otviy8_TZyN54feb.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/4_17b50dab-a888-432f-a908-ea5b0b3374e2_vjl4re_eOz0oQ2st.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13477,11 +13477,11 @@ const catalogProducts = [
         name: 'Axor Retro Jet Leather Dull Slate Helmet',
         price: 2681,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781430199/hel5957-5_qthvga.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/hel5957-5_qthvga_zYO5JM1w3.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430208/hel5957-1_e5r8vc.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430193/hel5957-4_fxdgwe.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430193/hel5957-4_fxdgwe.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/hel5957-1_e5r8vc_2lsPI8J8VI.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/hel5957-4_fxdgwe_9b_PZ2Qh3.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/hel5957-4_fxdgwe_9b_PZ2Qh3.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13503,11 +13503,11 @@ const catalogProducts = [
         name: 'AXOR X -CROSS D/V SPEEDOMETER WHITE RED',
         price: 7405,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781430299/HEL21520_2_flvren.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HEL21520_2_flvren_bFX36nmyM.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430295/HEL215201_myt19s.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430299/HEL21520_2_flvren.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430295/HEL215201_myt19s.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HEL215201_myt19s_ZUVp6Efxv.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HEL21520_2_flvren_bFX36nmyM.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/HEL215201_myt19s_ZUVp6Efxv.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13529,11 +13529,11 @@ const catalogProducts = [
         name: 'AXOR X-cross Single Color Helmet',
         price: 5985,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781430660/XCROSSNICKELRED_2_900x_sjbsq7.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XCROSSNICKELRED_2_900x_sjbsq7_hzvtfNkmr.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430679/XCROSSNICKELRED_1_900x_1_yxbqet.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430665/XCROSSNICKELRED_3_900x_gwerw5.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430672/XCROSSNICKELRED_4_900x_m2ww8y.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XCROSSNICKELRED_1_900x_1_yxbqet_KNl3NiBh2.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XCROSSNICKELRED_3_900x_gwerw5_ZzTOQzKW7.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/XCROSSNICKELRED_4_900x_m2ww8y_fpaA3rIj6.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13555,11 +13555,11 @@ const catalogProducts = [
         name: 'AXOR X-cross Single Color Helmet',
         price: 5985,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781430828/BlackOrange_2_900x_wlf6pg.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/BlackOrange_2_900x_wlf6pg_V8dnWbhwz.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430822/BlackOrange_1_900x_bv3ghs.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430840/BlackOrange_3_900x_ii5zi7.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781430840/BlackOrange_3_900x_ii5zi7.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/BlackOrange_1_900x_bv3ghs_s1HGL0y9I.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/BlackOrange_3_900x_ii5zi7_heTmPmpUKv.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/BlackOrange_3_900x_ii5zi7_heTmPmpUKv.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13581,11 +13581,11 @@ const catalogProducts = [
         name: 'Axor Street DC Batman Anthracite Black',
         price: 6500,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781431294/AXORAPEXSOLIDBLKS_1_kjvgae.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS_1_kjvgae_NbhLYn0H_.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431299/AXORAPEXSOLIDBLKS1_1_kecndo.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431305/AXORAPEXSOLIDBLKS2_1_ztgjth.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431311/AXORSTREETDCBATMANANTHRACITEBLACKXL2_p2syvk.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS1_1_kecndo_QGkJsE6z_.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORAPEXSOLIDBLKS2_1_ztgjth_pyABzBd2x.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/AXORSTREETDCBATMANANTHRACITEBLACKXL2_p2syvk_CXRr7xYcU.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13607,11 +13607,11 @@ const catalogProducts = [
         name: 'Axor Jacket Cruise 2 Black Neon Yellow',
         price: 5919,
         discount: 15,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781431556/1_62f261f3-29a6-4531-968d-8f1135fe9b7a_fpwgey.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1_62f261f3-29a6-4531-968d-8f1135fe9b7a_fpwgey_tEi-c09bS.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431573/2_7bd9f2a7-7cab-4131-a789-92906d33508a_rqzp26.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431562/3_89d69c8d-1925-42cb-9fa2-43cfe9eb1ab5_igpicv.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431567/4_3a3f2c59-f6f8-4fa6-bbb3-469d3a27df80_rxdnwi.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/2_7bd9f2a7-7cab-4131-a789-92906d33508a_rqzp26_wY-iYlxN9.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/3_89d69c8d-1925-42cb-9fa2-43cfe9eb1ab5_igpicv_ZIYI4unG6.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/4_3a3f2c59-f6f8-4fa6-bbb3-469d3a27df80_rxdnwi_gOtwMZbsqb.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Jackets',
@@ -13633,11 +13633,11 @@ const catalogProducts = [
         name: 'AXOR Nimbuz Jacket Black',
         price: 6812,
         discount: 15,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781431792/1_51c09356-ce35-417d-b9d1-87fb1fbb5734_cam4bi.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/1_51c09356-ce35-417d-b9d1-87fb1fbb5734_cam4bi_i07Bzm2L6.webp',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431810/2_a2a416b3-cba6-4ae9-b4c7-b74acee27bfb_qzr6bf.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431804/4_db9b2676-0289-458f-813d-942d615340d4_rdkiaq.webp',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781431799/3_922da4f3-cf47-46b3-b737-c47e799af383_jgrnxo.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/2_a2a416b3-cba6-4ae9-b4c7-b74acee27bfb_qzr6bf_zBFc2JVIN.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/4_db9b2676-0289-458f-813d-942d615340d4_rdkiaq_msk6Jc3c6.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/3_922da4f3-cf47-46b3-b737-c47e799af383_jgrnxo_gKsRZUKJ7.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Jackets',
@@ -13659,11 +13659,11 @@ const catalogProducts = [
         name: 'Steelbird SBH-57 ISS BT FIGHTER BASS X MATT BLACK Helmet',
         price: 5990,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781432674/695759ff66f4d2_2_d6iosz.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/695759ff66f4d2_2_d6iosz_GMUFBt4nV.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432666/695759ff665ef3_1_1_duhheu.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432661/695759ff66d2e1_1_kd0mmc.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432674/695759ff66f4d2_2_d6iosz.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/695759ff665ef3_1_1_duhheu_7nTYtd4R7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/695759ff66d2e1_1_kd0mmc_w7cBg85Ot.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/695759ff66f4d2_2_d6iosz_GMUFBt4nV.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13685,11 +13685,11 @@ const catalogProducts = [
         name: 'Steelbird SBH-57 ISS BT FIGHTER BASS X MATT BLACK Helmet',
         price: 3599,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781432824/692fcc86634df4_mhrcea.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/692fcc86634df4_mhrcea_UtKSsckrj.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432836/692fcc86642166_kzeatk.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432824/692fcc86634df4_mhrcea.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432818/692fcc8664bf62_kkaucb.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/692fcc86642166_kzeatk_UfnwdRY68.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/692fcc86634df4_mhrcea_UtKSsckrj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/692fcc8664bf62_kkaucb_ZIXhVOd61.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13711,11 +13711,11 @@ const catalogProducts = [
         name: 'Steelbird SBH-57 ISS FIGHTER F5 GLOSSY BLACK Helmet',
         price: 2990,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781432931/67470c86941e70T4A1996_dui55y.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/67470c86941e70T4A1996_dui55y_Wq6AsORUl.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432938/67483b0ee3feb0T4A2017_f00fhs.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432943/67483b0ee4b500T4A2016_u85i0g.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781432949/67483b0ee4e950T4A2025_ixjrrv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/67483b0ee3feb0T4A2017_f00fhs_CpTyItEqc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/67483b0ee4b500T4A2016_u85i0g_QEciS2p-c.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/67483b0ee4e950T4A2025_ixjrrv_wW-dkw4b8.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13737,11 +13737,11 @@ const catalogProducts = [
         name: 'Steelbird SBH-61 ISS SXE ST1 WITH TPE EDITION GLOSSY BLACK WITH CYAN GREEN Helmet',
         price: 3590,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781433225/690d99c9f38922_hp5wgd.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d99c9f38922_hp5wgd_Ybnp8bWxX.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433219/690d99c9f35071_nmus5j.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433212/690d99c9f22bf3_rtcv1l.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433231/690d99c9f3b1c5_tdmux0.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d99c9f35071_nmus5j_oqRK0ZoEG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d99c9f22bf3_rtcv1l_ruuNCiCTp.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d99c9f3b1c5_tdmux0_aVbJaODwl.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13763,11 +13763,11 @@ const catalogProducts = [
         name: 'Steelbird SBH-61 ISS SXE ST1 WITH TPE EDITION GLOSSY BLACK WITH RED Helmet',
         price: 3590,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781433444/690d9a2a36fd42_wlk5xb.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d9a2a36fd42_wlk5xb_j8xp1ZSok.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433432/690d9a2a36db31_ved2zd.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433438/690d9a2a366e43_hduw5w.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433426/690d9a2a372065_fbgfpa.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d9a2a36db31_ved2zd_Xxcuo3akvI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d9a2a366e43_hduw5w_NKeNMZK5J.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/690d9a2a372065_fbgfpa_x5Gh8rI2H.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13789,11 +13789,11 @@ const catalogProducts = [
         name: 'Steelbird SBH-13 ISS RACER GLOSSY WHITE WITH RED Helmet',
         price: 2990,
         discount: 2,
-        image: 'https://res.cloudinary.com/dauynokmb/image/upload/v1781433757/66711652e846f0T4A3446_srzy9r.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/66711652e846f0T4A3446_srzy9r_LBrwXO7xZ.png',
         galleryImages: [
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433751/66711652e7b880T4A3444_hjolza.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433745/666d944f4c8440T4A3450_dvaefs.png',
-            'https://res.cloudinary.com/dauynokmb/image/upload/v1781433764/66711652e86e00T4A3453_wveklh.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/66711652e7b880T4A3444_hjolza_iX4eNuFmy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/666d944f4c8440T4A3450_dvaefs_oTIBs_sz6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/dauynokmb/66711652e86e00T4A3453_wveklh_FqVYWF7zF.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -13815,11 +13815,11 @@ const catalogProducts = [
         name: 'BMC Complete Washing Kit 250ML (WA250-500)',
         price: 1799,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278061/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95_W59XNliUU.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278061/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278061/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278061/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95_W59XNliUU.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95_W59XNliUU.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccomplatewashingkit250mlwa250-5001_8ffbac5a-2358-4bd2-bde4-9ecc4c12190a_b80j95_W59XNliUU.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13841,11 +13841,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Royal Enfield Himalayan 450 / Guerrilla 450 FM01210',
         price: 6499,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278305/2_303872db-18e9-44fd-870b-7425244d7101_plc6pi.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/2_303872db-18e9-44fd-870b-7425244d7101_plc6pi_HA_lOUF6K.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278305/1_bc7b31a9-9f42-43b7-9653-00f7b1885913_haawwv.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278305/3_cb52fabe-1748-46f4-ae07-8ec07c45a874_bcsws4.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278305/1_bc7b31a9-9f42-43b7-9653-00f7b1885913_haawwv.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/1_bc7b31a9-9f42-43b7-9653-00f7b1885913_haawwv_XpHD2Uq5j.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/3_cb52fabe-1748-46f4-ae07-8ec07c45a874_bcsws4_CdxmEaZq4.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/1_bc7b31a9-9f42-43b7-9653-00f7b1885913_haawwv_XpHD2Uq5j.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13867,11 +13867,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Royal Enfield Hunter / Classic Reborn 2024 FM01138',
         price: 5699,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278552/AIR20280_vksi5a.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20280_vksi5a_AKwHXsske.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278552/AIR20280_vksi5a.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278552/AIR20280_vksi5a.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278552/AIR20280_vksi5a.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20280_vksi5a_AKwHXsske.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20280_vksi5a_AKwHXsske.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20280_vksi5a_AKwHXsske.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13893,11 +13893,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Royal Enfield Himalayan FM966/08',
         price: 5699,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278730/bmcrehimalayan410fm96608_3593047d-4fcc-4181-97e7-7167296109fb_akf8dv.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcrehimalayan410fm96608_3593047d-4fcc-4181-97e7-7167296109fb_akf8dv_QsIGCQNcR.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278729/bmcrehimalayan410fm966081_1f7841b4-f5a1-4cc9-884b-ca9a47c2f62f_cvfjsz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278730/bmcrehimalayan410fm96608_3593047d-4fcc-4181-97e7-7167296109fb_akf8dv.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278729/bmcrehimalayan410fm966081_1f7841b4-f5a1-4cc9-884b-ca9a47c2f62f_cvfjsz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcrehimalayan410fm966081_1f7841b4-f5a1-4cc9-884b-ca9a47c2f62f_cvfjsz_VeGJs2Q4d.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcrehimalayan410fm96608_3593047d-4fcc-4181-97e7-7167296109fb_akf8dv_QsIGCQNcR.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcrehimalayan410fm966081_1f7841b4-f5a1-4cc9-884b-ca9a47c2f62f_cvfjsz_VeGJs2Q4d.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13919,11 +13919,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM01070 For Royal Enfield Interceptor / Continental GT650',
         price: 5999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278821/bmcreinterceptor650FM010705_2f938afa-32d6-4000-92e7-cd77d162e633_l7uye8.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcreinterceptor650FM010705_2f938afa-32d6-4000-92e7-cd77d162e633_l7uye8_A84iyMMLv.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278819/bmcreinterceptor650FM010703_6563a668-b0fb-4e64-abf5-bc65da630981_ekmiek.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278821/bmcreinterceptor650FM010705_2f938afa-32d6-4000-92e7-cd77d162e633_l7uye8.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278820/bmcreinterceptor650FM010704_02964eb7-86d7-4d3a-b9a4-b9dc06e5b35f_uvtcvr.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcreinterceptor650FM010703_6563a668-b0fb-4e64-abf5-bc65da630981_ekmiek_tqsIjzvbI.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcreinterceptor650FM010705_2f938afa-32d6-4000-92e7-cd77d162e633_l7uye8_A84iyMMLv.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcreinterceptor650FM010704_02964eb7-86d7-4d3a-b9a4-b9dc06e5b35f_uvtcvr_aqZZKTclB.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13945,11 +13945,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Royal Enfield Super Meteor 650 FM01182',
         price: 6999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278979/AIR15017.jpg1_0d7c8f4e-ee80-4e9d-b73c-77f9dfe0e6db_onqrha.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15017.jpg1_0d7c8f4e-ee80-4e9d-b73c-77f9dfe0e6db_onqrha_QJNdfWkmg.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278979/AIR15017.jpg3_ff742ad2-3b0c-4d0c-94c3-a670adb99414_oeow2o.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278981/AIR15017.jpg2_9494d66b-68bf-4d26-ba66-ae9d7c0e0763_xx8qno.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783278979/AIR15017.jpg1_0d7c8f4e-ee80-4e9d-b73c-77f9dfe0e6db_onqrha.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15017.jpg3_ff742ad2-3b0c-4d0c-94c3-a670adb99414_oeow2o_dCq2ugcsT.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15017.jpg2_9494d66b-68bf-4d26-ba66-ae9d7c0e0763_xx8qno_0dbuk7E58.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15017.jpg1_0d7c8f4e-ee80-4e9d-b73c-77f9dfe0e6db_onqrha_QJNdfWkmg.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13971,11 +13971,11 @@ const catalogProducts = [
         name: 'BMC Air Filter for Suzuki V-Strom 800DE / 800SE / GSX-8S / GSX-8R FM01204',
         price: 8499,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279195/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012042_fv9x53.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012042_fv9x53_SjRyhSt5Q.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279194/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012045_p07zxg.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279193/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012043_js75ja.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279193/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012041_hrwecm.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012045_p07zxg_mHHbluL3x.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012043_js75ja_RN4qah12H.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR25283BMCAIRFILTERSUZUKIVSTROM800DEFM012041_hrwecm_dwA0V7BUk.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -13997,11 +13997,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM01043 for Honda CB300R',
         price: 6999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279302/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14_injLwA7-w.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279302/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279302/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279302/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14_injLwA7-w.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14_injLwA7-w.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19450_527bc31b-05fd-466b-a53f-eb51d7188a7a_vbhn14_injLwA7-w.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14023,11 +14023,11 @@ const catalogProducts = [
         name: 'BMC Air filter KTM DUKE 250 / KTM DUKE 390 FM995/04',
         price: 6499,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279453/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w_hWX7C4d8N.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279453/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279453/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279453/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w_hWX7C4d8N.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w_hWX7C4d8N.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_wx3f2w_hWX7C4d8N.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14049,11 +14049,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Aprilia RS 457 FM01214',
         price: 8299,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14075,11 +14075,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM01085 for Honda NX500',
         price: 8499,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279739/AIR18566_t4jzok.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18566_t4jzok_WHkG8XarA.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279739/AIR18566_t4jzok.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279739/AIR18566_t4jzok.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279739/AIR18566_t4jzok.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18566_t4jzok_WHkG8XarA.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18566_t4jzok_WHkG8XarA.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18566_t4jzok_WHkG8XarA.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14101,11 +14101,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Triumph Speed 400/ Scrambler 400X FM01209',
         price: 6699,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279849/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6_w5XNhJa6z.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279849/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279849/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279849/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6_w5XNhJa6z.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6_w5XNhJa6z.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR16687_c3ff1920-a44e-46fc-a82a-e3d341efbff1_s2kla6_w5XNhJa6z.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14127,11 +14127,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Yamaha R15 V3 FM01057',
         price: 6299,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279978/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr_dbigC3bZE.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279978/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279978/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279978/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr_dbigC3bZE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr_dbigC3bZE.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcr15v3fm010571_90a62711-a2d9-48e8-bbdf-256d3c1dc5d2_m6plfr_dbigC3bZE.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14153,11 +14153,11 @@ const catalogProducts = [
         name: 'BMC Air Filter BMW 310GS FM993/20',
         price: 5999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14179,11 +14179,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Bajaj Dominar/Pulsar RS FM01021',
         price: 5899,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280228/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf_vc7cyIwbA.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280228/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280228/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280228/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf_vc7cyIwbA.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf_vc7cyIwbA.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/FILTER-copy_b819b7b0-ee4c-47e3-940e-3d26471d0962_t726uf_vc7cyIwbA.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14205,11 +14205,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM988/04 For Kawasaki Z900',
         price: 8299,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280329/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk_AWm_8xRsZ.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280329/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280329/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280329/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk_AWm_8xRsZ.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk_AWm_8xRsZ.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmckawasakiz-900fm988041_7c797dcc-3866-4600-9933-063371d3ec1a_h078lk_AWm_8xRsZ.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14231,11 +14231,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM783/08 For Royal Enfield 350 Classic / Series',
         price: 5699,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280538/bmcre350fm783081_hdo3xn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcre350fm783081_hdo3xn_0RzwJeIoS.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280538/bmcre350fm783081_hdo3xn.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280538/bmcre350fm783081_hdo3xn.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280538/bmcre350fm783081_hdo3xn.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcre350fm783081_hdo3xn_0RzwJeIoS.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcre350fm783081_hdo3xn_0RzwJeIoS.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmcre350fm783081_hdo3xn_0RzwJeIoS.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14282,11 +14282,11 @@ const catalogProducts = [
         name: 'BMC Air Filter BMW 310GS FM993/20',
         price: 5999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14308,11 +14308,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM645/04 For Honda CBR 250R',
         price: 6699,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280762/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz_oO-0R3Dxc.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280762/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280762/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280762/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz_oO-0R3Dxc.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz_oO-0R3Dxc.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/bmccbr250rfm645042_3a5b23e9-b1cf-4ed8-bbf9-9d9e2128a088_dpd6dz_oO-0R3Dxc.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14359,11 +14359,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM592/04 for Kawasaki Z1000',
         price: 7999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281006/kawasaki-z1000_tafeoz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/kawasaki-z1000_tafeoz_Xd3uCEt9K.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281006/kawasaki-z1000_tafeoz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281006/kawasaki-z1000_tafeoz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281006/kawasaki-z1000_tafeoz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/kawasaki-z1000_tafeoz_Xd3uCEt9K.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/kawasaki-z1000_tafeoz_Xd3uCEt9K.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/kawasaki-z1000_tafeoz_Xd3uCEt9K.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14410,11 +14410,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM964 04 Aprilia SR 150/160',
         price: 5999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14436,11 +14436,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM01131 for Suzuki Hayabusa Gen 3 (2021+)',
         price: 5999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281305/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii_IHhSjeMYk.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281305/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281305/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281305/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii_IHhSjeMYk.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii_IHhSjeMYk.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR17845.jpg1_688d957e-29cf-45eb-b5be-556671981f2b_psa4ii_IHhSjeMYk.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14462,11 +14462,11 @@ const catalogProducts = [
         name: 'BMC Air Filter FM01148 for TVS Apache RTR 160 / TVS Apache RTR 200',
         price: 5499,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281392/AIR18127.jpg3_93b8ca88-8138-49fb-bf2a-be611eb557a0_wpdtzi.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18127.jpg3_93b8ca88-8138-49fb-bf2a-be611eb557a0_wpdtzi_iNpX42uBH.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281393/AIR18127.jpg1_ae4feb5d-5436-4f21-a4de-2947974d8ab0_au8rhb.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281395/AIR18127.jpg2_d8341a8c-05de-4965-aea3-83d8b2aca460_pz2xap.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281392/AIR18127.jpg3_93b8ca88-8138-49fb-bf2a-be611eb557a0_wpdtzi.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18127.jpg1_ae4feb5d-5436-4f21-a4de-2947974d8ab0_au8rhb_AdYJSS2T2.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18127.jpg2_d8341a8c-05de-4965-aea3-83d8b2aca460_pz2xap_xu848k9kY.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18127.jpg3_93b8ca88-8138-49fb-bf2a-be611eb557a0_wpdtzi_iNpX42uBH.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14488,11 +14488,11 @@ const catalogProducts = [
         name: 'BMC Air Filter KTM Duke 125/ Duke 250/ Duke 390 2024 FM01211',
         price: 7299,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281514/AIR18161.jpg2_8a0d95fc-6c15-4632-9913-1da26354aa76_ravuw6.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18161.jpg2_8a0d95fc-6c15-4632-9913-1da26354aa76_ravuw6_N1i-hLuTi.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281514/AIR18161.jpg2_8a0d95fc-6c15-4632-9913-1da26354aa76_ravuw6.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR18161.jpg2_8a0d95fc-6c15-4632-9913-1da26354aa76_ravuw6_N1i-hLuTi.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14514,11 +14514,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Ducati Super sport S 2019 FM452/08',
         price: 7999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281974/AIR19091.jpg1_7229e17a-7ed2-4947-bb02-aff02c096b91_uoxt97.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19091.jpg1_7229e17a-7ed2-4947-bb02-aff02c096b91_uoxt97_13x8Yn4Y7H.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281975/AIR19091.jpg3_2870a246-fdf0-499d-a559-78b15493cad6_me6o2b.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281978/AIR19091.jpg2_eff7df77-6d7e-41c6-b4be-04c57a08c7f8_gevxxb.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783281974/AIR19091.jpg1_7229e17a-7ed2-4947-bb02-aff02c096b91_uoxt97.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19091.jpg3_2870a246-fdf0-499d-a559-78b15493cad6_me6o2b_2AH_3-uBl.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19091.jpg2_eff7df77-6d7e-41c6-b4be-04c57a08c7f8_gevxxb_mC9KTBiMp.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR19091.jpg1_7229e17a-7ed2-4947-bb02-aff02c096b91_uoxt97_13x8Yn4Y7H.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14540,11 +14540,11 @@ const catalogProducts = [
         name: 'BMC Air Filter Bajaj Pulsar NS200 2016-2020 FM828/20',
         price: 5999,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783280090/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR7573_f74f896a-414c-4c72-a445-62e032c326f8_yxoluu_K_bwUk6c0.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -14566,11 +14566,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit 389 For Royal Enfield Hunter / Royal Enfield Reborn / Royal Enfield Meteor',
         price: 2906,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14592,11 +14592,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit 393 For Honda Hness CB350',
         price: 2406,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14618,11 +14618,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit 326 For Yamaha R15 V3',
         price: 2216,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14644,11 +14644,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Hero Xpulse 200 4V HPORC 411 Brass',
         price: 2906,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14670,11 +14670,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Bajaj Avenger 220 Brass 399',
         price: 2726,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14696,11 +14696,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Mahindra Mojo HXRC390',
         price: 3893,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14722,11 +14722,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Brass Triumph Speed 400 / Scrambler 400 / Scrambler 452',
         price: 3133,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14748,11 +14748,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit KTM Duke 200 Duke 267 Brass',
         price: 3236,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14774,11 +14774,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Royal ENFILD Interceptor 650 / Continental GT650 Brass 323',
         price: 3871,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14800,11 +14800,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Bajaj Dominar 250 Brass 391',
         price: 2906,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14826,11 +14826,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Yamaha FZ V3 / Yamaha FZ V2 F327',
         price: 2026,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14852,11 +14852,11 @@ const catalogProducts = [
         name: 'Rolon Chain Sprocket Kit Yamaha R3 321cc Brass 319',
         price: 5846,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14878,11 +14878,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit For Royal Enfield Classic 350',
         price: 2326,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14904,11 +14904,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit For KTM Duke 390',
         price: 3250,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14930,11 +14930,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit For Royal Enfield Himalayan 450',
         price: 3251,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14956,11 +14956,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit For Yamaha MT 15',
         price: 2460,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -14982,11 +14982,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit For Hero Xpulse 200',
         price: 2906,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -15008,11 +15008,11 @@ const catalogProducts = [
         name: 'Rolon Brass Chain Sprocket Kit For KTM Duke 250',
         price: 3473,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -15034,11 +15034,11 @@ const catalogProducts = [
         name: 'ROLON CHAINSPROCKET YAMAHA R15 V2 BRASS 232',
         price: 2519,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -15060,11 +15060,11 @@ const catalogProducts = [
         name: 'ROLON CHAIN SPROCKET KIT KTM DUKE 250 GEN 3 BRASS 498',
         price: 3180,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -15086,11 +15086,11 @@ const catalogProducts = [
         name: 'Chain Sprocket kit for APRILIA 457 - KIT NXRO 442NF',
         price: 5197,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783282563/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/chain_e3106de2-30f2-4a01-bd23-6143c7c7fa32_bxzjav_vdxQPWReHX.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -15112,11 +15112,11 @@ const catalogProducts = [
         name: 'Ngage Hyper Flow Air Filter for Royal Enfield Himalayan 450, Performance Upgrade',
         price: 3750,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284427/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4503_kxkyfl.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4503_kxkyfl__OO0rJ0gz.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284427/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4503_kxkyfl.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284429/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4502_rrcdnv.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284427/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4503_kxkyfl.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4503_kxkyfl__OO0rJ0gz.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4502_rrcdnv_ZYkYBpA7I.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15187NGAGEHYPERFLOWAIRFILTERREHIMALAYAN4503_kxkyfl__OO0rJ0gz.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15138,11 +15138,11 @@ const catalogProducts = [
         name: 'Ngage Air Filter for Hero Xpulse 210 High Flow Performance Replacement',
         price: 3750,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284631/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6_TfdDi6B-5m.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284631/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284631/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284631/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6_TfdDi6B-5m.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6_TfdDi6B-5m.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR24373NGAGEHEROXPULSE210AIRFILTER_g66hf6_TfdDi6B-5m.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15164,11 +15164,11 @@ const catalogProducts = [
         name: 'Ngage Hyper Flow Universal Air Filter 49mm ID For 150cc / 200cc Motorcycles',
         price: 2300,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284733/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID4_g3p1az.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID4_g3p1az_KjQ7Y9ItR.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284731/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID2_omyeh8.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284729/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID1_xl4tzt.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284731/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID2_omyeh8.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID2_omyeh8_caZlLVN66.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID1_xl4tzt_6QiWVWZFb.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14259NGAGEHYPERFLOWAIRFILTERUNIVERSAL150-200CC49MMID2_omyeh8_caZlLVN66.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15190,11 +15190,11 @@ const catalogProducts = [
         name: 'Ngage Hyper Flow Air Filter for Yamaha R15 V3 / Yamaha R15 V4 & Yamaha MT-15 Performance Upgrade',
         price: 3750,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284840/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n_rjc8xBe3wP.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284840/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284840/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783284840/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n_rjc8xBe3wP.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n_rjc8xBe3wP.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR15186NGAGEHYPERFLOWAIRFILTERYAMAHAR15V3V4MT15_kcjh1n_rjc8xBe3wP.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15216,11 +15216,11 @@ const catalogProducts = [
         name: 'Ngage Stage 2 Air Filter Kit for Royal Enfield Interceptor 650 / Continental GT650',
         price: 900,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285015/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol_w72lxL9NR.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285015/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285015/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285015/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol_w72lxL9NR.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol_w72lxL9NR.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14264NGAGESTAGE2AIRFILTERKITINTERCEPTORGT650_oy9lol_w72lxL9NR.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15267,11 +15267,11 @@ const catalogProducts = [
         name: 'Ngage Hyper Flow Air Filter for Royal Enfield Meteor / Classic Reborn / Hunter 350',
         price: 3000,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285248/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER1_ofqqrz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER1_ofqqrz_VFDHpWT1K.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285245/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER2_nr0mhk.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285248/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER1_ofqqrz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285245/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER2_nr0mhk.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER2_nr0mhk_6tqWdBJyt.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER1_ofqqrz_VFDHpWT1K.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR14255NGAGEHYPERFLOWAIRFILTERREMETEORREBORNHUNTER2_nr0mhk_6tqWdBJyt.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15293,11 +15293,11 @@ const catalogProducts = [
         name: 'NGAGE Hyper Flow Air Filter Royal Enfield Himalayan / Royal Enfield Scram 411',
         price: 3000,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285332/AIR142603_piewwt.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142603_piewwt_uR9WiyNL5v.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285327/AIR142602_ga9rgm.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285329/AIR142601_gdmyfx.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285332/AIR142603_piewwt.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142602_ga9rgm_asKyoPSzw.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142601_gdmyfx_hjw3vGRj0.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142603_piewwt_uR9WiyNL5v.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15319,11 +15319,11 @@ const catalogProducts = [
         name: 'NGAGE Hyper Flow Air Filter KTM Adventure 200 / KTM Adventure 250 / KTM Adventure 390',
         price: 4250,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285440/AIR142621_qpqimx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142621_qpqimx_RwNCFsr2r.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285440/AIR142621_qpqimx.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285440/AIR142621_qpqimx.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783285440/AIR142621_qpqimx.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142621_qpqimx_RwNCFsr2r.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142621_qpqimx_RwNCFsr2r.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR142621_qpqimx_RwNCFsr2r.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15345,11 +15345,11 @@ const catalogProducts = [
         name: 'Ngage Hyper Flow Air Filter for Aprilia RS 457, Performance Upgrade',
         price: 3750,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webpp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783279587/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webpp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/AIR20099_3310dd20-0430-4766-a2eb-63e9fd1b3cdb_xhqtu4_6hj_ZAXmO.webp'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -15371,11 +15371,11 @@ const catalogProducts = [
         name: 'Powerage Slip-Ons Exhaust For Royal Enfield 650 Twins Black - Long',
         price: 17900,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286154/PRLongBlk_bxnubn.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/PRLongBlk_bxnubn_yF2LJVgKW.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286154/PRLongBlk_bxnubn.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286154/PRLongBlk_bxnubn.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286154/PRLongBlk_bxnubn.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/PRLongBlk_bxnubn_yF2LJVgKW.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/PRLongBlk_bxnubn_yF2LJVgKW.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/PRLongBlk_bxnubn_yF2LJVgKW.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -15397,11 +15397,11 @@ const catalogProducts = [
         name: 'Powerage Performance Headers For Royal Enfield GT650 / Interceptor 650 Brushed Steel Finish - Upto 2024',
         price: 14990,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286244/BendPipematt_rqgkvj.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/BendPipematt_rqgkvj_aI2KQ1TIeH.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286246/Powerage_7_g4vgve.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286249/Powerage_19_daxksm.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286251/Powerage_16_bw2vue.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_7_g4vgve_xg4Ba35J54.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_19_daxksm_YyCo14GZ9.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_16_bw2vue_N0hMDzTqN.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -15423,11 +15423,11 @@ const catalogProducts = [
         name: 'Powerage Exhaust For Shotgun 650 Exhaust - Black',
         price: 18990,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286343/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf_m_LjikNEr.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286343/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286343/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286343/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf_m_LjikNEr.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf_m_LjikNEr.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/SG650_157a496f-6945-40b0-be48-240517cd0e04_ryzipf_m_LjikNEr.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -15449,11 +15449,11 @@ const catalogProducts = [
         name: 'Powerage Slip-On Exhaust For Royal Enfield Himalayan 450',
         price: 7990,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286406/5.1_szjt2r.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/5.1_szjt2r_3vCYcMWnB.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286406/5.1_szjt2r.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286406/5.1_szjt2r.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286406/5.1_szjt2r.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/5.1_szjt2r_3vCYcMWnB.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/5.1_szjt2r_3vCYcMWnB.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/5.1_szjt2r_3vCYcMWnB.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -15476,11 +15476,11 @@ const catalogProducts = [
         name: 'Powerage Performance Headers for Himalayan 450 Brushed Steel Finish',
         price: 7990,
         discount: 0,
-        image: 'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286471/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz_alp2ji9ji.webp',
         galleryImages: [
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286471/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286471/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz.webp',
-            'https://res.cloudinary.com/p0mo4aaf/image/upload/v1783286471/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz_alp2ji9ji.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz_alp2ji9ji.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/p0mo4aaf/Powerage_9_5229a22d-e59c-4234-935d-043e7e16534e_qctkuz_alp2ji9ji.webp'
         ],
         category: 'Performance Parts',
         subcategory: 'Exhaust',
@@ -15502,11 +15502,11 @@ const catalogProducts = [
         name: 'BluArmor C60 pro - Helmet Bluetooth Communication Device, Intercom ',
         price: 24999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784872744/c601_wb9v9r.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c601_wb9v9r_vr9Aef4JX.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784872744/c602_jwdyip.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784872744/c601_wb9v9r.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784872745/c603_al5asa.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c602_jwdyip_LUWHnwOZT.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c601_wb9v9r_vr9Aef4JX.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c603_al5asa_-LA-Vs6xVj.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15528,11 +15528,11 @@ const catalogProducts = [
         name: 'BluArmor C40 - Helmet Bluetooth Communication Device, Intercom ',
         price: 12999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873047/c401_by1ihm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c401_by1ihm_kls18cMS7C.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873047/c403_fkgoeg.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873047/c401_by1ihm.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873045/c404_ue7azk.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c403_fkgoeg_7PCBBVMk2.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c401_by1ihm_kls18cMS7C.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c404_ue7azk_Hqc4Yo86D5.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15554,11 +15554,11 @@ const catalogProducts = [
         name: 'BluArmor C10 - Helmet Bluetooth Communication Device, Intercom ',
         price: 4999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873207/c101_ybbsnx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c101_ybbsnx_MxDMQcF84.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873207/c102_cgjmkm.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873207/c101_ybbsnx.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873206/c103_arfsnf.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c102_cgjmkm_IqmwNmV9K.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c101_ybbsnx_MxDMQcF84.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c103_arfsnf_0l4-3z_OI.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15580,11 +15580,11 @@ const catalogProducts = [
         name: 'BluArmor C60+ - Helmet Bluetooth Communication Device, Intercom ',
         price: 18999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873372/c60_1_sotkgx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_1_sotkgx_sVHgWeC27.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873371/c60_2_ownpun.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873371/c60_3_w6gfac.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873046/c402_xl9xgw.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_2_ownpun_GzfbGvxXl.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_3_w6gfac_FyVXDbnTs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c402_xl9xgw_PN4hQN0di.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15606,11 +15606,11 @@ const catalogProducts = [
         name: 'BluArmor C60 - Helmet Bluetooth Communication Device, Intercom ',
         price: 15999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873372/c60_1_sotkgx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_1_sotkgx_sVHgWeC27.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873371/c60_2_ownpun.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873371/c60_3_w6gfac.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873046/c402_xl9xgw.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_2_ownpun_GzfbGvxXl.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_3_w6gfac_FyVXDbnTs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c402_xl9xgw_PN4hQN0di.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15632,11 +15632,11 @@ const catalogProducts = [
         name: 'BluArmor C60 - Helmet Bluetooth Communication Device, Intercom ',
         price: 15999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873372/c60_1_sotkgx.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_1_sotkgx_sVHgWeC27.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873371/c60_2_ownpun.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873371/c60_3_w6gfac.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873046/c402_xl9xgw.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_2_ownpun_GzfbGvxXl.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c60_3_w6gfac_FyVXDbnTs.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c402_xl9xgw_PN4hQN0di.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15658,11 +15658,11 @@ const catalogProducts = [
         name: 'MagDock AHK (C50 Series) - Helmet Bluetooth Communication Device, Intercom ',
         price: 7999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873990/magdock1_ebjvib.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/magdock1_ebjvib_ekNsITbn8.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873989/magdock2_e6f864.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873988/magdock3_ulzwx1.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784873986/magdock4_dyly7k.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/magdock2_e6f864_fy63Pe_8q.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/magdock3_ulzwx1_TjGjO5wd2.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/magdock4_dyly7k_GsbrAgrRIm.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15684,11 +15684,11 @@ const catalogProducts = [
         name: 'Additional Helmet Kit (C30 Series) - Helmet Bluetooth Communication Device, Intercom ',
         price: 2999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874293/chin3_qfsqoz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin3_qfsqoz_XQexA74sGp.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874294/chin2_cvdy5t.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874296/chin1_ym90yx.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874292/chin4_twqd4d.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin2_cvdy5t_-hENLA9uR.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin1_ym90yx_PnVTOvuW-.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin4_twqd4d_2W9cc1gll4.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15710,11 +15710,11 @@ const catalogProducts = [
         name: 'Chin Mount (Gen3) ',
         price: 399,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874293/chin3_qfsqoz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin3_qfsqoz_XQexA74sGp.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874294/chin2_cvdy5t.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874296/chin1_ym90yx.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874292/chin4_twqd4d.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin2_cvdy5t_-hENLA9uR.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin1_ym90yx_PnVTOvuW-.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chin4_twqd4d_2W9cc1gll4.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -15736,11 +15736,11 @@ const catalogProducts = [
         name: 'Chin Mount (Gen3)-Set of 4 ',
         price: 999,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874603/chinset1_gd88dm.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chinset1_gd88dm_vhZ9Tfn42.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874603/chinset1_gd88dm.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874603/chinset1_gd88dm.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1784874603/chinset1_gd88dm.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chinset1_gd88dm_vhZ9Tfn42.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chinset1_gd88dm_vhZ9Tfn42.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/chinset1_gd88dm_vhZ9Tfn42.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Bluetooth & Intercom',
@@ -17255,11 +17255,11 @@ const catalogProducts = [
         name: 'SMK Stellar K-Power GL231 Gloss Black Red White',
         price: 4800,
         discount: 5,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786013933/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_pmhixf.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786013933/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_pmhixf.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786013933/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_pmhixf.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786013933/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_pmhixf.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -17280,11 +17280,11 @@ const catalogProducts = [
         name: 'SMK Typhoon Sports Tour GL651 Grey Blue White',
         price: 5250,
         discount: 5,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786014004/HEL21203SMKTYPHOONSPORTSTOURGL651GRYBLUWHTM1_8002cdde-fb47-4b33-a887-9188345ac484_ryjlse.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Helmet_SXE_l1sz04_c6eyqw.webp',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786014004/HEL21203SMKTYPHOONSPORTSTOURGL651GRYBLUWHTM1_8002cdde-fb47-4b33-a887-9188345ac484_ryjlse.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786014004/HEL21203SMKTYPHOONSPORTSTOURGL651GRYBLUWHTM1_8002cdde-fb47-4b33-a887-9188345ac484_ryjlse.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786014004/HEL21203SMKTYPHOONSPORTSTOURGL651GRYBLUWHTM1_8002cdde-fb47-4b33-a887-9188345ac484_ryjlse.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Helmet_SXE_l1sz04_c6eyqw.webp',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Helmet_SXE_l1sz04_c6eyqw.webp',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790422589/Helmet_SXE_l1sz04_c6eyqw.webp'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -17597,11 +17597,11 @@ const catalogProducts = [
         name: 'SMK Stellar K-Power GL231 Black Red White',
         price: 4400,
         discount: 5,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786015608/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_ct0jey.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786015608/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_ct0jey.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786015608/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_ct0jey.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786015608/HEL18716SMKSTELLARKPOWERGL231GLOSBLKREDWHTL_ct0jey.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419001/HELMET_apudzn_uh6riz.jpg'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -17956,11 +17956,11 @@ const catalogProducts = [
         name: 'SMK Gullwing Unicolour GL200 Gloss Black Flip-Up Modular Helmet',
         price: 6150,
         discount: 5,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017060/777_sh5zib.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017060/777_sh5zib.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017060/777_sh5zib.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017060/777_sh5zib.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -17982,11 +17982,11 @@ const catalogProducts = [
         name: 'SMK Stellar Sports S01 Adox GL266 Gloss Black Grey',
         price: 4400,
         discount: 5,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017124/888_gtyb4t.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017124/888_gtyb4t.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017124/888_gtyb4t.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786017124/888_gtyb4t.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -18274,11 +18274,11 @@ const catalogProducts = [
         name: 'SMK Nose Guard Stellar Helmet Breath Deflector',
         price: 199,
         discount: 5,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786018524/zzz_qke1qt.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786018524/zzz_qke1qt.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786018524/zzz_qke1qt.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786018524/zzz_qke1qt.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Riding Gear',
         subcategory: 'Helmets',
@@ -19538,11 +19538,11 @@ const catalogProducts = [
         name: 'RK TECH Combo Kit 2 For APRILIA TUONO 457',
         price: 11999,
         discount: 0,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786089359/CAT5-1766617059142_slfrxb.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786089359/CAT5-1766617059142_slfrxb.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786089359/CAT5-1766617059142_slfrxb.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786089359/CAT5-1766617059142_slfrxb.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -19898,11 +19898,11 @@ const catalogProducts = [
         name: 'RK TECH Combo Kit 1 for APRILIA RS 457',
         price: 3999,
         discount: 0,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786090990/22_fdqzsa.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786090990/22_fdqzsa.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786090990/22_fdqzsa.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786090990/22_fdqzsa.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -20068,11 +20068,11 @@ const catalogProducts = [
         name: 'Moto Torque Max Pro Crash Guard For Hero XPulse 210',
         price: 5200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019314/p1_oiwcwi.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1_oiwcwi_5J3GWSUzk.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019314/p1_oiwcwi.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019314/p1_oiwcwi.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019313/p2_b8qfmb.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1_oiwcwi_5J3GWSUzk.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p1_oiwcwi_5J3GWSUzk.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p2_b8qfmb_nqbC2uRJcK.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -20094,11 +20094,11 @@ const catalogProducts = [
         name: 'Moto Torque Titan X Crash Guard For Hero XPulse 210',
         price: 4800,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019431/p22_v2k3wz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p22_v2k3wz_X22C32OYz.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019431/p22_v2k3wz.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019431/p21_cnglll.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019431/p21_cnglll.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p22_v2k3wz_X22C32OYz.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p21_cnglll_YSaWOB7oA.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p21_cnglll_YSaWOB7oA.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -20120,11 +20120,11 @@ const catalogProducts = [
         name: 'LCB Dodger Handle Bar Riser For Hero Xpulse 210',
         price: 24990,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019598/p31_yrgs3z.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p31_yrgs3z_aryOoHgFK.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019598/p31_yrgs3z.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019598/p31_yrgs3z.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019598/p32_rjcu5o.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p31_yrgs3z_aryOoHgFK.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p31_yrgs3z_aryOoHgFK.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p32_rjcu5o_B545GYojji.webp'
         ],
         category: 'Bike Accessories',
         subcategory: 'Handguards',
@@ -20146,11 +20146,11 @@ const catalogProducts = [
         name: 'Moto Torque Back Carrier For Hero XPulse 210 (Black)',
         price: 4200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p42_ttytjz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p42_ttytjz_0jSUaf39r.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p41_ympozs.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p42_ttytjz.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p42_ttytjz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p41_ympozs_ZhNkakk86.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p42_ttytjz_0jSUaf39r.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p42_ttytjz_0jSUaf39r.webp'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -20172,11 +20172,11 @@ const catalogProducts = [
         name: 'Moto Torque Saddle Stay For Hero XPulse 210 (Black)',
         price: 3700,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019832/p51_hdfuyd.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p51_hdfuyd_Wnew2hhN1.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019832/p51_hdfuyd.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019832/p51_hdfuyd.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019832/p51_hdfuyd.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p51_hdfuyd_Wnew2hhN1.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p51_hdfuyd_Wnew2hhN1.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p51_hdfuyd_Wnew2hhN1.webp'
         ],
         category: 'Touring',
         subcategory: 'Saddle Bags',
@@ -20198,11 +20198,11 @@ const catalogProducts = [
         name: 'Moto Torque Back Carrier For Hero XPulse 210 (Red)',
         price: 4200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p42_ttytjz.webp',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p42_ttytjz_0jSUaf39r.webp',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p41_ympozs.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p42_ttytjz.webp',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786019730/p42_ttytjz.webp'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p41_ympozs_ZhNkakk86.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p42_ttytjz_0jSUaf39r.webp',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/p42_ttytjz_0jSUaf39r.webp'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -20224,11 +20224,11 @@ const catalogProducts = [
         name: 'Moto Torque Saddle Stay For Hero XPulse 210 (Red)',
         price: 3700,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020041/85f6b80f-1547-4a07-b920-77e4ca46b115.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/85f6b80f-1547-4a07-b920-77e4ca46b115_zOjqFWTnE.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020041/85f6b80f-1547-4a07-b920-77e4ca46b115.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020041/85f6b80f-1547-4a07-b920-77e4ca46b115.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020041/85f6b80f-1547-4a07-b920-77e4ca46b115.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/85f6b80f-1547-4a07-b920-77e4ca46b115_zOjqFWTnE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/85f6b80f-1547-4a07-b920-77e4ca46b115_zOjqFWTnE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/85f6b80f-1547-4a07-b920-77e4ca46b115_zOjqFWTnE.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle Bags',
@@ -20250,11 +20250,11 @@ const catalogProducts = [
         name: 'Moto Torque Engine Guard For Hero XPulse 210 (Black)',
         price: 2200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020192/a4f6f34c-c4ef-4991-adf8-ac055b2443d6.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a4f6f34c-c4ef-4991-adf8-ac055b2443d6_NUewB4b4jE.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020192/a4f6f34c-c4ef-4991-adf8-ac055b2443d6.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020192/a4f6f34c-c4ef-4991-adf8-ac055b2443d6.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020192/a4f6f34c-c4ef-4991-adf8-ac055b2443d6.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a4f6f34c-c4ef-4991-adf8-ac055b2443d6_NUewB4b4jE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a4f6f34c-c4ef-4991-adf8-ac055b2443d6_NUewB4b4jE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a4f6f34c-c4ef-4991-adf8-ac055b2443d6_NUewB4b4jE.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Protection',
@@ -20276,11 +20276,11 @@ const catalogProducts = [
         name: 'Moto Torque Engine Guard For Hero X Pulse 210 (Red)',
         price: 2200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020398/9ddb2ca9-9edd-4e98-80be-25945c5dcced.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9ddb2ca9-9edd-4e98-80be-25945c5dcced_Yrg4YShQl.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020398/9ddb2ca9-9edd-4e98-80be-25945c5dcced.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020398/9ddb2ca9-9edd-4e98-80be-25945c5dcced.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020398/9ddb2ca9-9edd-4e98-80be-25945c5dcced.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9ddb2ca9-9edd-4e98-80be-25945c5dcced_Yrg4YShQl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9ddb2ca9-9edd-4e98-80be-25945c5dcced_Yrg4YShQl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9ddb2ca9-9edd-4e98-80be-25945c5dcced_Yrg4YShQl.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Protection',
@@ -20302,11 +20302,11 @@ const catalogProducts = [
         name: 'Moto Torque Handle Bar For Hero X Pulse 210',
         price: 2200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020486/9038a6f2-f985-48c0-b3c6-38f67bced0ea.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9038a6f2-f985-48c0-b3c6-38f67bced0ea__EzwUWV9G.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020486/9038a6f2-f985-48c0-b3c6-38f67bced0ea.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020486/9038a6f2-f985-48c0-b3c6-38f67bced0ea.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020486/9038a6f2-f985-48c0-b3c6-38f67bced0ea.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9038a6f2-f985-48c0-b3c6-38f67bced0ea__EzwUWV9G.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9038a6f2-f985-48c0-b3c6-38f67bced0ea__EzwUWV9G.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9038a6f2-f985-48c0-b3c6-38f67bced0ea__EzwUWV9G.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Handguards',
@@ -20328,11 +20328,11 @@ const catalogProducts = [
         name: 'Moto Torque GPS Mount For X Pulse 210',
         price: 1500,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020555/a7855645-cbc6-46da-8ea0-35b9204bb27a.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a7855645-cbc6-46da-8ea0-35b9204bb27a_YQtGmBpg3.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020555/a7855645-cbc6-46da-8ea0-35b9204bb27a.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020580/0c6b8db4-bb3b-4cbb-9b5d-7606e3a2a5d5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020580/0c6b8db4-bb3b-4cbb-9b5d-7606e3a2a5d5.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a7855645-cbc6-46da-8ea0-35b9204bb27a_YQtGmBpg3.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0c6b8db4-bb3b-4cbb-9b5d-7606e3a2a5d5_ZEduoUfrUO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0c6b8db4-bb3b-4cbb-9b5d-7606e3a2a5d5_ZEduoUfrUO.png'
         ],
         category: 'Touring',
         subcategory: 'Tank Bags',
@@ -20354,11 +20354,11 @@ const catalogProducts = [
         name: 'Moto Torque Foot Rest For Hero XPulse 210',
         price: 1500,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020628/feb048d3-d1f3-4be6-86bc-13a2392757cd.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/feb048d3-d1f3-4be6-86bc-13a2392757cd_mF0SpR3w0.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020665/508821b3-5b51-4906-9355-0d78ae70ae1b.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020665/508821b3-5b51-4906-9355-0d78ae70ae1b.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020665/508821b3-5b51-4906-9355-0d78ae70ae1b.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/508821b3-5b51-4906-9355-0d78ae70ae1b_r0OU6JLHJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/508821b3-5b51-4906-9355-0d78ae70ae1b_r0OU6JLHJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/508821b3-5b51-4906-9355-0d78ae70ae1b_r0OU6JLHJ.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Seats',
@@ -20380,11 +20380,11 @@ const catalogProducts = [
         name: 'Moto Torque Chain Guard For Hero X Pulse 210',
         price: 1200,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020734/7c6798c5-4f73-4289-b83f-a2f1f5842124.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7c6798c5-4f73-4289-b83f-a2f1f5842124_Lc0qUx-Sd.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020773/34a3fa8d-20ff-4ba7-b841-5d5a50c72a7b.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020793/d5a154b0-9c8f-4b84-a925-a115c6a90cbb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020816/09903c90-32b7-4cc2-b63e-031f4f58a83b.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/34a3fa8d-20ff-4ba7-b841-5d5a50c72a7b_Zt5UoJdwS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/d5a154b0-9c8f-4b84-a925-a115c6a90cbb_Ess7WOJRv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/09903c90-32b7-4cc2-b63e-031f4f58a83b_lFrYJrwlqk.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -20406,11 +20406,11 @@ const catalogProducts = [
         name: 'Moto Torque Front Caliper Guard For Hero XPulse 210',
         price: 600,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020887/357fed68-7c9d-44eb-a934-82c91f5046f7.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/357fed68-7c9d-44eb-a934-82c91f5046f7_HQqOVWCjt.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020887/357fed68-7c9d-44eb-a934-82c91f5046f7.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020887/357fed68-7c9d-44eb-a934-82c91f5046f7.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020887/357fed68-7c9d-44eb-a934-82c91f5046f7.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/357fed68-7c9d-44eb-a934-82c91f5046f7_HQqOVWCjt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/357fed68-7c9d-44eb-a934-82c91f5046f7_HQqOVWCjt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/357fed68-7c9d-44eb-a934-82c91f5046f7_HQqOVWCjt.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Protection',
@@ -20432,11 +20432,11 @@ const catalogProducts = [
         name: 'Moto Torque Headlight Guard For Hero X Pulse 210',
         price: 1100,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png'
         ],
         category: 'Lighting',
         subcategory: 'Fog Lamps',
@@ -20458,11 +20458,11 @@ const catalogProducts = [
         name: 'Moto Torque Headlight Guard For Hero X Pulse 210',
         price: 1100,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786020973/5929bd09-6f70-4d68-a521-90697f0e175c.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5929bd09-6f70-4d68-a521-90697f0e175c_5Cc1gHiHr.png'
         ],
         category: 'Lighting',
         subcategory: 'Fog Lamps',
@@ -20484,11 +20484,11 @@ const catalogProducts = [
         name: 'Moto Torque Front Master Cylinder Guard For Hero XPulse 210',
         price: 300,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021057/71b0060d-e0be-4666-b51d-02a9526e0325.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/71b0060d-e0be-4666-b51d-02a9526e0325_oB6s_xcRg.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021057/71b0060d-e0be-4666-b51d-02a9526e0325.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021057/71b0060d-e0be-4666-b51d-02a9526e0325.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021057/71b0060d-e0be-4666-b51d-02a9526e0325.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/71b0060d-e0be-4666-b51d-02a9526e0325_oB6s_xcRg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/71b0060d-e0be-4666-b51d-02a9526e0325_oB6s_xcRg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/71b0060d-e0be-4666-b51d-02a9526e0325_oB6s_xcRg.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Protection',
@@ -20510,11 +20510,11 @@ const catalogProducts = [
         name: 'Altitude Moto Hero Xpulse 210 GPS Mount',
         price: 1999,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021156/5598926b-9378-4c1d-95ea-7ae9c8a317a8.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5598926b-9378-4c1d-95ea-7ae9c8a317a8_JKQ0MnR1g.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021180/8ff96c44-bb6d-4bf1-9377-fe3a5708c0f4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021194/713797ce-ac7e-4025-a130-1594689c2f08.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021216/3b7d90ed-9652-4a43-bd6b-ebf31f272e35.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/8ff96c44-bb6d-4bf1-9377-fe3a5708c0f4_h27VFPCWau.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/713797ce-ac7e-4025-a130-1594689c2f08_Nc83_p_US.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3b7d90ed-9652-4a43-bd6b-ebf31f272e35_kVigDtezOl.png'
         ],
         category: 'Touring',
         subcategory: 'Tank Bags',
@@ -20536,11 +20536,11 @@ const catalogProducts = [
         name: 'LCB Xplorer Crash Guard For Hero Xpulse 210',
         price: 5890,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021292/87d77180-3396-4292-b4ed-efa5d6310e8b.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/87d77180-3396-4292-b4ed-efa5d6310e8b_B75MAITKa.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021311/6396acf3-56dc-48f8-89d0-9cd36188cd2f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021327/17b5c2fa-46e9-4358-ba4b-5bb7fcb99d14.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021367/7b786fc8-2bb7-486c-8cb3-da57ff61c8e2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/6396acf3-56dc-48f8-89d0-9cd36188cd2f_Qia6Nwfw2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/17b5c2fa-46e9-4358-ba4b-5bb7fcb99d14_G2HOsXp6T.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7b786fc8-2bb7-486c-8cb3-da57ff61c8e2_rZJZ8kDEmy.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Guards',
@@ -20562,11 +20562,11 @@ const catalogProducts = [
         name: 'Moto Torque Front Master Cylinder Guard For Hero XPulse 210',
         price: 300,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021481/edfdde30-97b7-4a7f-8e96-d3dba69bd10f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/edfdde30-97b7-4a7f-8e96-d3dba69bd10f_-m7wkuacg.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021481/edfdde30-97b7-4a7f-8e96-d3dba69bd10f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021481/edfdde30-97b7-4a7f-8e96-d3dba69bd10f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021481/edfdde30-97b7-4a7f-8e96-d3dba69bd10f.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/edfdde30-97b7-4a7f-8e96-d3dba69bd10f_-m7wkuacg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/edfdde30-97b7-4a7f-8e96-d3dba69bd10f_-m7wkuacg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/edfdde30-97b7-4a7f-8e96-d3dba69bd10f_-m7wkuacg.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Protection',
@@ -20588,11 +20588,11 @@ const catalogProducts = [
         name: 'LCB Vambrace Bash Plate Silver For Hero Xpulse 210',
         price: 3890,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021630/68765f9e-7b7f-4943-b8ca-1e51421d8460.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/68765f9e-7b7f-4943-b8ca-1e51421d8460_EUNZsKqqj.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021608/db05dfe8-3608-4857-888f-a3d0d408999e.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021585/354ac45c-423f-45bd-8732-ffe255251531.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021567/25c3a853-8e9f-4f79-aa85-39d2ec43b42f.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/db05dfe8-3608-4857-888f-a3d0d408999e_4aK4AYYCq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/354ac45c-423f-45bd-8732-ffe255251531_gfzIiyeEom.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/25c3a853-8e9f-4f79-aa85-39d2ec43b42f_FXiewqyU5.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Crash Protection',
@@ -20614,11 +20614,11 @@ const catalogProducts = [
         name: 'LCB Gopher Luggage Carrier Black and Silver For Hero Xpulse 210',
         price: 3990,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021850/ba07b546-98be-407a-a680-b22040f51731.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ba07b546-98be-407a-a680-b22040f51731_v6rUKtKHX.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021938/ec017c28-495f-4d1c-8c78-2b042cbfdb04.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021954/0ea8f33d-0287-4cb9-8fb8-81e3624fe52f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786021984/ec56ba93-bd9c-464a-a25d-33ca13aabd9a.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ec017c28-495f-4d1c-8c78-2b042cbfdb04_AMaVCFKXN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0ea8f33d-0287-4cb9-8fb8-81e3624fe52f_vS8TW38ni.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ec56ba93-bd9c-464a-a25d-33ca13aabd9a_CHeLe4NwR.png'
         ],
         category: 'Touring',
         subcategory: 'Racks',
@@ -20640,11 +20640,11 @@ const catalogProducts = [
         name: 'LCB Xtruder Saddle Stay For Hero Xpulse 210',
         price: 3990,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022034/ffb8a500-b8f2-4423-8d44-cd4d41c91758.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ffb8a500-b8f2-4423-8d44-cd4d41c91758_mHBvvSOwS.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022064/0c230031-e91d-49fc-9e7f-1ddf47c1041c.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022084/b08863f4-b451-4c09-8e4b-f6c347917f73.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022106/9248a939-125a-4e92-aa6d-274bb277bacd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0c230031-e91d-49fc-9e7f-1ddf47c1041c_QhW_N3fw_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/b08863f4-b451-4c09-8e4b-f6c347917f73_bNhNvOH07.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9248a939-125a-4e92-aa6d-274bb277bacd_Bayq-Qhgp.png'
         ],
         category: 'Touring',
         subcategory: 'Saddle Bags',
@@ -20666,11 +20666,11 @@ const catalogProducts = [
         name: 'LCB Tour Pro Rallytrek Footrest For Hero Xpulse 210',
         price: 1890,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022152/a2c3230a-7d19-4130-b981-ac02045672dd.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a2c3230a-7d19-4130-b981-ac02045672dd_I1BRyFrLR.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022174/0c6917dc-869b-4e18-a42b-3051721e1bd2.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022193/0edd072c-209a-423c-a5bd-ce2caaa1ed85.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022216/44c6e956-a593-4ef3-ac2f-85b6702c2f17.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0c6917dc-869b-4e18-a42b-3051721e1bd2_1t5YkRc1d.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0edd072c-209a-423c-a5bd-ce2caaa1ed85_iywozUz93.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/44c6e956-a593-4ef3-ac2f-85b6702c2f17__nORl9MgUV.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Seats',
@@ -20692,11 +20692,11 @@ const catalogProducts = [
         name: 'LCB Cosmic Headlight Grill For Hero Xpulse 210',
         price: 1590,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022276/c0371ed5-c30b-42a2-b19e-ff3ef7349ea2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c0371ed5-c30b-42a2-b19e-ff3ef7349ea2_B70-BQ4Na.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022300/6ca240b5-a38f-45c6-8f3e-3ea3aa219e29.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022359/7c5cb213-4948-4c66-967f-362a1e0061a5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022359/7c5cb213-4948-4c66-967f-362a1e0061a5.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/6ca240b5-a38f-45c6-8f3e-3ea3aa219e29_mmDGHiBPt.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7c5cb213-4948-4c66-967f-362a1e0061a5_jUAI_TWoc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7c5cb213-4948-4c66-967f-362a1e0061a5_jUAI_TWoc.png'
         ],
         category: 'Lighting',
         subcategory: 'Fog Lamps',
@@ -20718,11 +20718,11 @@ const catalogProducts = [
         name: 'LCB Ploigos GPS Mount For Hero Xpulse 210',
         price: 1780,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022418/464406af-841d-4777-9eaf-b8b7d175ce38.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/464406af-841d-4777-9eaf-b8b7d175ce38_A8hpBLq67.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022438/4b103bc9-0083-4473-aa86-b762f60f0d4d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022459/031400a3-4042-4205-a69a-d939b11920e5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022480/9bb3b421-3aa5-4121-8cdb-4b9e1efd2412.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/4b103bc9-0083-4473-aa86-b762f60f0d4d_fW7YvncKpZ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/031400a3-4042-4205-a69a-d939b11920e5_UICVytOTf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9bb3b421-3aa5-4121-8cdb-4b9e1efd2412_wb6A9btTi8.png'
         ],
         category: 'Touring',
         subcategory: 'Tank Bags',
@@ -20744,11 +20744,11 @@ const catalogProducts = [
         name: 'LCB Bolster Pillion Footrest For Hero Xpulse 210',
         price: 1590,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022557/8ddb16f6-2b2c-452a-b162-2e62f8509c78.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/8ddb16f6-2b2c-452a-b162-2e62f8509c78_OraNa69Ct.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022580/c926559e-9d3e-4a5c-8fda-5684fdc0ab68.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022601/eb16dd28-3a39-4fd5-a700-dccff4c7eea4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022620/b1ca66d8-c19d-4e59-8b99-d9531d9cae99.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c926559e-9d3e-4a5c-8fda-5684fdc0ab68_qdi0F47sR.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/eb16dd28-3a39-4fd5-a700-dccff4c7eea4_Aa10zujTk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/b1ca66d8-c19d-4e59-8b99-d9531d9cae99_KDXeXwPK9.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Seats',
@@ -20770,11 +20770,11 @@ const catalogProducts = [
         name: 'LCB Fog Light Mount For Hero Xpulse 210',
         price: 1190,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022679/27585b38-d050-4f61-97d2-ccd1ed4a2742.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/27585b38-d050-4f61-97d2-ccd1ed4a2742_B2MDiWkQKA.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022700/9497fd87-1057-4d91-85ef-227e42279fe8.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022717/44986461-0f1b-4867-bee9-6810411e1f84.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022735/610f4539-2a50-45e1-8b88-a707693d306f.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9497fd87-1057-4d91-85ef-227e42279fe8_PMebYGMrr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/44986461-0f1b-4867-bee9-6810411e1f84_RIJBRwaFh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/610f4539-2a50-45e1-8b88-a707693d306f_UaXJgDymx.png'
         ],
         category: 'Lighting',
         subcategory: 'Fog Lamps',
@@ -20796,11 +20796,11 @@ const catalogProducts = [
         name: 'Footrest For Hero X Pulse 210',
         price: 1499,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022793/84fe956f-0097-4d72-aeb8-0b59ce6fa9bf.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/84fe956f-0097-4d72-aeb8-0b59ce6fa9bf_WpAgVm_X6E.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022793/84fe956f-0097-4d72-aeb8-0b59ce6fa9bf.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022816/1ba5b6e8-f6a6-4fe7-9c6e-c9188ae701de.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022816/1ba5b6e8-f6a6-4fe7-9c6e-c9188ae701de.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/84fe956f-0097-4d72-aeb8-0b59ce6fa9bf_WpAgVm_X6E.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1ba5b6e8-f6a6-4fe7-9c6e-c9188ae701de_B303SiUW4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1ba5b6e8-f6a6-4fe7-9c6e-c9188ae701de_B303SiUW4.png'
         ],
         category: 'Bike Accessories',
         subcategory: 'Seats',
@@ -20822,11 +20822,11 @@ const catalogProducts = [
         name: 'S3P Lite 6.25 Navigation System',
         price: 13500,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022906/688c56b6-b73d-45ec-9cf6-8f0093cce63b.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/688c56b6-b73d-45ec-9cf6-8f0093cce63b_QDb6xn35Lc.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022926/7df21ca5-a294-4989-a84d-6699a44690fb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022945/471e9301-9ae0-4a02-89e2-7d6aa29d3f56.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022945/471e9301-9ae0-4a02-89e2-7d6aa29d3f56.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7df21ca5-a294-4989-a84d-6699a44690fb_eXzrcmcni.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/471e9301-9ae0-4a02-89e2-7d6aa29d3f56_2z7ZnmS6a.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/471e9301-9ae0-4a02-89e2-7d6aa29d3f56_2z7ZnmS6a.png'
         ],
         category: 'Lighting',
         subcategory: 'Electricals',
@@ -20848,11 +20848,11 @@ const catalogProducts = [
         name: 'S3 Elite 6.25 Navigation System',
         price: 19900,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022998/a0045bd7-6ef5-43e9-905b-c30bd782c903.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a0045bd7-6ef5-43e9-905b-c30bd782c903_1KJlHQ-RE.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786023018/26605eeb-f668-4e37-8cbc-7a90ac551b45.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022926/7df21ca5-a294-4989-a84d-6699a44690fb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786022926/7df21ca5-a294-4989-a84d-6699a44690fb.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/26605eeb-f668-4e37-8cbc-7a90ac551b45_UoOaS3wcR-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7df21ca5-a294-4989-a84d-6699a44690fb_eXzrcmcni.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7df21ca5-a294-4989-a84d-6699a44690fb_eXzrcmcni.png'
         ],
         category: 'Lighting',
         subcategory: 'Electricals',
@@ -20874,11 +20874,11 @@ const catalogProducts = [
         name: 'E3 Elite 6.25 Navigation System',
         price: 23999,
         discount: 10,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786023134/9f4c8ce2-e8a7-420a-9235-797141d2872e.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9f4c8ce2-e8a7-420a-9235-797141d2872e_TmbHya87k.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786023159/7dcea60f-cc5a-47c7-bb67-de93e955c5d1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786023175/94019b5a-c3c3-417b-a017-dccc8a008c0d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786023196/52a37eb3-56ef-4da3-bd2d-4e1a62650714.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/7dcea60f-cc5a-47c7-bb67-de93e955c5d1_BFjAqz7YMJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/94019b5a-c3c3-417b-a017-dccc8a008c0d_BSXw7itHg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/52a37eb3-56ef-4da3-bd2d-4e1a62650714_xmUWmiG-x.png'
         ],
         category: 'Lighting',
         subcategory: 'Electricals',
@@ -20901,11 +20901,11 @@ const catalogProducts = [
         name: 'Moto Torque Crash Guard For X Pulse 200',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786091905/13b00697-af05-4bc3-a20f-393225043659.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/13b00697-af05-4bc3-a20f-393225043659_kI8LEHXV8.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786091931/e2773205-0410-429a-8949-61591fefdd13.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786091977/3b140f17-204b-43e2-b729-a6b7501f938a.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786091977/3b140f17-204b-43e2-b729-a6b7501f938a.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/e2773205-0410-429a-8949-61591fefdd13_RE_3926KG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3b140f17-204b-43e2-b729-a6b7501f938a_jKNVEtlGy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3b140f17-204b-43e2-b729-a6b7501f938a_jKNVEtlGy.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -20927,11 +20927,11 @@ const catalogProducts = [
         name: 'Moto Torque X Pulse Carrier Top Plate',
         price: 1650,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092060/23d7608e-7bef-4ce5-a5e7-728004125127.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/23d7608e-7bef-4ce5-a5e7-728004125127_OR_J1vhOG.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092109/cb2e35e4-221d-4206-8dfe-38b6d636d59e.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092109/cb2e35e4-221d-4206-8dfe-38b6d636d59e.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092109/cb2e35e4-221d-4206-8dfe-38b6d636d59e.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2e35e4-221d-4206-8dfe-38b6d636d59e_euc9BTitc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2e35e4-221d-4206-8dfe-38b6d636d59e_euc9BTitc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2e35e4-221d-4206-8dfe-38b6d636d59e_euc9BTitc.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -20953,11 +20953,11 @@ const catalogProducts = [
         name: 'Altitude Moto GPS Mount For Hero XPulse 200',
         price: 1699,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092209/02c2c7a4-d29f-466a-a21f-cffbc3af56d3.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/02c2c7a4-d29f-466a-a21f-cffbc3af56d3_5hRzGL_SV.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092245/a780c7e7-a374-4fa6-beea-4380694deebb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092292/c6d992e3-0894-4862-b040-3da1ec1c19d5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092324/c7cad04b-289b-4ccb-832f-1bb52621cb70.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/a780c7e7-a374-4fa6-beea-4380694deebb_HeTGbi1Q-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c6d992e3-0894-4862-b040-3da1ec1c19d5_gNcwiFwOG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/c7cad04b-289b-4ccb-832f-1bb52621cb70_yYqB3gp1w.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -20979,11 +20979,11 @@ const catalogProducts = [
         name: 'NGK Spark Plug Kit For Hero X Pulse 200 4V',
         price: 5000,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092387/3a00143e-aa99-44f4-b890-e3423f3b2fdb.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3a00143e-aa99-44f4-b890-e3423f3b2fdb_rhgz69YR7.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092387/3a00143e-aa99-44f4-b890-e3423f3b2fdb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092387/3a00143e-aa99-44f4-b890-e3423f3b2fdb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786092387/3a00143e-aa99-44f4-b890-e3423f3b2fdb.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3a00143e-aa99-44f4-b890-e3423f3b2fdb_rhgz69YR7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3a00143e-aa99-44f4-b890-e3423f3b2fdb_rhgz69YR7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3a00143e-aa99-44f4-b890-e3423f3b2fdb_rhgz69YR7.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Chain Sets',
@@ -21005,11 +21005,11 @@ const catalogProducts = [
         name: 'Moto Gear CB300F SADDLE STAY WITH PLATE FOR CB300F',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093292/eb768a44-e68e-456c-aad9-5d2da175a0b0.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/eb768a44-e68e-456c-aad9-5d2da175a0b0_RtjCYjliM.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093376/2a903d82-22fa-45a8-8bbb-80fb980ba7a5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093401/ef6d09ef-0299-403b-98c7-20274ab51bd1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093429/77d6ee2a-267f-4dca-84e9-26af419c29da.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/2a903d82-22fa-45a8-8bbb-80fb980ba7a5_GTOtXy6zb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ef6d09ef-0299-403b-98c7-20274ab51bd1_DQ4Cd8cm56.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/77d6ee2a-267f-4dca-84e9-26af419c29da_JgRvcfuje.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21031,11 +21031,11 @@ const catalogProducts = [
         name: 'Moto Gear CB300F PIPE CARRIER FOR CB300F',
         price: 2880,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093493/adff8b82-0140-4aed-a575-bada2715be4b.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/adff8b82-0140-4aed-a575-bada2715be4b_Plovlv13C.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093525/0fbd34a9-62f5-4cba-ba71-1cccb9c8999d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093551/37413427-7a71-4b76-90ef-b6973f8849e8.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093525/0fbd34a9-62f5-4cba-ba71-1cccb9c8999d.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0fbd34a9-62f5-4cba-ba71-1cccb9c8999d_EnAsdatA6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/37413427-7a71-4b76-90ef-b6973f8849e8_gQOz0cd9zI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0fbd34a9-62f5-4cba-ba71-1cccb9c8999d_EnAsdatA6.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21057,11 +21057,11 @@ const catalogProducts = [
         name: 'Moto Gear CB300F CARRIER WITH BACKREST FOR CB300F',
         price: 3920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093646/5fb36c60-666f-4328-bbd9-fc53c05904ba.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5fb36c60-666f-4328-bbd9-fc53c05904ba_XviGARyQh.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093681/3337588c-be3d-4c48-b6eb-01bfac744d42.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093709/18c48135-0da1-41d2-b3c4-c94cfe559a74.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093709/18c48135-0da1-41d2-b3c4-c94cfe559a74.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3337588c-be3d-4c48-b6eb-01bfac744d42_b_vJanW1d.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/18c48135-0da1-41d2-b3c4-c94cfe559a74_tN5GtkziA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/18c48135-0da1-41d2-b3c4-c94cfe559a74_tN5GtkziA.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21083,11 +21083,11 @@ const catalogProducts = [
         name: 'Moto Gear CB300F CARRIER WITH BACKREST FOR CB300F',
         price: 3920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093646/5fb36c60-666f-4328-bbd9-fc53c05904ba.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5fb36c60-666f-4328-bbd9-fc53c05904ba_XviGARyQh.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093681/3337588c-be3d-4c48-b6eb-01bfac744d42.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093709/18c48135-0da1-41d2-b3c4-c94cfe559a74.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093709/18c48135-0da1-41d2-b3c4-c94cfe559a74.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3337588c-be3d-4c48-b6eb-01bfac744d42_b_vJanW1d.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/18c48135-0da1-41d2-b3c4-c94cfe559a74_tN5GtkziA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/18c48135-0da1-41d2-b3c4-c94cfe559a74_tN5GtkziA.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21109,11 +21109,11 @@ const catalogProducts = [
         name: 'Moto Gear CB300F 4 SLIDER CRASH GUARD FOR CB 300F',
         price: 4480,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093902/11f14894-22b6-46c4-89d1-03912e13cb9f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/11f14894-22b6-46c4-89d1-03912e13cb9f_JGXoIPGcs.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093930/59b24584-a00c-4f3f-959c-19bf644d2282.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093961/8caa7cb5-f124-4915-9ce2-14e6a79c12bb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093990/439fdcf8-8f52-41cb-aae0-8ebaee8c3f1a.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/59b24584-a00c-4f3f-959c-19bf644d2282_pMbLxVB1S.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/8caa7cb5-f124-4915-9ce2-14e6a79c12bb_CSkeO1c8A.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/439fdcf8-8f52-41cb-aae0-8ebaee8c3f1a_oB470oMj71.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21135,11 +21135,11 @@ const catalogProducts = [
         name: 'Moto Gear CB300F 4 SLIDER CRASH GUARD FOR CB 300F',
         price: 4480,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093902/11f14894-22b6-46c4-89d1-03912e13cb9f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/11f14894-22b6-46c4-89d1-03912e13cb9f_JGXoIPGcs.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093930/59b24584-a00c-4f3f-959c-19bf644d2282.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093961/8caa7cb5-f124-4915-9ce2-14e6a79c12bb.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786093990/439fdcf8-8f52-41cb-aae0-8ebaee8c3f1a.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/59b24584-a00c-4f3f-959c-19bf644d2282_pMbLxVB1S.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/8caa7cb5-f124-4915-9ce2-14e6a79c12bb_CSkeO1c8A.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/439fdcf8-8f52-41cb-aae0-8ebaee8c3f1a_oB470oMj71.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21161,11 +21161,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 RS POLYCARBONATE VISOR FOR CB 350 RS',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094364/89f54a06-5899-47fc-98c6-a4c84d967050.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/89f54a06-5899-47fc-98c6-a4c84d967050_dDeEoA84sx.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094393/09d9371a-ac3e-4777-94de-421f72d9165d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094428/9bc8b1e7-0557-4d39-8363-c5596b687b0d.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094428/9bc8b1e7-0557-4d39-8363-c5596b687b0d.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/09d9371a-ac3e-4777-94de-421f72d9165d_QMIGOr_Fs.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9bc8b1e7-0557-4d39-8363-c5596b687b0d_BBK767gv7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9bc8b1e7-0557-4d39-8363-c5596b687b0d_BBK767gv7.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21187,11 +21187,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 RS SEAT RING FOR CB 350 RS',
         price: 800,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094527/5d516d3f-be65-4270-9e56-ff9376e51ab3.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5d516d3f-be65-4270-9e56-ff9376e51ab3_rWnPhVfPo.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094603/b65e5f7b-36c0-4200-a73e-88cb40155354.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094652/42d30978-9ca5-4618-9cb9-a70c277b6ca1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094652/42d30978-9ca5-4618-9cb9-a70c277b6ca1.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/b65e5f7b-36c0-4200-a73e-88cb40155354_TjoAuOcBD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/42d30978-9ca5-4618-9cb9-a70c277b6ca1_BX68VlCHo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/42d30978-9ca5-4618-9cb9-a70c277b6ca1_BX68VlCHo.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21213,11 +21213,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 RS FOOTREST FOR CB 350 RS',
         price: 1440,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094731/16b6bc65-2eaa-4d81-943f-e6847e142f45.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/16b6bc65-2eaa-4d81-943f-e6847e142f45_Rx1uKw_byJ.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094731/16b6bc65-2eaa-4d81-943f-e6847e142f45.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094731/16b6bc65-2eaa-4d81-943f-e6847e142f45.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094731/16b6bc65-2eaa-4d81-943f-e6847e142f45.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/16b6bc65-2eaa-4d81-943f-e6847e142f45_Rx1uKw_byJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/16b6bc65-2eaa-4d81-943f-e6847e142f45_Rx1uKw_byJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/16b6bc65-2eaa-4d81-943f-e6847e142f45_Rx1uKw_byJ.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21239,11 +21239,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 RS SUM GUARD FOR CB350 RS',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094892/9a6e5c10-8e19-4689-9b8d-35deebb6b257.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9a6e5c10-8e19-4689-9b8d-35deebb6b257_6iZydLoCV.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094928/5f2e9d64-dcf8-44ca-bfa3-440b52765686.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094956/da9f5cca-4a20-40c0-87b5-0595b3c05cf1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786094892/9a6e5c10-8e19-4689-9b8d-35deebb6b257.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/5f2e9d64-dcf8-44ca-bfa3-440b52765686_7EWsSQfFc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/da9f5cca-4a20-40c0-87b5-0595b3c05cf1_w2VspsjU_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9a6e5c10-8e19-4689-9b8d-35deebb6b257_6iZydLoCV.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21265,11 +21265,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 HANDLE BAR RISER FOR CB350 RS',
         price: 1680,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095158/64a54e52-7b8d-4439-8370-db3663d72da4.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/64a54e52-7b8d-4439-8370-db3663d72da4_Gcez9Gi2wu.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095158/64a54e52-7b8d-4439-8370-db3663d72da4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095192/0e091a99-3ea5-4c28-9b96-2b9b7291ce12.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095215/384cf46f-b767-45d9-89d4-98012bef1870.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/64a54e52-7b8d-4439-8370-db3663d72da4_Gcez9Gi2wu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/0e091a99-3ea5-4c28-9b96-2b9b7291ce12_ovuzG3xiMf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/384cf46f-b767-45d9-89d4-98012bef1870_QEgg-w_YA.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21291,11 +21291,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 CNC CARRIER WITH PLATE AND BACKREST FOR CB350 RS',
         price: 3920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095287/41aabe28-d77b-413c-b65a-7da0591859a4.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/41aabe28-d77b-413c-b65a-7da0591859a4_y4wm8BAx5.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095310/fbbe49fd-dd21-43ad-ad83-ad1cfb3c50de.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095310/fbbe49fd-dd21-43ad-ad83-ad1cfb3c50de.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095287/41aabe28-d77b-413c-b65a-7da0591859a4.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/fbbe49fd-dd21-43ad-ad83-ad1cfb3c50de_f6cdBuP7e.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/fbbe49fd-dd21-43ad-ad83-ad1cfb3c50de_f6cdBuP7e.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/41aabe28-d77b-413c-b65a-7da0591859a4_y4wm8BAx5.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21317,11 +21317,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 CNC CARRIER PLATE FOR CB350 RS',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095408/3e40fe3e-8960-43a8-9cab-4370e0f3ba5f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3e40fe3e-8960-43a8-9cab-4370e0f3ba5f_U0li_FdXK.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095429/ffe4a370-d1cc-4d0d-8a98-f0ac0b62e53f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095475/9ac13af1-9e55-400d-b26a-4bab4a539b67.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095408/3e40fe3e-8960-43a8-9cab-4370e0f3ba5f.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ffe4a370-d1cc-4d0d-8a98-f0ac0b62e53f_em5DetDUo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/9ac13af1-9e55-400d-b26a-4bab4a539b67_qPvVvJ8s2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3e40fe3e-8960-43a8-9cab-4370e0f3ba5f_U0li_FdXK.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21343,11 +21343,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 CNC BACKREST FOR CB350 RS',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095408/3e40fe3e-8960-43a8-9cab-4370e0f3ba5f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/3e40fe3e-8960-43a8-9cab-4370e0f3ba5f_U0li_FdXK.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095569/aa9a700d-4e89-47f8-9edd-9f72eb634a24.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095590/70b03b79-3531-4223-9e54-db79d1c8dd00.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095590/70b03b79-3531-4223-9e54-db79d1c8dd00.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/aa9a700d-4e89-47f8-9edd-9f72eb634a24_k5TKq-l-E.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/70b03b79-3531-4223-9e54-db79d1c8dd00_lv9swscR0n.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/70b03b79-3531-4223-9e54-db79d1c8dd00_lv9swscR0n.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21369,11 +21369,11 @@ const catalogProducts = [
         name: 'Moto Gear CB 350 BACKREST FOR CB350 RS',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095680/6ef3037e-9a94-486f-a491-a6adbf74f5e6.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/6ef3037e-9a94-486f-a491-a6adbf74f5e6_8FtoFUNIMC.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095704/4731cebc-8277-44a4-abd2-b48b2e4d159a.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095727/ce2c2c3b-0cfd-4d91-945b-07f9c1a39ace.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095704/4731cebc-8277-44a4-abd2-b48b2e4d159a.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/4731cebc-8277-44a4-abd2-b48b2e4d159a_wrxCcnphS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/ce2c2c3b-0cfd-4d91-945b-07f9c1a39ace_jLWGhE1ER.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/4731cebc-8277-44a4-abd2-b48b2e4d159a_wrxCcnphS.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21395,11 +21395,11 @@ const catalogProducts = [
         name: 'Moto Gear 4 SLIDER CRASH GUARD FOR CB350 RS',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095800/fde92226-5314-44ea-80cf-4510d4b733ff.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/fde92226-5314-44ea-80cf-4510d4b733ff_R7iq41-Lum.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095821/304ef937-3bb1-4990-b460-cddc74e82d58.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095848/627ca91c-7986-4cbe-a1ca-5476a4ab0d15.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095873/f0024a42-406e-4534-a64b-ff82280e0a4a.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/304ef937-3bb1-4990-b460-cddc74e82d58_QUvejgSku.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/627ca91c-7986-4cbe-a1ca-5476a4ab0d15_JsRkykHc6U.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/f0024a42-406e-4534-a64b-ff82280e0a4a_Mdh8ctI4u.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21422,11 +21422,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 GPS Mount',
         price: 720,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786096065/1746954761_68206a0952123_bmbjc2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1746954761_68206a0952123_bmbjc2_BXN854KnGP.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786096059/1746954779_68206a1b633c0_jycmvp.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786096043/1746954769_68206a11e56d7_erbjjh.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786096033/4bce9a57-4fa6-44a2-84ee-deb0b89b58cd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1746954779_68206a1b633c0_jycmvp_kx6CLYI-w.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1746954769_68206a11e56d7_erbjjh_Pc37lXciR.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/4bce9a57-4fa6-44a2-84ee-deb0b89b58cd_TjbWutyfZ.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21448,11 +21448,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Tyre Hugger',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097149/1773491585_69b555811bfb9_nrowvv.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491585_69b555811bfb9_nrowvv_RtbiXFkMh.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097144/1773491593_69b55589096c0_zbwgqe.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097138/1773491599_69b5558f66ea7_xoxcaw.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097137/1773491607_69b555978352e_pgbf56.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491593_69b55589096c0_zbwgqe_mFubhlqbE_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491599_69b5558f66ea7_xoxcaw_Ha8DGjmP_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491607_69b555978352e_pgbf56_oOGcnzweL.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21473,11 +21473,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Saddle Stay With Plate',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097231/1773491513_69b555390348c_ygqj2f.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491513_69b555390348c_ygqj2f_7MuDtuCDq.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097225/1773491519_69b5553fa4c89_epqzit.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097220/1773491528_69b5554810397_qfcfkr.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097213/1773491535_69b5554f517f9_xqbmlh.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491519_69b5553fa4c89_epqzit_Q9CludXyC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491528_69b5554810397_qfcfkr_mx9uhknRWm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491535_69b5554f517f9_xqbmlh_7GuIXeetN.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -21498,11 +21498,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Metal Visor',
         price: 1040,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097342/1739430451_67ad9a33854e9_rl1usr.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1739430451_67ad9a33854e9_rl1usr_3UF-Pprq0.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097336/1739430472_67ad9a484698b_fulwlt.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097330/1739430511_67ad9a6f2a6b1_unlyzp.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097325/1739430541_67ad9a8d428c4_rbyvii.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1739430472_67ad9a484698b_fulwlt_xq8LNkznVJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1739430511_67ad9a6f2a6b1_unlyzp_xTVEqUKLPR.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1739430541_67ad9a8d428c4_rbyvii_rZi7PRLGt.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21524,11 +21524,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Polycarbonate Visor',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097425/1737633868_6792304c3870b_ci1nvm.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1737633868_6792304c3870b_ci1nvm_Wb4q9HVh6.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097419/1737633882_6792305a8de61_bux4ks.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097419/1737633882_6792305a8de61_bux4ks.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097413/1737633890_679230629dca7_zjda0g.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1737633882_6792305a8de61_bux4ks_x75nWdcqw3.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1737633882_6792305a8de61_bux4ks_x75nWdcqw3.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1737633890_679230629dca7_zjda0g_r6GRGwvH2.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21550,11 +21550,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Crash Guard With Dual Sliders',
         price: 3840,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097506/1714060613_662a7d4563183_g0abef.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1714060613_662a7d4563183_g0abef_ye1jHFBvw.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097512/1714060598_662a7d3684540_k1rqrj.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097512/1714060598_662a7d3684540_k1rqrj.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097517/1714060585_662a7d2987f98_sx6zva.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1714060598_662a7d3684540_k1rqrj_cfyM3FSwN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1714060598_662a7d3684540_k1rqrj_cfyM3FSwN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1714060585_662a7d2987f98_sx6zva_UPBDSszlv.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21576,11 +21576,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Sump Guard',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097643/1708252793_65d1de7951d18_fzvnys.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252793_65d1de7951d18_fzvnys_Vrr1JYvIC.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097639/1708252804_65d1de84a5e4e_go36ge.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097633/1708252810_65d1de8aae70b_ne3qoo.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097623/44d680a3-2c34-4200-a596-37a99923b780.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252804_65d1de84a5e4e_go36ge_uGHHFwgib.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252810_65d1de8aae70b_ne3qoo__NYjQXJkca.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/44d680a3-2c34-4200-a596-37a99923b780_jUVDzON3o.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21601,11 +21601,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Saddle Stay',
         price: 1680,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097754/1708252082_65d1dbb28984a_j0wj7d.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252082_65d1dbb28984a_j0wj7d_DPo07pNFGX.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097748/1708252087_65d1dbb747025_fhs4cs.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097748/1708252087_65d1dbb747025_fhs4cs.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097740/1708252101_65d1dbc50edd0_qogfon.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252087_65d1dbb747025_fhs4cs_tDDxZrBXy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252087_65d1dbb747025_fhs4cs_tDDxZrBXy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708252101_65d1dbc50edd0_qogfon_YUVSyNlHs.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -21626,11 +21626,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Headlight Grill With Glass',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097847/1708245340_65d1c15c3821c_qzzf0o.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708245340_65d1c15c3821c_qzzf0o_ITgkHKRBp.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097842/1708245345_65d1c16144202_u0mwbg.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097834/1708245349_65d1c165ce151_ws66fa.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097829/1708245355_65d1c16b97a44_jic7nu.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708245345_65d1c16144202_u0mwbg_kUF_xXRm-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708245349_65d1c165ce151_ws66fa_Vi37__U8u9.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708245355_65d1c16b97a44_jic7nu_0VdNc8sq8.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21651,11 +21651,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Handle Bar Riser',
         price: 1680,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095215/384cf46f-b767-45d9-89d4-98012bef1870.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/384cf46f-b767-45d9-89d4-98012bef1870_QEgg-w_YA.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095158/64a54e52-7b8d-4439-8370-db3663d72da4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095158/64a54e52-7b8d-4439-8370-db3663d72da4.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786095215/384cf46f-b767-45d9-89d4-98012bef1870.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/64a54e52-7b8d-4439-8370-db3663d72da4_Gcez9Gi2wu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/64a54e52-7b8d-4439-8370-db3663d72da4_Gcez9Gi2wu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/384cf46f-b767-45d9-89d4-98012bef1870_QEgg-w_YA.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21676,11 +21676,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Caliber Guard',
         price: 480,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097982/1708244566_65d1be560153c_unzfux.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708244566_65d1be560153c_unzfux_NDvGcOtvP.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097976/1708244571_65d1be5bd774d_orrdup.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097976/1708244571_65d1be5bd774d_orrdup.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786097982/1708244566_65d1be560153c_unzfux.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708244571_65d1be5bd774d_orrdup_GXqNJmkUo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708244571_65d1be5bd774d_orrdup_GXqNJmkUo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708244566_65d1be560153c_unzfux_NDvGcOtvP.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21701,11 +21701,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Footrest',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098048/1773491462_69b55506ab1fc_le67hh.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491462_69b55506ab1fc_le67hh_3W3PX8mJJ.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098051/1773491451_69b554fb96182_m6yley.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098059/1773491445_69b554f5df3a5_tzpf2n.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098063/1773491436_69b554ecc0932_t8npsa.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491451_69b554fb96182_m6yley_XTCY8dP8H.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491445_69b554f5df3a5_tzpf2n_ISqW6qKbq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491436_69b554ecc0932_t8npsa_9k_CvlXo5.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21726,11 +21726,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 CNC Carrier Plate With Backrest',
         price: 3920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098118/cb2347b3-f460-48d9-8089-fef590d1da06.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2347b3-f460-48d9-8089-fef590d1da06_u-ugPKKI2.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098118/cb2347b3-f460-48d9-8089-fef590d1da06.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098118/cb2347b3-f460-48d9-8089-fef590d1da06.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098118/cb2347b3-f460-48d9-8089-fef590d1da06.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2347b3-f460-48d9-8089-fef590d1da06_u-ugPKKI2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2347b3-f460-48d9-8089-fef590d1da06_u-ugPKKI2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/cb2347b3-f460-48d9-8089-fef590d1da06_u-ugPKKI2.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -21751,11 +21751,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 CNC Carrier Plate',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098219/1773491366_69b554a6b018a_oows6t.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491366_69b554a6b018a_oows6t_S1HlLLSK6.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098219/1773491366_69b554a6b018a_oows6t.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098215/1773491373_69b554ad18f25_ahwin3.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098207/1773491377_69b554b1c4fbd_eezkpi.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491366_69b554a6b018a_oows6t_S1HlLLSK6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491373_69b554ad18f25_ahwin3_yAksmY77e.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773491377_69b554b1c4fbd_eezkpi_VCp3TGEb1r.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -21776,11 +21776,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 Headlight Grill Without Glass',
         price: 1200,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098324/674676f6-e0f9-4b6b-a2b5-785cf305fe9e.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/674676f6-e0f9-4b6b-a2b5-785cf305fe9e_yxoX5RqRwB.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098324/674676f6-e0f9-4b6b-a2b5-785cf305fe9e.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098324/674676f6-e0f9-4b6b-a2b5-785cf305fe9e.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098324/674676f6-e0f9-4b6b-a2b5-785cf305fe9e.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/674676f6-e0f9-4b6b-a2b5-785cf305fe9e_yxoX5RqRwB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/674676f6-e0f9-4b6b-a2b5-785cf305fe9e_yxoX5RqRwB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/674676f6-e0f9-4b6b-a2b5-785cf305fe9e_yxoX5RqRwB.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21802,11 +21802,11 @@ const catalogProducts = [
         name: 'Moto Care Hness CB 350 4 Slider Crash Guard',
         price: 4160,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098457/1708241264_65d1b170da39c_j7rlim.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708241264_65d1b170da39c_j7rlim_rRG7hEcNK.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098461/1708241258_65d1b16a95322_mgp8ea.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098465/1708241253_65d1b16531597_yir7st.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098455/1708241271_65d1b1774e871_aiwxry.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708241258_65d1b16a95322_mgp8ea_5fojCc0CZ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708241253_65d1b16531597_yir7st_nx_C0MMe6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1708241271_65d1b1774e871_aiwxry_X0cAboK1K.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21829,11 +21829,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Headlight Grill',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098955/1755584547_68a4182332d96_h9osbd.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1755584547_68a4182332d96_h9osbd_vefWLWz1ZM.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098957/1755584539_68a4181bd61fc_fiekjn.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098967/1755584531_68a41813ad62d_ulwpho.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786098970/1755584483_68a417e3bec3d_rapfhz.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1755584539_68a4181bd61fc_fiekjn_sf3Ok_4yP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1755584531_68a41813ad62d_ulwpho_F9D7j4Igo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1755584483_68a417e3bec3d_rapfhz_299yfRi8J.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21855,11 +21855,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Reservoir Oil Cap',
         price: 400,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099069/1747037939_6821aef35cd3d_n0adnc.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1747037939_6821aef35cd3d_n0adnc_ISq-UkshA.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099063/1747037947_6821aefb25783_hlrc91.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099056/1747037954_6821af02083a6_vqi82f.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099050/1747037962_6821af0a5ec95_uff8nm.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1747037947_6821aefb25783_hlrc91_C_kO64zpXC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1747037954_6821af02083a6_vqi82f_haB6-XaW4D.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1747037962_6821af0a5ec95_uff8nm_dPOaB5S83.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21881,11 +21881,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Disc Oil Cap',
         price: 200,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099156/1743226689_67e787412d5cc_ois1mt.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1743226689_67e787412d5cc_ois1mt_fFJF0l6EM.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099165/1743226680_67e78738dce92_vrjrql.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099156/1743226689_67e787412d5cc_ois1mt.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099069/1747037939_6821aef35cd3d_n0adnc.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1743226680_67e78738dce92_vrjrql_oA3Ldg0pl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1743226689_67e787412d5cc_ois1mt_fFJF0l6EM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1747037939_6821aef35cd3d_n0adnc_ISq-UkshA.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21906,11 +21906,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Crash Guard With Dual Sliders',
         price: 5600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099243/1740040640_67b6e9c063e83_u5yyu2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040640_67b6e9c063e83_u5yyu2_vkbCqw9cx.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099238/1740040695_67b6e9f76415b_zgy9zm.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099231/1740040704_67b6ea00a1748_yfpxtq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099225/1740040712_67b6ea0870a07_yynoyh.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040695_67b6e9f76415b_zgy9zm_dX7dH6u5x.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040704_67b6ea00a1748_yfpxtq_afqO7J0eh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040712_67b6ea0870a07_yynoyh_Vnp3GAM13j.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21932,11 +21932,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Saddle Stay With Plate',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099333/1740040052_67b6e77482591_ocm4pq.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040052_67b6e77482591_ocm4pq_d7dwEy37g.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099320/1740040068_67b6e78419c2f_kjedks.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099324/1740040059_67b6e77b04fd0_zemss0.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099311/1740040076_67b6e78c509d3_pshmne.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040068_67b6e78419c2f_kjedks_W0w9tBGPF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040059_67b6e77b04fd0_zemss0_RMhTRmnjP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740040076_67b6e78c509d3_pshmne_Sl5DTQv-x.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -21957,11 +21957,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Polycarbonate Visor',
         price: 2080,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099409/1740039500_67b6e54c97ed4_ec5fxe.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740039500_67b6e54c97ed4_ec5fxe_aZGoMecKL.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099409/1740039500_67b6e54c97ed4_ec5fxe.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099412/1740039469_67b6e52d64ebf_pyqpkf.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099409/1740039500_67b6e54c97ed4_ec5fxe.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740039500_67b6e54c97ed4_ec5fxe_aZGoMecKL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740039469_67b6e52d64ebf_pyqpkf_Kszfp9yFKy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1740039500_67b6e54c97ed4_ec5fxe_aZGoMecKL.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -21983,11 +21983,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X GPS Mount',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099524/1711449915_6602a73b91045_wt0ntn.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1711449915_6602a73b91045_wt0ntn_E95kURFR3.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099521/1711449949_6602a75d2da74_j8ltxk.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099511/1711449956_6602a764f3119_rz3lal.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099504/1711449964_6602a76cd2dba_l5sred.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1711449949_6602a75d2da74_j8ltxk_Y4wNZmTETF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1711449956_6602a764f3119_rz3lal_sBQaEt0Cm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1711449964_6602a76cd2dba_l5sred_19H6q16zl.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -22009,11 +22009,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Backrest',
         price: 2160,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099636/903144f5-df98-4eca-a735-c6e5ee63d388.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/903144f5-df98-4eca-a735-c6e5ee63d388__wmfy8t6sd.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099636/903144f5-df98-4eca-a735-c6e5ee63d388.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099636/903144f5-df98-4eca-a735-c6e5ee63d388.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099636/903144f5-df98-4eca-a735-c6e5ee63d388.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/903144f5-df98-4eca-a735-c6e5ee63d388__wmfy8t6sd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/903144f5-df98-4eca-a735-c6e5ee63d388__wmfy8t6sd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/903144f5-df98-4eca-a735-c6e5ee63d388__wmfy8t6sd.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22034,11 +22034,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Upper Lower Crash Guard',
         price: 9600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099729/1709971168_65ec16e0e8882_fv4kfh.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709971168_65ec16e0e8882_fv4kfh_WNq7f5ZMV.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099722/1709971177_65ec16e93298e_whedrz.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099716/1709971185_65ec16f19cf7b_vx9gto.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099678/263704ab-cdf9-4264-8883-cc6ede49602b.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709971177_65ec16e93298e_whedrz_G_ooUVMgN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709971185_65ec16f19cf7b_vx9gto_HSNvX22msb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/263704ab-cdf9-4264-8883-cc6ede49602b_MXTu9UpmZ.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -22060,11 +22060,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Saddle Stay',
         price: 1680,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099817/1709970983_65ec162754b55_le3zqe.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970983_65ec162754b55_le3zqe_JOnUrJFTk.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099811/1709970992_65ec163005820_x0mqxa.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099804/1709970999_65ec16379d00a_xnm8bq.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099801/1709971008_65ec164038997_lvg1kc.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970992_65ec163005820_x0mqxa_CGxPBfmqJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970999_65ec16379d00a_xnm8bq_JS0nlb2Us.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709971008_65ec164038997_lvg1kc_so5TdXpHH.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22085,11 +22085,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Pipe Carrier With Backrest',
         price: 2960,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099892/1709970744_65ec1538408ad_widloi.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970744_65ec1538408ad_widloi_GWpf7veRM.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099892/1709970744_65ec1538408ad_widloi.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099886/1709970754_65ec154239533_kudhl1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099879/1709970763_65ec154b6716f_achd5c.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970744_65ec1538408ad_widloi_GWpf7veRM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970754_65ec154239533_kudhl1_Nip_BlbXT.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970763_65ec154b6716f_achd5c_CzDCS8cgM.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22110,11 +22110,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X Pipe Carrier',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100008/1709970580_65ec1494170fd_bnurp8.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970580_65ec1494170fd_bnurp8_SMfdd1qI6.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100008/1709970580_65ec1494170fd_bnurp8.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100001/1709970589_65ec149d85832_ieirtl.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786099994/1709970613_65ec14b572fb8_xopios.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970580_65ec1494170fd_bnurp8_SMfdd1qI6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970589_65ec149d85832_ieirtl_aaFrBM22B.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970613_65ec14b572fb8_xopios_PMOoqa25-.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22135,11 +22135,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X CNC Carrier Plate With Backrest',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100088/1709970258_65ec13527b0e6_rgqd4q.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970258_65ec13527b0e6_rgqd4q_5bR79jr4J.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100079/1709970267_65ec135b61fd3_joa5bn.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100072/1709970275_65ec13638f095_dp0nke.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100066/1709970294_65ec1376154ce_ajndmq.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970267_65ec135b61fd3_joa5bn_K8pi5MZCi.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970275_65ec13638f095_dp0nke_bfm4qlywR.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970294_65ec1376154ce_ajndmq_Ni7oRi0MV.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22160,11 +22160,11 @@ const catalogProducts = [
         name: 'Moto Care CB 200X CNC Carrier Plate',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100225/1709970046_65ec127e31f55_r2hoae.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970046_65ec127e31f55_r2hoae_BSEgFVpNX.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100184/1709970081_65ec12a11c03f_g0xri5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100190/1709970071_65ec1297aab10_od08ay.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100197/1709970059_65ec128bcb562_slan64.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970081_65ec12a11c03f_g0xri5_YHNJo4766i.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970071_65ec1297aab10_od08ay_y5a7oKnl-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1709970059_65ec128bcb562_slan64_H20oUcoDW.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22186,11 +22186,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Pipe Carrier With Aluminium Plate With Backrest',
         price: 3920,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100385/1773581158_69b6b36610ef3_bpicb5.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773581158_69b6b36610ef3_bpicb5_jlpB-Sy2K.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100377/1773581166_69b6b36ec44e5_xczs2o.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100370/1773581172_69b6b374bb243_mi0aow.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100366/1773581178_69b6b37a7249a_sbmlmd.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773581166_69b6b36ec44e5_xczs2o_PKYpaCC4P.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773581172_69b6b374bb243_mi0aow_9GQ_QI5kw.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773581178_69b6b37a7249a_sbmlmd_YjfuhwxA5.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22211,11 +22211,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Pipe Carrier With Aluminium Plate',
         price: 2880,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100516/1773490734_69b5522e025ec_ngup8q.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490734_69b5522e025ec_ngup8q_hkgV7nwhU.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100509/1773490739_69b55233f3aea_wg0bn5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100503/1773490745_69b552393b207_gcvem1.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100496/1773490750_69b5523e279eb_kg2tnv.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490739_69b55233f3aea_wg0bn5_JOQ8Kt2R73.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490745_69b552393b207_gcvem1_TG_ISfmfO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490750_69b5523e279eb_kg2tnv_x3vyMLud6.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22236,11 +22236,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Headlight Grill',
         price: 1200,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100636/1773490659_69b551e32a5bf_kguzqd.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490659_69b551e32a5bf_kguzqd_4kH4bJZ4V.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100629/1773490664_69b551e8db5c9_irc79c.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100622/1773490673_69b551f16d0ae_h1vl8g.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100616/1773490678_69b551f68ef50_jnfyam.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490664_69b551e8db5c9_irc79c_xySn_w8pp.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490673_69b551f16d0ae_h1vl8g_8cWRuqWk_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490678_69b551f68ef50_jnfyam_19NGKXD7yY.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -22262,11 +22262,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Single Footrest',
         price: 880,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100775/1773490576_69b55190c781f_vt0wle.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490576_69b55190c781f_vt0wle_uZQct4er4.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100764/1773490584_69b55198869a2_pubcl2.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100759/1773490589_69b5519d8d2fd_wytlx3.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100750/1773490597_69b551a58a86d_n4hzlc.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490584_69b55198869a2_pubcl2_HXyv14LxJ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490589_69b5519d8d2fd_wytlx3_asim2bQsC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490597_69b551a58a86d_n4hzlc_k_GeY9-ID.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -22287,11 +22287,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Pipe Carrier With Backrest',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100901/1773490504_69b55148c0ca3_lpqcei.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490504_69b55148c0ca3_lpqcei_1G1Aq-7xDF.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100891/1773490512_69b551503af70_kmloax.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100901/1773490504_69b55148c0ca3_lpqcei.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100880/1773490518_69b55156c7d2e_yesffq.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490512_69b551503af70_kmloax_2dJmQoa_le.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490504_69b55148c0ca3_lpqcei_1G1Aq-7xDF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490518_69b55156c7d2e_yesffq_nJgijK8qd.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22312,11 +22312,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Pipe Carrier',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100990/1773490445_69b5510d753af_naxgr8.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490445_69b5510d753af_naxgr8_k90X6r6YD.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101011/1773490421_69b550f5da5ac_k4kads.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101002/1773490431_69b550ff5b8d9_eyfwb5.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786100996/1773490438_69b551062c76a_wrx28b.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490421_69b550f5da5ac_k4kads_fI6vp-Msq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490431_69b550ff5b8d9_eyfwb5_ichEWGUHNX.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490438_69b551062c76a_wrx28b_P_eYf3O7Xg.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22337,11 +22337,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Crash Guard With Dual Sliders',
         price: 3840,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101101/1735465439_677119df9d6c1_wg2v1r.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1735465439_677119df9d6c1_wg2v1r_eHXXPv9le.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101092/1735465446_677119e63c8f9_zzzi9m.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101085/1735465454_677119eedca0b_gqynjo.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101080/1735465464_677119f84f90a_etomfx.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1735465446_677119e63c8f9_zzzi9m_Ylq_XBoLk.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1735465454_677119eedca0b_gqynjo_hKWSIbA70.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1735465464_677119f84f90a_etomfx_eSAlKRsuRf.png'
         ],
         category: 'Bike Acceceries',
         subcategory: '',
@@ -22363,11 +22363,11 @@ const catalogProducts = [
         name: 'Moto Care CB350 Saddle Stay With Plate',
         price: 2880,
         discount: 0,
-        image: 'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101204/1773490343_69b550a73a51d_ttcxpx.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490343_69b550a73a51d_ttcxpx_PSUM7eC7F.png',
         galleryImages: [
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101197/1773490349_69b550ad9d981_zvng2u.jpg',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101190/1773490356_69b550b47b9dd_zjqjel.png',
-            'https://res.cloudinary.com/j9ii8zfn/image/upload/v1786101184/1773490363_69b550bba790f_xcs4zo.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490349_69b550ad9d981_zvng2u_Qp3kDOSUID.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490356_69b550b47b9dd_zjqjel_BhNJ8yj6y.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/j9ii8zfn/1773490363_69b550bba790f_xcs4zo_VT3ajf5CrZ.png'
         ],
         category: 'Lugguage & Touring',
         subcategory: '',
@@ -22965,11 +22965,11 @@ const catalogProducts = [
         name: 'RK TECH Radiator Guard For BMW G310 R',
         price: 1799,
         discount: 0,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097802/WhatsAppImage2024-12-06at45825AM-1733445224061_dotj94.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097802/WhatsAppImage2024-12-06at45825AM-1733445224061_dotj94.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097802/WhatsAppImage2024-12-06at45825AM-1733445224061_dotj94.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097802/WhatsAppImage2024-12-06at45825AM-1733445224061_dotj94.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -22991,11 +22991,11 @@ const catalogProducts = [
         name: 'RKTECH Swing Arm Spools For BMW S1000RR',
         price: 1499,
         discount: 0,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097905/WhatsAppImage2024-10-01at65932PM-1727789457433_aqfs6o.webp',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097905/WhatsAppImage2024-10-01at65932PM-1727789457433_aqfs6o.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097905/WhatsAppImage2024-10-01at65932PM-1727789457433_aqfs6o.webp',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786097905/WhatsAppImage2024-10-01at65932PM-1727789457433_aqfs6o.webp'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -23682,11 +23682,11 @@ const catalogProducts = [
         name: 'NGK Iridium Spark Plug for Hero/Honda/Suzuki/TVS/Yamaha',
         price: 865,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105245/Screenshot_2026-08-07_174929_xboxgi.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105247/Screenshot_2026-08-07_175014_dvndzg.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105245/Screenshot_2026-08-07_174929_xboxgi.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105247/Screenshot_2026-08-07_175025_dmqmsl.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23723,11 +23723,11 @@ const catalogProducts = [
         name: 'NGK Iridium Spark Plug for Yamaha RX 135',
         price: 830,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105245/Screenshot_2026-08-07_174929_xboxgi.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786104995/Screenshot_2026-08-07_174618_evlfgw.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105245/Screenshot_2026-08-07_174929_xboxgi.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786104995/Screenshot_2026-08-07_174618_evlfgw.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23775,11 +23775,11 @@ const catalogProducts = [
         name: 'NGK Iridium Spark Plug for Triumph Speed 400 - DPR8EIX-9',
         price: 830,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23802,11 +23802,11 @@ const catalogProducts = [
         name: 'NGK Iridium Spark Plug Yamaha MT 15 V1 / V2 / R3 (CR8EIX)',
         price: 865,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23856,11 +23856,11 @@ const catalogProducts = [
         name: 'NGK CR6HIX Iridium Spark Plug',
         price: 830,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23883,11 +23883,11 @@ const catalogProducts = [
         name: 'NGK Iridium Spark Plug for Royal Enfield Himalayan 411 - CR7EIX',
         price: 865,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23937,11 +23937,11 @@ const catalogProducts = [
         name: 'NGK SIMR8A9 Spark Plug',
         price: 980,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786105817/3_u0jx0d.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23964,11 +23964,11 @@ const catalogProducts = [
         name: 'NGK Iridium Spark Plug for Kawasaki / Triumph (CR9EIX)',
         price: 835,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786104504/Screenshot_2026-08-07_173749_hcpyzg.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786104504/Screenshot_2026-08-07_173749_hcpyzg.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786104504/Screenshot_2026-08-07_173749_hcpyzg.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786104504/Screenshot_2026-08-07_173749_hcpyzg.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Performance Parts',
         subcategory: 'Spark Plug',
@@ -23991,11 +23991,11 @@ const catalogProducts = [
         name: 'K&N Air Filter for Honda CBR650F - HA-6414',
         price: 7290,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786106607/a_p3mocx.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786106607/a_p3mocx.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786106607/a_p3mocx.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786106607/a_p3mocx.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Air Filter',
@@ -24433,11 +24433,11 @@ const catalogProducts = [
         name: 'K&N Kawasaki All Bikes Oil Filter - KN-160',
         price: 1690,
         discount: 10,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786108279/g_tjwqzo.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786108279/g_tjwqzo.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786108279/g_tjwqzo.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786108279/g_tjwqzo.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790419003/Screenshot_2026-02-22_at_11.33.45_PM_y7dit1_umjkyf.png'
         ],
         category: 'Performance Parts',
         subcategory: 'Oil Filter',
@@ -26723,11 +26723,11 @@ const catalogProducts = [
         name: 'Moto Care METAL VISOR FOR YAMAHA MT 15',
         price: 720,
         discount: 0,
-        image: 'https://res.cloudinary.com/k4uklwi4/image/upload/v1786536491/1739964777_67b5c16968f52_s6bsra.png',
+        image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
         galleryImages: [
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786536491/1739964777_67b5c16968f52_s6bsra.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786536491/1739964777_67b5c16968f52_s6bsra.png',
-            'https://res.cloudinary.com/k4uklwi4/image/upload/v1786536491/1739964777_67b5c16968f52_s6bsra.png'
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+            'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -29929,11 +29929,11 @@ const catalogProducts = [
         name: 'Moto Care TYPE 2 - TYRE HUGGER FOR KTM DUKE 250/390 BS6',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600403/1758883906_68d67042f15de.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1758883906_68d67042f15de_KtKmbPyYA.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600421/1758883915_68d6704b183e2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600403/1758883906_68d67042f15de.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600422/1758883937_68d67061ed575.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1758883915_68d6704b183e2_OBjIJM117.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1758883906_68d67042f15de_KtKmbPyYA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1758883937_68d67061ed575__USZy8Z6O.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -29955,11 +29955,11 @@ const catalogProducts = [
         name: 'Moto Care POLYCARBONATE VISOR FOR KTM DUKE 250/390 BS6',
         price: 2080,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600667/1713717781_662542151cfbf.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713717781_662542151cfbf_edGfZOuId.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600667/1713717781_662542151cfbf.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600667/1713717781_662542151cfbf.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600667/1713717781_662542151cfbf.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713717781_662542151cfbf_edGfZOuId.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713717781_662542151cfbf_edGfZOuId.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713717781_662542151cfbf_edGfZOuId.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -29980,11 +29980,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR KTM DUKE 250/390 BS6',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600836/1713713495_6625315726256.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713713495_6625315726256_d7ktdom-nL.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600836/1713713502_6625315ea78b8.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600836/1713713495_6625315726256.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786600837/1713713518_6625316e08473.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713713502_6625315ea78b8_8-YwnfJaj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713713495_6625315726256_d7ktdom-nL.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/1713713518_6625316e08473_XItWKV98m.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30005,11 +30005,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY FOR WITH PLATE KTM DUKE 250/390 BS6',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601158/A1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A1_BysUsFS1Ur.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601225/A2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601158/A1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601224/A3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A2_GuRyFs-PS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A1_BysUsFS1Ur.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A3_acVgXcKdYA.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30030,11 +30030,11 @@ const catalogProducts = [
         name: 'Moto Care NUMBER PLATE HOLDER FOR KTM DUKE 250/390 BS6',
         price: 1220,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601461/b1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/b1_JUJdkCZN4.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601460/B2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601461/b1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601460/B3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B2_BmPidhFzB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/b1_JUJdkCZN4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B3_CLWliCjaT.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30055,11 +30055,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER PLATE FOR KTM DUKE 250/390 BS6',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601695/C1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C1_jXIVp4qzF.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601694/C3.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601695/C1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601693/C2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C3_j6DoaBLTa.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C1_jXIVp4qzF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C2_sp5AH4wjd.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30080,11 +30080,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER PLATE AND BACKREST FOR KTM DUKE 250/390 BS6',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601964/D2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D2_h98ZAEtzn_.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601964/D1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601964/D2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786601966/D3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D1_JdqwMC8jG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D2_h98ZAEtzn_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D3_aiJBGmYrG.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30105,11 +30105,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER FOR KTM DUKE 250/390 BS6',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602135/E3.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E3_remfZ8uh7.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602134/E1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602135/E3.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602134/E2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E1_5DW7tFAMnl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E3_remfZ8uh7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E2_NV74EL-H9.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30130,11 +30130,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER PLATE AND BACKREST FOR KTM DUKE 250/390 BS6',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602349/F1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F1_6H13q1mrY.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602351/F3.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602349/F1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602350/F2.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F3_yE8LjnZY1.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F1_6H13q1mrY.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F2_LdelA1ydHG.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30155,11 +30155,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER FOR DUKE 250/390 BS6',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602526/G1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G1_9NPhUy3rzs.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602527/G2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602526/G1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602528/G3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G2_ZKbiMEKF2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G1_9NPhUy3rzs.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G3_Ael7SjfvK.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30180,11 +30180,11 @@ const catalogProducts = [
         name: 'Moto Care 4 SLIDER CRASH GUARD FOR KTM DUKE 250/390 BS6',
         price: 4640,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602778/H1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/H1_ORhjrgTAe.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602779/H2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602778/H1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602781/H3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/H2_ZrHhk9vXq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/H1_ORhjrgTAe.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/H3_MYnAYt4oe.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30205,11 +30205,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR KTM DUKE 250/390 BS6',
         price: 4640,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602969/I1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/I1_cRKuAFIq6N.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602970/I2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602969/I1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786602972/I3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/I2_hfecJ3p18.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/I1_cRKuAFIq6N.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/I3_9_-udBhQK.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30230,9 +30230,9 @@ const catalogProducts = [
         name: 'Moto Care UPPER LOWER CRASH GUARD ( ORANGE ) FOR KTM ADVENTURE',
         price: 8000,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603350/K1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/K1_wPbe15kGt.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603350/K1.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/K1_wPbe15kGt.png',
             
 
         ],
@@ -30255,9 +30255,9 @@ const catalogProducts = [
         name: 'Moto Care TYPE 2 - TYRE HUGGER FOR KTM DUKE 250/390 BS6',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603513/L1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/L1_GEg0nRcva.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603513/L1.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/L1_GEg0nRcva.png',
       
         ],
         category: 'Performance Parts',
@@ -30279,10 +30279,10 @@ const catalogProducts = [
         name: 'Moto Care SUM GUARD FOR KTM ADVENTURE 390',
         price: 3200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603621/L2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/L2_DXA1ixkNX.png',
         galleryImages: [
            
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603621/L2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/L2_DXA1ixkNX.png',
            
         ],
         category: 'Performance Parts',
@@ -30304,11 +30304,11 @@ const catalogProducts = [
         name: 'Moto Care POLYCARBONATE VISOR FOR KTM ADVENTURE',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603840/M1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/M1_Z1lsqfEeO.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603841/M2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603840/M1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786603843/M3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/M2__9cBlihP5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/M1_Z1lsqfEeO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/M3_XTPumULmJ.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30329,11 +30329,11 @@ const catalogProducts = [
         name: 'Moto Care RADIATOR GUARD FOR KTM ADVENTURE',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604039/N1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N1_vS3F8JObG.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604041/N2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604039/N1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604042/N3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N2_r1nmOx3IB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N1_vS3F8JObG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N3__Ad_5aSNWh.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30354,11 +30354,11 @@ const catalogProducts = [
         name: 'Moto Care RADIATOR GUARD FOR KTM ADVENTURE',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604039/N1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N1_vS3F8JObG.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604041/N2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604039/N1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604042/N3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N2_r1nmOx3IB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N1_vS3F8JObG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/N3__Ad_5aSNWh.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30379,11 +30379,11 @@ const catalogProducts = [
         name: 'Moto Care CNC SADDLE STAY FOR KTM ADVENTURE',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604307/O2.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/O2_YrXn3oOhP9.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604306/O1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604307/O2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604309/O3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/O1_P-G2j0ZKw.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/O2_YrXn3oOhP9.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/O3_yXUvFhjah5.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30404,11 +30404,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER PLATE FOR KTM ADVENTURE',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604448/P1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/P1_CyR9LGQYY.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604449/P2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604448/P1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604451/P3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/P2_82DTZ8NRv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/P1_CyR9LGQYY.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/P3_my-X3cYgd.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30429,11 +30429,11 @@ const catalogProducts = [
         name: 'Moto Care UPPER LOWER CRASH GUARD FOR KTM ADVENTURE',
         price: 7200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604618/Q1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Q1_0gjzf6phv.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604619/Q2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604618/Q1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604621/Q3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Q2_ifoxf7Bcea.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Q1_0gjzf6phv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Q3_da-i9fH2V.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30454,11 +30454,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR KTM ADVENTURE',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604786/R1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/R1_K5ZUCHfRj.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604788/R2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604786/R1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604797/R3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/R2_CNJejaGov.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/R1_K5ZUCHfRj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/R3_lF-Fyv3LH.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30479,11 +30479,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR KTM ADVENTURE',
         price: 5120,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604960/S3.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/S3_f7674LWne.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604959/S2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604960/S3.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786604957/S1.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/S2_cUwP3Tfyz.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/S3_f7674LWne.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/S1_OsVWRU3z-.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30504,11 +30504,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY FOR KTM ADVENTURE',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605108/T1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/T1_0QwGriodb.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605110/T2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605108/T1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605112/T3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/T2_yMB1glUBG.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/T1_0QwGriodb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/T3_fkmeok8lx.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30529,11 +30529,11 @@ const catalogProducts = [
         name: 'Moto Care HEADLIGHT GRILL FOR KTM ADVENTURE',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605248/U1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/U1_6Iaj3hicJN.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605250/U2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605248/U1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605252/U3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/U2_m4fD_TQKS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/U1_6Iaj3hicJN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/U3_JGZhLlc9r.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30554,11 +30554,11 @@ const catalogProducts = [
         name: 'Moto Care GPS MOUNT FOR KTM ADVENTURE',
         price: 880,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605544/V1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/V1_LX6uxkirm8.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605545/V2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605544/V1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605547/V3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/V2_a9HO0e4uWb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/V1_LX6uxkirm8.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/V3_aNE-eFGgg.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30579,11 +30579,11 @@ const catalogProducts = [
         name: 'Moto Care FOG LIGHT CLAMP FOR KTM ADVENTURE',
         price: 560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605731/W1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/W1_k75iJLHPk.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605733/W2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605731/W1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605735/W3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/W2_6RvbOlGBH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/W1_k75iJLHPk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/W3_mrqOeG5lL.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30604,11 +30604,11 @@ const catalogProducts = [
         name: 'Moto Care SIDE STAND EXTENDER (BLACK) FOR KTM ADVENTURE',
         price: 560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605901/X1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/X1_EkAHXocvj6.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605903/X2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605901/X1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786605905/X3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/X2_rTmqhV4w8.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/X1_EkAHXocvj6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/X3_w7XFGKtuQ.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30629,11 +30629,11 @@ const catalogProducts = [
         name: 'Moto Care CNC SIDE STAND EXTENDER (ORANGE) FOR KTM ADVENTURE',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606095/Y1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Y1_tFKhP7Z5Tb.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606097/Y2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606095/Y1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606099/Y3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Y2_0bRhKZYPR.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Y1_tFKhP7Z5Tb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Y3_zEZybjHZLq.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30655,11 +30655,11 @@ const catalogProducts = [
         name: 'Moto Care TAIL TIDY FOR KTM DUKE 250/390 GEN-3',
         price: 880,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606532/Z3.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z3_h04U8uwzi.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606529/Z2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606532/Z3.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606529/Z1.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z2_lStEsQ9fk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z3_h04U8uwzi.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z1_iqVhM2d4y.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30681,9 +30681,9 @@ const catalogProducts = [
         name: 'Moto Care FRAME SLIDERS FOR KTM DUKE 250/390 GEN-3',
         price: 1440,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606675/Z4.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z4_8GJ8YZcIta.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606675/Z4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z4_8GJ8YZcIta.png',
 
         ],
         category: 'Performance Parts',
@@ -30706,9 +30706,9 @@ const catalogProducts = [
         name: 'Moto Care HANDLE BALANCER FOR KTM DUKE 250/390 GEN-3',
         price: 880,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606764/Z5.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z5_AL0gBXZ7t.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786606764/Z5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/Z5_AL0gBXZ7t.png',
           
         ],
         category: 'Performance Parts',
@@ -30731,11 +30731,11 @@ const catalogProducts = [
         name: 'Moto Care CNC STAND EXTENDER FOR KTM DUKE 250/390 GEN-3',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607288/21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/21_XRL4H5SiP.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607291/22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607288/21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607293/23.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/22_ufzjlb2whC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/21_XRL4H5SiP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/23_rYnbBWzLl.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30757,11 +30757,11 @@ const catalogProducts = [
         name: 'Moto Care POLYCARBONATE VISOR FOR KTM DUKE 250/390 GEN-3',
         price: 2080,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607288/21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/21_XRL4H5SiP.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607291/22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607288/21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607293/23.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/22_ufzjlb2whC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/21_XRL4H5SiP.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/23_rYnbBWzLl.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30783,11 +30783,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR KTM DUKE 250/390 GEN-3',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607477/31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/31_9HUlv5_4E.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607479/32.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607477/31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607482/33.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/32_5CxES2gXnd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/31_9HUlv5_4E.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/33_T_xsg_qDFO.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30809,11 +30809,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY FOR KTM DUKE 250/390 GEN-3',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607618/41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/41_eBAZ8as7Z.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607620/42.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607618/41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607623/43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/42_S4ZthG8Y_Q.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/41_eBAZ8as7Z.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/43_XZLds3PtC.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30835,11 +30835,11 @@ const catalogProducts = [
         name: 'Moto Care RESERVOIR OIL CAP (ORANGE) FOR KTM DUKE 250/390 GEN-3',
         price: 400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607767/51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/51_PLfI9guOl.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607769/52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607767/51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607772/53.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/52_Pgp3A1OQ1M.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/51_PLfI9guOl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/53_Rk8FHuwXsY.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30861,11 +30861,11 @@ const catalogProducts = [
         name: 'Moto Care RADIATOR GUARD (ORANGE) FOR KTM DUKE 250/390 GEN-3',
         price: 1200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607917/61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/61_tK8yQe72c.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607920/62.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607917/61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786607922/63.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/62_WFebHOsiwX.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/61_tK8yQe72c.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/63_mCMpGeM_E.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30887,11 +30887,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD (ORANGE) WITH DUAL SLIDERS FOR KTM DUKE 250/390 GEN-3',
         price: 4800,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608080/71.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/71_uy0JkL-EN.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608083/72.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608080/71.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608085/73.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/72_c6CCcURgf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/71_uy0JkL-EN.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/73_1S3PdWcTy.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30913,11 +30913,11 @@ const catalogProducts = [
         name: 'Moto Care COOLANT OIL GUARD (ORANGE) FOR DUKE 250/390 GEN-3',
         price: 560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608264/81.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/81_DRnYIelrI.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608267/82.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608264/81.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608270/83.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/82_1ALQM0Yh-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/81_DRnYIelrI.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/83_btjEeh6_3.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30939,11 +30939,11 @@ const catalogProducts = [
         name: 'Moto Care NUMBER PLATE CLAMP FOR KTM DUKE 250/390 GEN-3',
         price: 1220,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608454/91.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/91_lVSBTg58S.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608457/92.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608454/91.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608459/93.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/92_PmnU0EtZh0.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/91_lVSBTg58S.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/93_5r274y_eC.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30965,11 +30965,11 @@ const catalogProducts = [
         name: 'Moto Care FORK SLIDERS SET OF 4 (FRONT AND BACK) FOR KTM DUKE 250/390 GEN-3',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608590/01.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/01_xUlc5zXfY.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608593/02.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608590/01.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608595/03.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/02_hIw6-ffSE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/01_xUlc5zXfY.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/03_synLtSuXZ.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -30991,11 +30991,11 @@ const catalogProducts = [
         name: 'Moto Care FOOTREST FOR KTM DUKE 250/390 GEN-3',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608739/AA1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AA1_TLq6RIMtn.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608742/AA2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608739/AA1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608745/AA3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AA2_glKrWkWuS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AA1_TLq6RIMtn.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AA3_CS-Fs8iKE.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31017,11 +31017,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER WITH PLATE FOR KTM DUKE 250/390 GEN-3',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608931/AB1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AB1_SL493RlWa.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608932/AB2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608931/AB1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786608935/AB3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AB2_y46xXQ9Rxp.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AB1_SL493RlWa.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AB3_UMw0vmQw-F.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31043,11 +31043,11 @@ const catalogProducts = [
         name: 'Moto Care RESERVOIR OIL CAP (BLACK) FOR KTM DUKE 250/390 GEN-3',
         price: 400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786609143/AC1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AC1_-pzYM1vLb.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786609146/AC2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786609143/AC1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786609182/AC3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AC2_u2FYMf9cH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AC1_-pzYM1vLb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AC3_8UawS_e9k.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31069,11 +31069,11 @@ const catalogProducts = [
         name: 'Moto Care RADIATOR GUARD (BLACK) FOR KTM DUKE 250/390 GEN-3',
         price: 1200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611057/AD1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AD1_OuK76BQ8oE.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611059/AD2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611057/AD1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611062/AD3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AD2_IdASftKdh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AD1_OuK76BQ8oE.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AD3_mhk3WMj1K.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31096,11 +31096,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS (BLACK) FOR KTM DUKE 250/390 GEN-3',
         price: 4640,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611262/AE1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AE1_m5nTTRZNKr.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611266/AE2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611262/AE1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611269/AE3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AE2_PJldGlr0t9.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AE1_m5nTTRZNKr.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AE3_8J6ixMwDBY.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31122,11 +31122,11 @@ const catalogProducts = [
         name: 'Moto Care COOLANT OIL GUARD (BLACK) FOR KTM DUKE 250/390 GEN-3',
         price: 560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611499/AF1.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AF1_Jp8yfKBiC.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611503/AF2.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611499/AF1.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611506/AF3.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AF2_wL0Y4h1O5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AF1_Jp8yfKBiC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/AF3_Qdzi-EsQm.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31149,11 +31149,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR KTM DUKE 200/390 BS4',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611893/A11.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A11_ZZQrFCUjW.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611895/A12.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611893/A11.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786611898/A13.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A12_46teeBaF2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A11_ZZQrFCUjW.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A13_iDFz5HNCz.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31175,11 +31175,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY WITH PLATE FOR KTM DUKE 200/390 BS4',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612327/A21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A21_LXCSlwOZl.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612329/A22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612327/A21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612333/A23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A22_L8CXZtgaS.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A21_LXCSlwOZl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A23_wcVdPRulT.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31201,11 +31201,11 @@ const catalogProducts = [
         name: 'Moto Care PLATE CARRIER WITH BACKREST FOR KTM DUKE 200/390 BS4',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612966/A31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A31_WzhO1FbrH.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612971/A33.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612966/A31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786612968/A32.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A33_XSNcpWz6s2.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A31_WzhO1FbrH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A32_b9FI1Rz8B.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31227,11 +31227,11 @@ const catalogProducts = [
         name: 'Moto Care PLATE CARRIER FOR KTM DUKE 200/390 BS4',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613314/A41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A41_LktZYhD5j.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613316/A42.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613314/A41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613320/A43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A42_ePdybDc8f.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A41_LktZYhD5j.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A43_kd0LPCKTv.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31253,11 +31253,11 @@ const catalogProducts = [
         name: 'Moto Care 4 SLIDER CRASH GUARD FOR KTM DUKE 200/390 BS4',
         price: 4160,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613610/A51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A51_A5s3UWEzBF.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613614/A52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613610/A51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786613617/A53.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A52_air1Op26s6.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A51_A5s3UWEzBF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A53_Jhwhzr1Yc.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31279,11 +31279,11 @@ const catalogProducts = [
         name: 'Moto Care FORK SLIDERS SET OF 4 (FRONT AND BACK) FOR KTM DUKE 200/390 BS4',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614051/A61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A61_DbaoEjkMy.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614056/A63.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614051/A61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614052/A62.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A63_AXK7Oyjpq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A61_DbaoEjkMy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/A62_olPwlzWUm.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31305,9 +31305,9 @@ const catalogProducts = [
         name: 'Moto Care FORK SLIDERS FOR KTM DUKE 200 BS6',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614402/10.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/10_37qYSbH0G1.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614402/10.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/10_37qYSbH0G1.png',
 
         ],
         category: 'Performance Parts',
@@ -31330,11 +31330,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS (WITH LOGO) FOR ATM DUKE 200 BS6',
         price: 4160,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614647/B11.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B11_msc2rDVKe.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614651/B12.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614647/B11.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614654/B13.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B12_AnIBPAkRB.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B11_msc2rDVKe.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B13_tcY1Ux3ET.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31356,11 +31356,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY WITH PLATE FOR KTM DUKE 200 BS6',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614849/B21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B21_AYcfiGBQA.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614853/B22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614849/B21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786614856/B23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B22_Opc9pvwkq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B21_AYcfiGBQA.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B23_dCAu-gzxBY.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31382,11 +31382,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER FOR KTM DUKE 200 BS6',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615095/B31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B31_g9VJ6zGpV.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615099/B32.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615095/B31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615103/B33.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B32_uvwV7frExC.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B31_g9VJ6zGpV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B33_8JJ85whXT.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31408,11 +31408,11 @@ const catalogProducts = [
         name: 'Moto Care NUMBER PLATE HOLDER FOR KTM DUKE 200 BS6',
         price: 1220,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615441/B41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B41_RC1oLVDgs.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615444/B42.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615441/B41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615448/B43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B42_F_zVkHYOD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B41_RC1oLVDgs.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B43_J6q-8wEDO-.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31434,11 +31434,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR KTM DUKE 200 BS6',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615653/B51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B51_p5AcNqEYh.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615657/B52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615653/B51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615661/B53.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B52_SSH8YoOPo.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B51_p5AcNqEYh.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B53_KGJX88iv9.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31460,9 +31460,9 @@ const catalogProducts = [
         name: 'Moto Care POLYCARBONATE VISOR FOR KTM DUKE 200 BS6',
         price: 2080,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615847/010.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/010_1dvA_P3erk.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786615847/010.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/010_1dvA_P3erk.png',
 
         ],
         category: 'Performance Parts',
@@ -31485,11 +31485,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER PLATE AND BACKREST FOR KTM DUKE 200 BS6',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616088/B61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B61_t6oJKavhD.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616092/B62.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616088/B61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616096/B63.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B62_ICb3K9-3E.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B61_t6oJKavhD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B63_SXCy3NUHIA.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31511,11 +31511,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER WITH PLATE FOR KTM DUKE 200 BS6',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616516/b71.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/b71_r--UaBb8-.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616518/B72.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616516/b71.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616523/B73.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B72_1y9otmdr6b.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/b71_r--UaBb8-.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B73_6W21KMzmB.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31537,10 +31537,10 @@ const catalogProducts = [
         name: 'Moto Care FRAME SLIDERS FOR KTM RC200/390',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616971/25.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/25_s-M8e-xdB.png',
         galleryImages: [
           
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786616971/25.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/25_s-M8e-xdB.png'
           
         ],
         category: 'Performance Parts',
@@ -31563,11 +31563,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY FOR KTM RC200/390',
         price: 1920,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617211/B81.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B81_zR0EntLfc.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617215/B82.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617211/B81.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617220/B83.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B82_y50fAMwi6t.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B81_zR0EntLfc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B83_vowsdBLJ_.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31589,10 +31589,10 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER WITH BACKREST FOR KTM RC200/390',
         price: 4240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617484/B91.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B91_-5ti53mpK.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617488/B92.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617484/B91.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B92_pd44dHAQe.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/B91_-5ti53mpK.png'
 
         ],
         category: 'Performance Parts',
@@ -31615,11 +31615,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER FOR KTM RC200/390',
         price: 3200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617720/C11.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C11_vef1QNZ8M.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617724/C12.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617720/C11.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617729/C13.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C12_rK7LTd1YV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C11_vef1QNZ8M.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C13_2LZG5eHqIw.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31641,9 +31641,9 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR KTM RC 200/390',
         price: 7200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617821/RC.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/RC_IBR2_x6XE.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786617821/RC.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/RC_IBR2_x6XE.png'
 
         ],
         category: 'Performance Parts',
@@ -31666,11 +31666,11 @@ const catalogProducts = [
         name: 'Moto Care NEW HANDLE BAR RISER FOR 2025 KTM ADVENTURE 250/390',
         price: 1760,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618256/C21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C21_xP5B9muQd.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618259/C22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618256/C21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618263/C23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C22_A342fGZ5J.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C21_xP5B9muQd.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C23_YPRyqUjWUj.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31692,11 +31692,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER WITH BACKREST FOR 2025 KTM ADVENTURE 250/390',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618492/C31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C31_2q08Vn9UO.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618496/C32.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618492/C31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618501/C24.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C32_alhPxrN8N.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C31_2q08Vn9UO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C24_GaNyhKd5WD.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31718,11 +31718,11 @@ const catalogProducts = [
         name: 'Moto Care DISC OIL CAP FOR 2025 KTM ADVENTURE 250/390',
         price: 240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618893/C41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C41_jKO7Leo3_.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618896/C42.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618893/C41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786618901/C43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C42_KHsgpPdANM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C41_jKO7Leo3_.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C43_o42-PQot3.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31744,11 +31744,11 @@ const catalogProducts = [
         name: 'Moto Care CNC STAND EXTENDER FOR 2025 KTM ADVENTURE 250/390',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619311/C51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C51_7b5mMuRaF.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619314/C52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619311/C51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619319/C53.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C52_dt5uNVRsM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C51_7b5mMuRaF.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C53_kKS8HtT52j.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31770,11 +31770,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER WITH PLATE FOR 2025 KTM ADVENTURE 250/390',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619721/C61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C61_pfT5de3Kv.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619724/C62.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786619721/C61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621378/C63.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C62_IqcyyK8_s9.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C61_pfT5de3Kv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C63_GZKj_0fSaw.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31796,11 +31796,11 @@ const catalogProducts = [
         name: 'Moto Care CNC CARRIER WITH BACKREST FOR 2025 KTM ADVENTURE 250/390',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621658/C71.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C71_1kbJr6HLk.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621662/C72.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621658/C71.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621667/C73.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C72_dRkmeKXDO.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C71_1kbJr6HLk.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C73_8IMj6xwhs6.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31822,11 +31822,11 @@ const catalogProducts = [
         name: 'Moto Care TYPE 2 (ORANGE) - CRASH GUARD WITH DUAL SLIDERS FOR 2025 KTM ADVENTURE 250/390',
         price: 4800,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621827/C81.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C81_IuWnv1t-I.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621832/C82.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621827/C81.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621837/C83.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C82_nTTrmI1Nj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C81_IuWnv1t-I.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C83_wiiUtpxbl.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31848,11 +31848,11 @@ const catalogProducts = [
         name: 'Moto Care TYPE 2 (BLACK) - CRASH GUARD WITH DUAL SLIDERS FOR 2025 KTM ADVENTURE 250/390',
         price: 4640,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621997/C91.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C91_aXOUKkjr9.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622001/C92.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786621997/C91.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622006/C93.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C92_H4eK3EOT4v.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C91_aXOUKkjr9.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/C93_OPPHqLc90.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31874,11 +31874,11 @@ const catalogProducts = [
         name: 'Moto Care FORK SLIDERS (SET OF 4) FOR 2025 KTM ADVENTURE 250/390',
         price: 2240,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622214/D11.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D11_hcwTFyCOv.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622219/D12.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622214/D11.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622224/D13.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D12_D2th32yps.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D11_hcwTFyCOv.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D13_6yvEhT01v.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31900,11 +31900,11 @@ const catalogProducts = [
         name: 'Moto Care HANDLE BAR RISER FOR 2025 KTM ADVENTURE 250/390',
         price: 880,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622377/D21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D21_JXeUU8la7.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622382/D22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622377/D21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622387/D23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D22_fdvNXytb-Y.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D21_JXeUU8la7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D23_lyKbv9t-N.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31926,11 +31926,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS (ORANGE) FOR 2025 KTM ADVENTURE 250/390',
         price: 5600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622554/D31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D31_0hgYZLJTj.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622559/D32.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622554/D31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622564/D33.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D32_iIVcsTuUH.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D31_0hgYZLJTj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D33_wUqkUrx_g.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31952,11 +31952,11 @@ const catalogProducts = [
         name: 'Moto Care FOOTREST FOR 2025 KTM ADVENTURE 250/390',
         price: 1280,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622730/D41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D41_lvPjb1AYs.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622736/D42.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622730/D41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622741/D43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D42_3Z7xzoVVm.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D41_lvPjb1AYs.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D43_chN1o95_L.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -31979,11 +31979,11 @@ const catalogProducts = [
         name: 'Moto Care RADIATOR GUARD FOR 2025 KTM ADVENTURE 250/390',
         price: 1440,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622981/D51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D51_mecId7Z1a.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622987/D52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622981/D51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786622992/D53.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D52_FsdSX5Qk8V.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D51_mecId7Z1a.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D53_wt_9p-ocU.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32005,11 +32005,11 @@ const catalogProducts = [
         name: 'Moto Care HEADLIGHT GRILL FOR 2025 KTM ADVENTURE 250/390',
         price: 1440,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623167/D61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D61_wk9xy0yOl.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623173/D62.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623167/D61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623178/D63.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D62_KnhdMpFtz.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D61_wk9xy0yOl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D63_Ja1aFjrcvF.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32031,11 +32031,11 @@ const catalogProducts = [
         name: 'Moto Care FORK PROTECTOR FOR 2025 KTM ADVENTURE 250/390',
         price: 1440,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623338/D71.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D71_0-jAqdTVx.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623343/D72.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623338/D71.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623348/D73.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D72_qEcv_fuLD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D71_0-jAqdTVx.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D73_UjWIkaK9B6.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32057,10 +32057,10 @@ const catalogProducts = [
         name: 'Moto Care RESERVOIR OIL CAP FOR 2025 KTM ADVENTURE 250/390',
         price: 200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623509/D81.jpg',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D81_Ru7CYtO3we.jpg',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623514/D82.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623509/D81.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D82_U4Hqdmqsu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D81_Ru7CYtO3we.jpg'
     
         ],
         category: 'Performance Parts',
@@ -32083,11 +32083,11 @@ const catalogProducts = [
         name: 'Moto Care MASTER CYLINDER GUARD FOR 2025 KTM ADVENTURE 250/390',
         price: 680,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623783/D911.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D911_IdobL-LkV.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623789/D92.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623783/D911.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786623794/D93.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D92_NUH0n2Die.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D911_IdobL-LkV.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/D93_2SJ-PpG9f.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32109,11 +32109,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR 2025 KTM ADVENTURE 250/390',
         price: 1660,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624015/E13.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E13_rNd2RdU16Z.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624015/E13.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624015/E13.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624003/E11.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E13_rNd2RdU16Z.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E13_rNd2RdU16Z.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E11_hwhRJtd_r.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32135,10 +32135,10 @@ const catalogProducts = [
         name: 'Moto Care COOLANT OIL GUARD FOR 2025 KTM ADVENTURE 250/390',
         price: 560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624135/E14.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E14_75uexECH2.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624141/E15.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624135/E14.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E15_hPHsrzsTD.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E14_75uexECH2.png'
             
         ],
         category: 'Performance Parts',
@@ -32161,11 +32161,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR 2025 KTM ADVENTURE 250/390',
         price: 5600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624270/E21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E21_mwKSEiwDy.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624276/E22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624270/E21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624282/E23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E22_sH6Wz16XX.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E21_mwKSEiwDy.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E23_jLLDACxjgw.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32187,11 +32187,11 @@ const catalogProducts = [
         name: 'Moto Care GPS MOUNT FOR 2025 KTM ADVENTURE 250/390',
         price: 960,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624419/E31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E31_FwjW8-jDm.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624425/E32.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624419/E31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624431/E33.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E32_0LLwdfj_m.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E31_FwjW8-jDm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E33_3-TEhoOoG.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32213,11 +32213,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER FOR 2025 KTM ADVENTURE 250/390',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624589/E41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E41_mTtqULWJsg.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624594/E42.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624589/E41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624600/E43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E42_Hew8XglKp.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E41_mTtqULWJsg.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E43_7YQK-VJ0i.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32239,11 +32239,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY WITH PLATE FOR 2025 KTM ADVENTURE 250/390',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624756/E51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E51_A9q1Oa9oIl.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624763/E52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624756/E51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624768/E53.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E52_Us8oqwc2p.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E51_A9q1Oa9oIl.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/E53_DqVROoLgN.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32265,11 +32265,11 @@ const catalogProducts = [
         name: 'Moto Care SIDE MONOGRAM FOR 2025 KTM ADVENTURE 250/390',
         price: 320,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624923/F21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F21_l5GiCgCf3.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624929/F22.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624923/F21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786624935/F23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F22_SmfyQnNd-k.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F21_l5GiCgCf3.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F23_yjkKn69gR.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32291,11 +32291,11 @@ const catalogProducts = [
         name: 'Moto Care UPPER CRASH GUARD FOR 2025 KTM ADVENTURE 250/390',
         price: 4160,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786625121/G11.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G11_tjFRSQKMx.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786625127/G12.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786625121/G11.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786625133/G13.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G12_bVVl8eg2q.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G11_tjFRSQKMx.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G13_ZMimt5sfL.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32317,11 +32317,11 @@ const catalogProducts = [
         name: 'Moto Care RADIATOR GUARD FOR KAWASAKI Z 650',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786629859/F31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F31_Xle47_LTb.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786629863/F32.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786629859/F31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786629870/F33.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F32_wQVg9I8YM.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F31_Xle47_LTb.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F33_pxaRVn-9w8.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32343,11 +32343,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER WITH PLATE AND BACKREST FOR KAWASAKI Z 650',
         price: 5840,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630198/F41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F41_2A2_esMua.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630203/F42.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630198/F41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630209/F43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F42_THXWWCI2d.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F41_2A2_esMua.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F43_at_kwSDHk_.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32369,11 +32369,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER WITH PLATE FOR KAWASAKI Z 650',
         price: 4800,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630397/F51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F51_v449TQu-8.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630403/F52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630397/F51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630409/F53.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F52_52lpLM_H5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F51_v449TQu-8.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F53_uZaKqlCXY.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32395,11 +32395,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR KAWASAKI Z 650',
         price: 9600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630612/F61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F61_w0mk0nvjK.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630625/F63.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630612/F61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630619/F62.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F63_Pfg6T-54T5.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F61_w0mk0nvjK.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F62_PjlPUYwxy.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32421,11 +32421,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR KAWASAKI W175',
         price: 4160,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630885/F71.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F71_hAiW-YY7o.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630892/F72.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630885/F71.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786630898/F73.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F72_71pL2WRlT.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F71_hAiW-YY7o.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F73_Ma8RwnpQV.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32447,11 +32447,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER FOR KAWASAKI W175',
         price: 2560,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786631214/F81.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F81_E6llg2FjQ.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786631214/F81.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786631219/F82.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786631219/F82.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F81_E6llg2FjQ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F82_hJ_pHeemc.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F82_hJ_pHeemc.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32473,11 +32473,11 @@ const catalogProducts = [
         name: 'Moto Care PIPE CARRIER WITH BACKREST FOR KAWASAKI W175',
         price: 3600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633165/F91.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F91_EKEaBObKup.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633167/F92.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633165/F91.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633166/F93.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F92_rNguxcslZ.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F91_EKEaBObKup.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/F93_jiUCmOCs-_.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32499,11 +32499,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY WITH PLATE FOR KAWASAKI W175',
         price: 2400,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633389/G21.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G21_dW_2GXN4S.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633389/G22.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633389/G21.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633390/G23.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G22_hGxY-9Y246.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G21_dW_2GXN4S.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G23_u3tzhexfj0.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32525,11 +32525,11 @@ const catalogProducts = [
         name: 'Moto Care TYRE HUGGER FOR KAWASAKI VERSYS 300',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633626/G31.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G31_iYyV2Q5iH.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633627/G32.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633626/G31.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633628/G33.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G32_XTPFkkq-K1.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G31_iYyV2Q5iH.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G33_4KXJEQiPS.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32551,11 +32551,11 @@ const catalogProducts = [
         name: 'Moto Care GPS MOUNT FOR KAWASAKI VERSYS 300',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633781/G41.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G41_EnJDSOi4e.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633782/G42.jpg',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633781/G41.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633783/G43.png'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G42_xja_nBztz.jpg',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G41_EnJDSOi4e.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G43_xi2sAxev_C.png'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32577,11 +32577,11 @@ const catalogProducts = [
         name: 'Moto Care CRASH GUARD WITH DUAL SLIDERS FOR KAWASAKI VERSYS 300',
         price: 5120,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633954/G51.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G51_2mSVDrbOf.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633955/G52.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633954/G51.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786633956/G53.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G52_1r87uRWDvn.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G51_2mSVDrbOf.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G53_QeCUQQQmg_.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32603,11 +32603,11 @@ const catalogProducts = [
         name: 'Moto Care SADDLE STAY WITH PLATE FOR KAWASAKI VERSYS 300',
         price: 3200,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634101/G61.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G61_qlW8CQ8Y4.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634102/G62.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634101/G61.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634103/G63.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G62_pO1xybxWq.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G61_qlW8CQ8Y4.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G63_MKGPOT34J.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32629,11 +32629,11 @@ const catalogProducts = [
         name: 'Moto Care GPS MOUNT FOR KAWASAKI VERSYS 300',
         price: 1360,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634339/G71.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G71_Zm2c8PcFw7.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634341/G73.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634339/G71.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634340/G72.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G73_mG9uZv8Bu.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G71_Zm2c8PcFw7.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G72_2A6jaRUeW.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -32655,11 +32655,11 @@ const catalogProducts = [
         name: 'Moto Care FOOTREST FOR KAWASAKI VERSYS 300',
         price: 1600,
         discount: 0,
-        image: 'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634495/G81.png',
+        image: 'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G81_BVl2I-gRj.png',
         galleryImages: [
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634498/G83.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634495/G81.png',
-            'https://res.cloudinary.com/kivxp9wy/image/upload/v1786634496/G82.jpg'
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G83_OerUTaTdm.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G81_BVl2I-gRj.png',
+            'https://ik.imagekit.io/omigztpap/motogear/migrated/kivxp9wy/G82_5eVKYhnnp.jpg'
         ],
         category: 'Performance Parts',
         subcategory: '',
@@ -40877,7 +40877,7 @@ const catalogProducts = [
     name: 'SIMTAC Quick Detachable Motorcycle GPS with CarPlay & Android Auto – M8DT',
     price: 18499,
     discount: 50,
-    image: 'https://ik.imagekit.io/75x3dyvaw/image(8).png',
+    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790419000/Bike_accessories_quf2sc_acl65x.jpg',
     galleryImages: [
         'https://ik.imagekit.io/75x3dyvaw/image(9).png',
         'https://ik.imagekit.io/75x3dyvaw/image(10).png',

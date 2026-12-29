@@ -9,7 +9,7 @@ const COLLECTIONS = [
     title: 'ADVENTURE',
     subtitle: 'Touring Essentials',
     description: 'Gear up for the long haul.',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420710/touringessential_ydqs83.jpg',
+    image: '',
     colSpan: 'lg:col-span-2',
     items: '240+',
     tag: 'Bestseller',
@@ -20,7 +20,7 @@ const COLLECTIONS = [
     title: 'URBAN',
     subtitle: 'Street Style',
     description: 'City-ready essentials.',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420708/streetstyle_kytprj.jpg',
+    image: '',
     colSpan: 'lg:col-span-1',
     items: '150+',
     tag: 'Trending',
@@ -31,7 +31,7 @@ const COLLECTIONS = [
     title: 'RACING',
     subtitle: 'Track Ready',
     description: 'Race-bred performance.',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420712/track_readt_bj6yob.jpg',
+    image: '',
     colSpan: 'lg:col-span-1',
     items: '85+',
     tag: 'Pro Series',
@@ -42,7 +42,7 @@ const COLLECTIONS = [
     title: 'OFF-ROAD',
     subtitle: 'Dirt & Enduro',
     description: 'Built for the wild.',
-    image: 'https://res.cloudinary.com/rteryyle/image/upload/v1790420707/dirt_zyccor.avif',
+    image: '',
     colSpan: 'lg:col-span-2',
     items: '120+',
     tag: 'New Drop',
@@ -137,12 +137,16 @@ const FeaturedCollections = () => {
             >
               <Link to={col.link} className="block w-full h-full">
                 {/* Image */}
-                <img
-                  src={col.image}
-                  alt={col.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover object-center transition-all duration-[900ms] ease-out group-hover:scale-110"
-                />
+                {col.image ? (
+                  <img
+                    src={col.image}
+                    alt={col.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-center transition-all duration-[900ms] ease-out group-hover:scale-110"
+                  />
+                ) : (
+                  <div className="w-full h-full min-h-[220px] bg-slate-900" />
+                )}
 
                 {/* Gradient overlay for readability */}
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent group-hover:from-slate-950/90 transition-all duration-500" />

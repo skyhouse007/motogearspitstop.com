@@ -13,7 +13,7 @@ export const SITE_LANGUAGE = 'en-IN';
 export const DEFAULT_CURRENCY = 'INR';
 
 export const DEFAULT_OG_IMAGE =
-  'https://res.cloudinary.com/rteryyle/image/upload/v1790424296/logo.png';
+  '';
 
 export const TITLE_SUFFIX = SITE_NAME;
 export const DEFAULT_TITLE = `${SITE_NAME} — Premium Motorcycle Accessories & Riding Gear`;
