@@ -29,43 +29,43 @@ const GangOfEnthusiasmHero = () => {
 
         <div className="absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black/80 via-black/40 to-transparent pt-16 sm:pt-20">
           <div className="px-4 sm:px-8 md:px-12 lg:px-16 pb-5 sm:pb-6 md:pb-8">
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 max-w-xl">
+            <div className="flex flex-row flex-wrap items-center gap-2 sm:gap-4 w-auto max-w-full">
               <Link
                 to={productsUrl()}
                 className="
-                  group inline-flex items-center justify-center gap-2
+                  group inline-flex w-auto items-center justify-center gap-1 sm:gap-2
                   bg-red-600 hover:bg-red-500
-                  text-white font-bold uppercase tracking-[0.14em]
-                  px-7 py-3.5 sm:px-8 sm:py-4
-                  text-xs sm:text-sm
+                  text-white font-bold uppercase tracking-[0.08em] sm:tracking-[0.14em]
+                  px-3 py-2 sm:px-8 sm:py-4
+                  text-[10px] sm:text-sm
                   transition-colors duration-300
                   shadow-lg shadow-red-600/30
-                  w-full sm:w-auto
+                  whitespace-nowrap
                 "
               >
                 Shop Gear
                 <ArrowRight
-                  size={16}
-                  className="group-hover:translate-x-1 transition-transform duration-200"
+                  size={14}
+                  className="shrink-0 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform duration-200"
                 />
               </Link>
 
               <Link
                 to={productsUrl({ category: 'Riding Gear' })}
                 className="
-                  group inline-flex items-center justify-center gap-2
+                  group inline-flex w-auto items-center justify-center gap-1 sm:gap-2
                   border-2 border-white/80 bg-white/10 hover:bg-white/20
-                  backdrop-blur-sm text-white font-bold uppercase tracking-[0.14em]
-                  px-7 py-3.5 sm:px-8 sm:py-4
-                  text-xs sm:text-sm
+                  backdrop-blur-sm text-white font-bold uppercase tracking-[0.08em] sm:tracking-[0.14em]
+                  px-3 py-2 sm:px-8 sm:py-4
+                  text-[10px] sm:text-sm
                   transition-colors duration-300
-                  w-full sm:w-auto
+                  whitespace-nowrap
                 "
               >
                 Riding Essentials
                 <ArrowRight
-                  size={16}
-                  className="group-hover:translate-x-1 transition-transform duration-200"
+                  size={14}
+                  className="shrink-0 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform duration-200"
                 />
               </Link>
             </div>
