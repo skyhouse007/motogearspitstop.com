@@ -1,58 +1,68 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Compass } from 'lucide-react';
+import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { productsUrl } from '@/utils/urlUtils';
-
-
-const optimizeImg = (url) => url.replace('/upload/', '/upload/f_auto,q_auto,w_400/');
+import shopByBikeBrandImages from '@/data/shopByBikeBrandImages.json';
 
 const CATEGORIES = [
   {
     name: 'Adventure',
     tagline: 'Conquer Any Terrain',
     count: '220+',
-    img: '',
+    bikeKey: 'BMW',
     link: productsUrl({ category: 'Touring' }),
   },
   {
     name: 'Street',
     tagline: 'Urban Domination',
     count: '180+',
-    img: '',
+    bikeKey: 'YAMAHA',
     link: productsUrl({ category: 'Riding Gear' }),
   },
   {
     name: 'Cruiser',
     tagline: 'Ride In Style',
     count: '150+',
-    img: '',
+    bikeKey: 'HARLEY DAVIDSON',
     link: productsUrl({ category: 'Bike Accessories' }),
   },
   {
     name: 'Sport',
     tagline: 'Track Ready',
     count: '300+',
-    img: '',
+    bikeKey: 'DUCATI',
     link: productsUrl({ category: 'Performance Parts' }),
   },
   {
     name: 'Classic',
     tagline: 'Timeless Legacy',
     count: '120+',
-    img: '',
+    bikeKey: 'ROYAL ENFIELD',
     link: productsUrl({ category: 'Riding Gear' }),
   },
   {
     name: 'Scooter',
     tagline: 'Everyday Freedom',
     count: '90+',
-    img: '',
+    bikeKey: 'ATHER',
     link: productsUrl({ category: 'Bike Accessories' }),
   },
 ];
 
 const ShopByBikeShowcase = () => {
+  const categoryScrollRef = useRef(null);
+
+  const scrollCategories = (direction) => {
+    const el = categoryScrollRef.current;
+    if (!el) return;
+    const amount = Math.max(el.clientWidth * 0.65, 280);
+    el.scrollBy({
+      left: direction === 'left' ? -amount : amount,
+      behavior: 'smooth',
+    });
+  };
+
   return (
     <section className="relative py-14 sm:py-16 lg:py-24 bg-gradient-to-b from-gray-50 via-white to-gray-50 overflow-hidden border-y border-gray-100">
       {/* Racing stripes */}
@@ -80,14 +90,6 @@ const ShopByBikeShowcase = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-10 sm:mb-14 lg:mb-16"
         >
-          <div className="inline-flex items-center gap-3 mb-3 sm:mb-4">
-            <div className="h-[2px] w-8 sm:w-12 bg-red-600" />
-            <span className="inline-flex items-center gap-1.5 text-red-600 font-mono text-[10px] sm:text-xs tracking-[0.25em] uppercase font-bold">
-              <Compass size={12} /> Ride Category
-            </span>
-            <div className="h-[2px] w-8 sm:w-12 bg-red-600" />
-          </div>
-
           <h2
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black text-gray-900 leading-none tracking-tight uppercase mb-3 sm:mb-4"
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
@@ -105,25 +107,44 @@ const ShopByBikeShowcase = () => {
               />
             </span>
           </h2>
-
-          <p className="text-gray-600 max-w-xl mx-auto text-sm sm:text-base">
-            Six styles. One passion. Find parts perfectly matched to your machine.
-          </p>
         </motion.div>
 
-        {/* ═══════ CIRCULAR SELECTOR GRID ═══════ */}
-        {/* `group/grid` allows pure CSS dimming of non-hovered siblings */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 sm:gap-8 lg:gap-6 group/grid">
-          {CATEGORIES.map((cat, idx) => (
+        {/* ═══════ CIRCULAR SELECTOR (horizontal slider) ═══════ */}
+        <div className="relative group/categories py-2 sm:py-4">
+          <button
+            type="button"
+            onClick={() => scrollCategories('left')}
+            className="absolute left-0 top-[42%] -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-gray-800 opacity-100 sm:opacity-0 sm:group-hover/categories:opacity-100 transition-all duration-300 hover:bg-red-600 hover:border-red-600 hover:text-white -translate-x-1/2 sm:translate-x-0 sm:left-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
+            aria-label="Scroll ride categories left"
+          >
+            <ChevronLeft size={22} />
+          </button>
+
+          <button
+            type="button"
+            onClick={() => scrollCategories('right')}
+            className="absolute right-0 top-[42%] -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white border border-gray-200 shadow-md flex items-center justify-center text-gray-800 opacity-100 sm:opacity-0 sm:group-hover/categories:opacity-100 transition-all duration-300 hover:bg-red-600 hover:border-red-600 hover:text-white translate-x-1/2 sm:translate-x-0 sm:right-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
+            aria-label="Scroll ride categories right"
+          >
+            <ChevronRight size={22} />
+          </button>
+
+          <div
+            ref={categoryScrollRef}
+            className="flex items-start gap-4 sm:gap-5 lg:gap-6 overflow-x-auto scrollbar-hide snap-x snap-mandatory pb-2 px-1 sm:px-12 scroll-smooth"
+          >
+          {CATEGORIES.map((cat, idx) => {
+            const bikeImg = shopByBikeBrandImages[cat.bikeKey] || '';
+            return (
             <motion.div
               key={cat.name}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ delay: idx * 0.08, duration: 0.5 }}
-              className="transition-opacity duration-300 group-hover/grid:opacity-40 hover:!opacity-100 transform-gpu"
+              className="flex-none w-[46%] min-w-[168px] max-w-[220px] sm:min-w-[190px] sm:max-w-[240px] md:min-w-[200px] lg:min-w-[210px] lg:max-w-[260px] snap-start transform-gpu"
             >
-              <Link to={cat.link} className="group flex flex-col items-center gap-4 sm:gap-5">
+              <Link to={cat.link} className="group flex flex-col items-center gap-2.5 sm:gap-3">
                 {/* ── Circular Image Container with Orbital Rings ── */}
                 <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-44 md:h-44 lg:w-40 lg:h-40 xl:w-44 xl:h-44">
                   
@@ -134,13 +155,13 @@ const ShopByBikeShowcase = () => {
                   <div className="absolute inset-2 rounded-full border-2 border-black/10 group-hover:border-red-600 group-hover:animate-pulse transition-colors duration-300 transform-gpu" />
 
                   {/* Image circle */}
-                  <div className="absolute inset-4 rounded-full overflow-hidden bg-gray-200 shadow-lg group-hover:shadow-2xl group-hover:shadow-red-600/20 transition-all duration-500 transform-gpu">
-                    {cat.img ? (
+                  <div className="absolute inset-3 rounded-full overflow-hidden bg-white shadow-lg group-hover:shadow-2xl group-hover:shadow-red-600/20 transition-all duration-500 transform-gpu">
+                    {bikeImg ? (
                       <img
-                        src={cat.img}
-                        alt={cat.name}
+                        src={bikeImg}
+                        alt={`${cat.name} — ${cat.bikeKey}`}
                         loading="lazy"
-                        className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110 transform-gpu"
+                        className="w-full h-full object-contain object-center scale-[1.15] transition-transform duration-700 group-hover:scale-[1.22] transform-gpu"
                       />
                     ) : null}
 
@@ -170,30 +191,31 @@ const ShopByBikeShowcase = () => {
                 </div>
 
                 {/* ── Text Content ── */}
-                <div className="text-center w-full">
+                <div className="text-center w-full flex flex-col items-center gap-1">
                   <h3
-                    className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-none text-gray-900 group-hover:text-red-600 transition-colors duration-300"
+                    className="text-2xl sm:text-3xl font-black uppercase tracking-tight leading-none text-gray-900 group-hover:text-red-600 transition-colors duration-300"
                     style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                   >
                     {cat.name}
                   </h3>
 
-                  {/* Divider line */}
-                  <div className="h-[2px] mx-auto mt-2 mb-2 bg-red-600 rounded-full w-6 group-hover:w-12 transition-all duration-300" />
+                  <div className="h-[2px] bg-red-600 rounded-full w-6 group-hover:w-10 transition-all duration-300" />
 
-                  {/* Tagline / Count swap via CSS transitions (No JS layout shifts) */}
-                  <div className="relative h-4 overflow-hidden">
-                    <p className="text-[10px] sm:text-xs text-gray-500 font-mono uppercase tracking-widest transition-all duration-300 group-hover:-translate-y-full group-hover:opacity-0">
-                      {cat.count} Products
-                    </p>
-                    <p className="absolute inset-0 text-[10px] sm:text-xs text-red-600 font-mono uppercase tracking-widest font-bold transition-all duration-300 translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100">
-                      {cat.tagline}
-                    </p>
-                  </div>
+                  <p className="text-[10px] sm:text-xs text-gray-500 font-mono uppercase tracking-widest">
+                    {cat.count} Products
+                  </p>
+                  <p className="text-[10px] sm:text-xs text-red-600/90 font-mono uppercase tracking-widest font-semibold">
+                    {cat.tagline}
+                  </p>
                 </div>
               </Link>
             </motion.div>
-          ))}
+            );
+          })}
+          </div>
+
+          <div className="pointer-events-none absolute inset-y-0 left-0 w-8 sm:w-12 bg-gradient-to-r from-gray-50 via-white/80 to-transparent z-10" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-8 sm:w-12 bg-gradient-to-l from-gray-50 via-white/80 to-transparent z-10" />
         </div>
 
         {/* ═══════ BOTTOM INFO STRIP ═══════ */}

@@ -19,7 +19,6 @@ const BIKE_BRAND_NAMES = [
   'TRIUMPH',
   'BAJAJ',
   'ATHER',
-  'OLA',
   'APRILIA',
   'HARLEY DAVIDSON',
 ];
@@ -121,10 +120,12 @@ const ShopByBrands = () => {
 
   const brandDisplayName = (name) => brandMap[name.toUpperCase()] || name;
 
+  const brandMarqueeItems = [...brandLogos, ...brandLogos];
+
   const scrollBikes = (direction) => {
     const el = bikeScrollRef.current;
     if (!el) return;
-    const amount = Math.max(el.clientWidth * 0.75, 280);
+    const amount = Math.max(el.clientWidth * 0.75, 340);
     el.scrollBy({
       left: direction === 'left' ? -amount : amount,
       behavior: 'smooth',
@@ -164,7 +165,7 @@ const ShopByBrands = () => {
 
             <div
               ref={bikeScrollRef}
-              className="flex gap-6 sm:gap-8 lg:gap-10 overflow-x-auto scrollbar-hide snap-x snap-mandatory pb-2 px-1 sm:px-12 scroll-smooth"
+              className="flex items-stretch gap-4 sm:gap-5 lg:gap-6 overflow-x-auto scrollbar-hide snap-x snap-mandatory pb-2 px-1 sm:px-12 scroll-smooth"
             >
             {bikeBrands.map((brand, idx) => (
               <motion.button
@@ -176,27 +177,23 @@ const ShopByBrands = () => {
                 transition={{ delay: idx * 0.03, duration: 0.4 }}
                 whileHover={{ y: -4 }}
                 onClick={() => handleBrandClick(brand.name, true)}
-                className="group flex flex-none flex-col items-center w-[42%] min-w-[140px] max-w-[240px] sm:w-[32%] md:w-[24%] lg:w-[20%] snap-start focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2 rounded-lg"
+                className="group flex flex-none flex-col w-[52%] min-w-[200px] max-w-[280px] sm:min-w-[220px] md:min-w-[240px] md:max-w-[300px] lg:min-w-[260px] lg:max-w-[320px] snap-start focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2 rounded-lg"
               >
-                <div className="relative w-full aspect-[5/3] sm:aspect-[4/3] flex items-end justify-center mb-3 sm:mb-4">
-                  <div
-                    className="absolute bottom-[8%] left-1/2 -translate-x-1/2 w-[70%] h-3 rounded-[100%] bg-gray-300/60 blur-[2px] group-hover:bg-gray-400/70 transition-colors"
-                    aria-hidden
-                  />
+                <div className="relative w-full h-[188px] sm:h-[208px] md:h-[228px] lg:h-[240px] flex items-end justify-center shrink-0 bg-transparent">
                   {brand.img ? (
                     <img
                       src={brand.img}
                       alt={`${brandDisplayName(brand.name)} motorcycle`}
                       loading="lazy"
-                      className="relative z-10 max-h-full w-full object-contain object-bottom transition-transform duration-500 ease-out group-hover:scale-105"
+                      className="max-h-full w-full object-contain object-bottom transition-transform duration-500 ease-out group-hover:scale-105"
                     />
                   ) : (
-                    <div className="relative z-10 h-full w-full flex items-center justify-center text-gray-300">
+                    <div className="w-full h-full flex items-center justify-center text-gray-300">
                       <Zap size={40} strokeWidth={1.5} />
                     </div>
                   )}
                 </div>
-                <span className="w-full text-center text-sm sm:text-base font-semibold text-gray-900 group-hover:text-red-600 transition-colors">
+                <span className="mt-3 sm:mt-4 h-11 sm:h-12 flex items-center justify-center w-full text-center text-base sm:text-lg font-semibold text-gray-900 group-hover:text-red-600 transition-colors leading-tight px-1">
                   {brandDisplayName(brand.name)}
                 </span>
               </motion.button>
@@ -217,45 +214,41 @@ const ShopByBrands = () => {
           </h2>
         </div>
 
-        {/* ── Brand Capsules Cloud (FIXED LOGO SIZING) ── */}
-        <div className="flex flex-wrap justify-center gap-2.5 sm:gap-3.5 max-w-6xl mx-auto">
-          {brandLogos.map((brand, i) => (
-            <motion.button
-              key={i}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.015, duration: 0.3 }}
-              whileHover={{ scale: 1.05, y: -3 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() => handleBrandClick(brand.name, false)}
-              className="group relative flex items-center h-12 sm:h-14 px-5 sm:px-7 rounded-full border border-gray-200 hover:border-red-500 bg-gray-50 hover:bg-white transition-all duration-300 cursor-pointer overflow-hidden shadow-sm hover:shadow-md hover:shadow-red-500/10"
-            >
-              {/* Default State: Clean Brand Text */}
-              <span className="relative z-10 text-gray-800 group-hover:opacity-0 group-hover:scale-90 transition-all duration-300 font-black text-xs sm:text-sm md:text-base uppercase tracking-widest whitespace-nowrap">
-                {brand.name}
-              </span>
-
-              {/* Hover State: Uniform Logo Container */}
-              <div className="absolute inset-0.5 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 bg-white rounded-full p-2 overflow-hidden">
-                {brand.img ? (
-                  <img
-                    src={brand.img}
-                    alt={`${brand.name} logo`}
-                    loading="lazy"
-                    className="h-6 sm:h-7 md:h-8 w-auto max-w-[80%] object-contain drop-shadow-sm transition-transform duration-300 group-hover:scale-105"
-                  />
-                ) : (
-                  <span className="text-gray-900 text-[10px] font-black uppercase tracking-wider">
+        {/* ── Brand marquee (single running line) ── */}
+        <div className="relative -mx-4 sm:-mx-6 lg:-mx-8">
+          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-white to-transparent" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-white to-transparent" />
+          <div className="overflow-hidden">
+            <div className="flex w-max items-center gap-2.5 sm:gap-3.5 animate-brand-marquee motion-reduce:animate-none hover:[animation-play-state:paused]">
+              {brandMarqueeItems.map((brand, i) => (
+                <button
+                  key={`${brand.name}-${i}`}
+                  type="button"
+                  onClick={() => handleBrandClick(brand.name, false)}
+                  className="group relative flex shrink-0 items-center h-12 sm:h-14 px-5 sm:px-7 rounded-full border border-gray-200 hover:border-red-500 bg-gray-50 hover:bg-white transition-all duration-300 cursor-pointer overflow-hidden shadow-sm hover:shadow-md hover:shadow-red-500/10"
+                >
+                  <span className="relative z-10 text-gray-800 group-hover:opacity-0 group-hover:scale-90 transition-all duration-300 font-black text-xs sm:text-sm md:text-base uppercase tracking-widest whitespace-nowrap">
                     {brand.name}
                   </span>
-                )}
-              </div>
-
-              {/* Subtle Edge Glow Shine */}
-              <span className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/30 to-transparent skew-x-[-20deg]" />
-            </motion.button>
-          ))}
+                  <div className="absolute inset-0.5 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 bg-white rounded-full p-2 overflow-hidden">
+                    {brand.img ? (
+                      <img
+                        src={brand.img}
+                        alt={`${brand.name} logo`}
+                        loading="lazy"
+                        className="h-6 sm:h-7 md:h-8 w-auto max-w-[80%] object-contain drop-shadow-sm transition-transform duration-300 group-hover:scale-105"
+                      />
+                    ) : (
+                      <span className="text-gray-900 text-[10px] font-black uppercase tracking-wider">
+                        {brand.name}
+                      </span>
+                    )}
+                  </div>
+                  <span className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/30 to-transparent skew-x-[-20deg]" />
+                </button>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* ── Bottom Stats ── */}

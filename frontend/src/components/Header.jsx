@@ -98,7 +98,7 @@ const Header = forwardRef((props, ref) => {
   const mobileMenuSubButtonRowClass = `flex w-full items-center justify-between border-b border-[#222] px-5 py-3.5 text-left ${mobileMenuSubTextClass}`;
 
   const desktopNavLinkClass =
-    'whitespace-nowrap text-sm uppercase tracking-[0.08em] text-[#0a0a0a] transition-colors hover:text-[#e63946] md:text-base xl:text-lg';
+    'whitespace-nowrap text-sm uppercase tracking-[0.06em] text-[#0a0a0a] transition-colors hover:text-[#e63946] xl:text-[15px] 2xl:text-base';
   const desktopNavTriggerClass = `${desktopNavLinkClass} inline-flex items-center gap-1.5`;
 
   const instagramCtaLink = (variant) => (
@@ -107,26 +107,31 @@ const Header = forwardRef((props, ref) => {
       target="_blank"
       rel="noopener noreferrer"
       layout
-      className={`font-montserrat-bold inline-flex shrink-0 items-center justify-center self-center overflow-hidden rounded-full bg-gradient-to-r from-[#f09433] via-[#e6683c] via-[#dc2743] via-[#cc2366] to-[#bc1888] text-sm text-white shadow-sm transition-opacity hover:opacity-95 md:text-base ${
+      className={`font-montserrat-bold inline-flex shrink-0 items-center justify-center self-center overflow-hidden rounded-full bg-gradient-to-r from-[#f09433] via-[#e6683c] via-[#dc2743] via-[#cc2366] to-[#bc1888] text-[11px] text-white shadow-sm transition-opacity hover:opacity-95 md:text-xs ${
         variant === 'desktop'
-          ? `hidden py-2 md:inline-flex md:ml-6 lg:ml-8 xl:ml-10 md:py-2 ${instagramCtaShowsFollow ? 'gap-2.5' : 'gap-0'}`
-          : `py-1.5 md:hidden ${instagramCtaShowsFollow ? 'gap-2' : 'gap-0'}`
+          ? `hidden py-1 md:inline-flex md:ml-4 lg:ml-6 xl:ml-8 md:py-1.5 ${instagramCtaShowsFollow ? 'gap-1.5' : 'gap-0'}`
+          : `py-1 md:hidden ${instagramCtaShowsFollow ? 'gap-1.5' : 'gap-0'}`
       }`}
       animate={{
-        paddingLeft: instagramCtaShowsFollow ? (variant === 'desktop' ? 20 : 14) : 14,
-        paddingRight: instagramCtaShowsFollow ? (variant === 'desktop' ? 20 : 14) : 14,
+        paddingLeft: instagramCtaShowsFollow ? (variant === 'desktop' ? 12 : 10) : 10,
+        paddingRight: instagramCtaShowsFollow ? (variant === 'desktop' ? 12 : 10) : 10,
       }}
       transition={{ duration: 0.45, ease: [0.4, 0, 0.2, 1] }}
       aria-label={
         instagramCtaShowsFollow ? `Follow us on Instagram` : 'Instagram'
       }
     >
-      <Instagram size={18} strokeWidth={2.25} className="shrink-0" aria-hidden />
+      <Instagram
+        size={variant === 'desktop' ? 15 : 16}
+        strokeWidth={2.25}
+        className="shrink-0"
+        aria-hidden
+      />
       <motion.span
         className="block overflow-hidden whitespace-nowrap"
         initial={false}
         animate={{
-          maxWidth: instagramCtaShowsFollow ? 80 : 0,
+          maxWidth: instagramCtaShowsFollow ? 56 : 0,
           opacity: instagramCtaShowsFollow ? 1 : 0,
           marginLeft: instagramCtaShowsFollow ? 4 : 0,
           x: instagramCtaShowsFollow ? 0 : 16,
@@ -266,50 +271,37 @@ const Header = forwardRef((props, ref) => {
             </div>
 
             <nav
-              className="font-montserrat-bold hidden min-w-0 flex-col items-stretch gap-2 pb-0 pl-3 pt-1.5 uppercase tracking-[0.08em] sm:pl-4 md:pl-5 lg:pl-6 xl:flex"
+              className="font-montserrat-bold hidden min-w-0 w-full flex-nowrap items-center justify-between gap-x-2 pb-0 pl-3 pt-1.5 uppercase tracking-[0.08em] sm:pl-4 md:pl-5 lg:pl-6 2xl:gap-x-4 xl:flex"
               aria-label="Shop categories"
             >
-              <div className="flex min-w-0 flex-wrap items-center justify-start gap-x-5 gap-y-2 xl:gap-x-7 2xl:gap-x-8">
-                <div
-                  className="relative shrink-0"
-                  onMouseEnter={() => setDesktopMenu('bike')}
+              <div
+                className="relative shrink-0"
+                onMouseEnter={() => setDesktopMenu('bike')}
+              >
+                <button
+                  type="button"
+                  className={`${desktopNavTriggerClass} ${desktopMenu === 'bike' ? 'text-[#e63946]' : ''}`}
                 >
-                  <button
-                    type="button"
-                    className={`${desktopNavTriggerClass} ${desktopMenu === 'bike' ? 'text-[#e63946]' : ''}`}
-                  >
-                    Shop By Bike
-                    <ChevronDown
-                      size={16}
-                      strokeWidth={2.5}
-                      className={`shrink-0 transition-transform duration-200 ${desktopMenu === 'bike' ? 'rotate-180' : ''}`}
-                    />
-                  </button>
-                </div>
-                {shopCategories.slice(0, 4).map((category) => (
-                  <Link
-                    key={category.name}
-                    to={category.isBrand ? '/products' : productsUrl({ category: category.name })}
-                    className={`${desktopNavLinkClass} shrink-0`}
-                  >
-                    {category.name}
-                  </Link>
-                ))}
+                  Shop By Bike
+                  <ChevronDown
+                    size={16}
+                    strokeWidth={2.5}
+                    className={`shrink-0 transition-transform duration-200 ${desktopMenu === 'bike' ? 'rotate-180' : ''}`}
+                  />
+                </button>
               </div>
-              <div className="flex min-w-0 flex-wrap items-center justify-start gap-x-5 gap-y-2 xl:gap-x-7 2xl:gap-x-8">
-                {shopCategories.slice(4).map((category) => (
-                  <Link
-                    key={category.name}
-                    to={category.isBrand ? '/products' : productsUrl({ category: category.name })}
-                    className={`${desktopNavLinkClass} shrink-0`}
-                  >
-                    {category.name}
-                  </Link>
-                ))}
-                <Link to="/products" className={`${desktopNavLinkClass} shrink-0`}>
-                  All Products
+              {shopCategories.map((category) => (
+                <Link
+                  key={category.name}
+                  to={category.isBrand ? '/products' : productsUrl({ category: category.name })}
+                  className={`${desktopNavLinkClass} shrink-0`}
+                >
+                  {category.name}
                 </Link>
-              </div>
+              ))}
+              <Link to="/products" className={`${desktopNavLinkClass} shrink-0`}>
+                All Products
+              </Link>
             </nav>
           </div>
         </div>

@@ -3,31 +3,39 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Mountain, MapPin, Compass, Package, Navigation } from 'lucide-react';
 import { productsUrl } from '@/utils/urlUtils';
+import { products } from '@/data/products';
+
+const touringProductImage = (subcategory) =>
+  products.find(
+    (p) => p.category === 'Touring' && p.subcategory === subcategory && p.image,
+  )?.image ?? '';
+
+const HERO_TOURING_IMAGE = '/images/touring/adventure-hero.jpg';
 
 const SUB_CATEGORIES = [
   {
     name: 'Saddle Bags',
     icon: Package,
     count: '45+',
-    img: '',
+    img: touringProductImage('Saddle Bags'),
   },
   {
     name: 'Tank Bags',
     icon: Package,
     count: '32+',
-    img: '',
+    img: touringProductImage('Tank Bags'),
   },
   {
     name: 'Top Boxes',
     icon: Package,
     count: '28+',
-    img: '',
+    img: touringProductImage('Top Boxes'),
   },
   {
     name: 'Mounts',
     icon: Navigation,
     count: '55+',
-    img: '',
+    img: touringProductImage('Racks'),
   },
 ];
 
@@ -91,11 +99,17 @@ const TouringShowcase = () => {
 
         {/* ═══════ HERO PANEL ═══════ */}
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden h-[500px] sm:h-[600px] lg:h-[640px] shadow-2xl border-2 border-gray-900 group">
-          {/* Background image */}
-          <div className="w-full h-full bg-gradient-to-br from-gray-950 via-black to-gray-900" />
+          {/* Background — touring product photo */}
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-950 via-black to-gray-900" />
+          <img
+            src={HERO_TOURING_IMAGE}
+            alt="Adventure touring motorcycle on a mountain summit"
+            loading="eager"
+            className="absolute inset-0 w-full h-full object-cover object-[72%_45%] sm:object-[78%_40%] lg:object-right transition-transform duration-700 group-hover:scale-[1.02]"
+          />
 
-          {/* Multi-layer overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/50 to-black/20" />
+          {/* Multi-layer overlay — keep copy readable on the left */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/50 to-black/15" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20" />
 
           {/* Grid pattern */}

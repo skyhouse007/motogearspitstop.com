@@ -4,8 +4,12 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight, Shield, Star } from 'lucide-react';
 import { productsUrl } from '@/utils/urlUtils';
 
-// Cloudinary optimization helper for faster load speeds
-const optimizeImg = (url) => url.replace('/upload/', '/upload/f_auto,q_auto,w_800/');
+const CATEGORY_IMAGES = {
+  Helmets: '/images/categories/helmets.jpg',
+  Jackets: '/images/categories/jackets.jpg',
+  Gloves: '/images/categories/gloves.jpg',
+  Boots: '/images/categories/boots.jpg',
+};
 
 const GEARS = [
   {
@@ -14,7 +18,7 @@ const GEARS = [
     description: 'DOT, ECE 22.06 & ISI certified helmets built for maximum impact dispersion.',
     count: '120+',
     stat: '5★ Safety',
-    image: '',
+    image: CATEGORY_IMAGES.Helmets,
   },
   {
     name: 'Jackets',
@@ -22,7 +26,7 @@ const GEARS = [
     description: 'CE Level 2 armor with abrasion-resistant Cordura® and mesh ventilation.',
     count: '80+',
     stat: 'CE Level 2',
-    image: '',
+    image: CATEGORY_IMAGES.Jackets,
   },
   {
     name: 'Gloves',
@@ -30,7 +34,7 @@ const GEARS = [
     description: 'Knuckle protection with TPU sliders and touchscreen-compatible fingertips.',
     count: '65+',
     stat: 'All Season',
-    image: '',
+    image: CATEGORY_IMAGES.Gloves,
   },
   {
     name: 'Boots',
@@ -38,7 +42,7 @@ const GEARS = [
     description: 'Rigid shank soles with reinforced toe caps and ankle torsion control.',
     count: '45+',
     stat: 'Waterproof',
-    image: '',
+    image: CATEGORY_IMAGES.Boots,
   },
 ];
 
@@ -154,7 +158,7 @@ const RidingGearShowcase = () => {
                       src={gear.image}
                       alt={gear.name}
                       loading="lazy"
-                      className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 filter brightness-95 group-hover:brightness-100 transform-gpu"
+                      className="absolute inset-x-0 top-0 h-[58%] sm:h-[56%] w-full object-contain object-center px-4 pt-6 sm:pt-8 transition-transform duration-700 ease-out group-hover:scale-105 transform-gpu"
                     />
                   ) : (
                     <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200" />

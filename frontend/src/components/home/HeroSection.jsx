@@ -1,11 +1,11 @@
 // HeroSection.jsx
 import React from 'react';
-import HeroCarousel from '@/components/HeroCarousel';
+import GangOfEnthusiasmHero from '@/components/home/GangOfEnthusiasmHero';
 
 const HeroSection = () => {
   return (
-    <section className="relative w-full bg-black">
-      <HeroCarousel />
+    <section className="relative w-full bg-gray-950">
+      <GangOfEnthusiasmHero />
     </section>
   );
 };

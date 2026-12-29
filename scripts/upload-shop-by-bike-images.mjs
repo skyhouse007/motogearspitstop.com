@@ -4,7 +4,9 @@
  * Place files in frontend/public/images/shop-by-bikes/{slug}.{jpg|png|webp|avif}
  * Optional: scripts/shop-by-bike-sources.json maps slug -> HTTPS URL when no local file exists.
  *
- * Usage: node scripts/upload-shop-by-bike-images.mjs
+ * Usage:
+ *   node scripts/upload-shop-by-bike-images.mjs              # all brands (fetch sources if no local file)
+ *   node scripts/upload-shop-by-bike-images.mjs --local-only # only slugs with files in shop-by-bikes/
  */
 import fs from 'fs';
 import path from 'path';
@@ -40,7 +42,6 @@ const BRANDS = [
   { name: 'TRIUMPH', slug: 'triumph' },
   { name: 'BAJAJ', slug: 'bajaj' },
   { name: 'ATHER', slug: 'ather' },
-  { name: 'OLA', slug: 'ola' },
   { name: 'APRILIA', slug: 'aprilia' },
   { name: 'HARLEY DAVIDSON', slug: 'harley-davidson' },
 ];
@@ -57,7 +58,6 @@ const DEFAULT_SOURCES = {
   triumph: 'https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=1200&q=85',
   bajaj: 'https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?auto=format&fit=crop&w=1200&q=85',
   ather: 'https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1200&q=85',
-  ola: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1200&q=85',
   aprilia: 'https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=1200&q=85',
   'harley-davidson':
     'https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1200&q=85',
@@ -92,6 +92,7 @@ function shopBikeImageUrl(baseUrl) {
 }
 
 async function main() {
+  const LOCAL_ONLY = process.argv.includes('--local-only');
   const publicKey = trimEnv(process.env.IMAGEKIT_PUBLIC_KEY);
   const privateKey = trimEnv(process.env.IMAGEKIT_PRIVATE_KEY);
   const urlEndpoint = trimEnv(process.env.IMAGEKIT_URL_ENDPOINT);
@@ -103,10 +104,14 @@ async function main() {
 
   const imagekit = new ImageKit({ publicKey, privateKey, urlEndpoint });
   const sources = loadSources();
-  const out = {};
+  const out = LOCAL_ONLY && fs.existsSync(OUT_PATH)
+    ? JSON.parse(fs.readFileSync(OUT_PATH, 'utf8'))
+    : {};
 
   for (const brand of BRANDS) {
     const local = findLocalFile(brand.slug);
+    if (LOCAL_ONLY && !local) continue;
+
     let buffer;
     let ext;
 

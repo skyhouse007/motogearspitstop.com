@@ -1,85 +1,51 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { ArrowUpRight, Bike, Tag, Users } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import { WHATSAPP_COMMUNITY_URL } from '@/config/contact';
 
-const PERKS = [
-  {
-    icon: Bike,
-    title: 'Weekend Rides',
-    text: 'Group rides and meetups with fellow riders around Bengaluru.',
-  },
-  {
-    icon: Tag,
-    title: 'Exclusive Offers',
-    text: 'Members-only deals and early access to sales.',
-  },
-  {
-    icon: Users,
-    title: 'And More',
-    text: 'New arrivals, gear tips and a community that rides together.',
-  },
-];
+const COMMUNITY_POSTER = '/images/promo/gang-of-enthusiasm-whatsapp.jpg';
 
 const WhatsAppCommunity = () => (
-  <section className="relative w-full overflow-hidden bg-white py-12 sm:py-16 lg:py-20">
-    <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#25D366]/10 blur-3xl pointer-events-none" />
-    <div className="absolute -left-16 -bottom-24 h-64 w-64 rounded-full bg-red-600/5 blur-3xl pointer-events-none" />
-
-    <div className="relative max-w-[1600px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12">
-      <motion.div
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-40px' }}
-        transition={{ duration: 0.5, ease: [0.215, 0.61, 0.355, 1] }}
-        className="grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-12"
-      >
-        <div>
-          <div className="flex items-center gap-3 mb-3">
-            <div className="h-[2px] w-8 sm:w-12 bg-[#25D366]" />
-            <span className="text-[#128C7E] font-mono text-xs md:text-sm tracking-[0.25em] uppercase font-bold">
-              WhatsApp Community
-            </span>
-          </div>
-
-          <h2
-            className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 leading-[0.95] tracking-tight uppercase"
-            style={{ fontFamily: "'Bebas Neue', sans-serif" }}
-          >
-            Join Our <span className="text-[#25D366]">Riders</span> Community
+  <section className="relative w-full overflow-hidden bg-white border-y border-gray-100">
+    <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10 py-8 sm:py-10 lg:py-11">
+        {/* Copy */}
+        <div className="flex flex-col justify-center font-poppins lg:w-[min(50%,560px)] shrink-0 lg:py-4">
+          <h2 className="font-extrabold text-2xl sm:text-3xl lg:text-[2.25rem] leading-[1.1] tracking-tight text-[#0f2920]">
+            Join Our{' '}
+            <span className="text-[#1db954]">WhatsApp Community</span>
           </h2>
 
-          <p className="text-gray-600 text-sm sm:text-base mt-3 leading-relaxed max-w-xl">
-            Join weekend rides, get exclusive offers and more — straight on WhatsApp.
+          <p className="mt-3 sm:mt-4 font-medium text-sm sm:text-base leading-relaxed text-[#2a3d32] max-w-lg">
+            Be part of our <span className="font-bold text-[#0f2920]">riding community</span> for exclusive
+            offers, early fresh arrivals, community rides, coupons and much more.
           </p>
 
           <a
             href={WHATSAPP_COMMUNITY_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center gap-2.5 group rounded-full bg-[#25D366] hover:bg-[#1ebe5b] px-6 py-3.5 text-xs sm:text-sm font-bold uppercase tracking-widest text-gray-950 shadow-lg shadow-[#25D366]/25 transition-all duration-300"
+            className="mt-5 sm:mt-6 inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-[#25D366] px-8 py-3.5 sm:px-9 sm:py-4 text-xs sm:text-sm font-bold uppercase tracking-[0.12em] text-white shadow-lg shadow-[#25D366]/25 transition-colors hover:bg-[#1ebe5b] group"
           >
-            <WhatsAppIcon className="h-5 w-5 shrink-0 fill-gray-950" />
+            <WhatsAppIcon className="h-5 w-5 sm:h-6 sm:w-6 shrink-0 fill-white" />
             Join the Community
             <ArrowUpRight size={16} className="group-hover:rotate-45 transition-transform duration-300" />
           </a>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-3 lg:grid-cols-1">
-          {PERKS.map(({ icon: Icon, title, text }) => (
-            <div key={title} className="flex items-start gap-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#25D366]/15">
-                <Icon size={20} className="text-[#128C7E]" />
-              </div>
-              <div>
-                <h3 className="text-gray-900 font-bold text-sm sm:text-base">{title}</h3>
-                <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mt-0.5">{text}</p>
-              </div>
-            </div>
-          ))}
+        <div className="flex-1 min-w-0 w-full lg:flex lg:justify-end">
+          <div className="relative w-full max-w-[693px] lg:max-w-none aspect-[1024/546] overflow-hidden rounded-xl sm:rounded-2xl bg-white ring-1 ring-gray-200/80 shadow-sm">
+            <img
+              src={COMMUNITY_POSTER}
+              alt="Motogears Pitstop — Gang of Enthusiasm riding community"
+              width={1024}
+              height={546}
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-contain object-center"
+            />
+          </div>
         </div>
-      </motion.div>
+      </div>
     </div>
   </section>
 );

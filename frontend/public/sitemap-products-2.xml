@@ -2241,11 +2241,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://motogearspitstop.com/product/1000</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://motogearspitstop.com/product/1001</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2497,6 +2492,11 @@
   </url>
   <url>
     <loc>https://motogearspitstop.com/product/1050</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://motogearspitstop.com/product/1051</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
